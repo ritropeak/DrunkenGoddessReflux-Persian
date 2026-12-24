@@ -23,9 +23,9 @@ ja, en, zh-hans, zh-hant, ko, fr, de, pl, ru, pt-br, es, es-419, it, tr, th, uk
 
 تعداد کلید: **۱۴۴۸** (یکتا). طولانی‌ترین کلید ۳۴۳ کاراکتر (`SYS_ATTENTION_020`). تنها placeholderها: `{0}` (۳ بار)، `[Straight]`، `[Strong]`.
 
-## فایل کامل CSV
+## فایل کامل CSV منبع
 
-فایل کامل `dgr_texts_en_uk_ja.csv` (۱.۴۴۸ سطر، ۵ ستون: `table,key,en,uk,ja`، حجم ۳۱۶KB) هنوز توی ریپو نیست؛ در کامیت بعدی همراه با محوط دوم اضافه می‌شه. الان فقط ستون `en` همان کلیدها داخل `translations/fa.csv` هست.
+`src/dgr_texts_en_uk_ja.csv` (۱۴۴۸ سطر، ستون‌های `table,key,en,uk,ja`، حجم ۳۱۶KB) هنوز توی ریپو نیست؛ در کامیت بعدی همراه با دسته دوم اضافه می‌شه. الان ستون `en` همان ۳۲۸ کلید داخل `translations/fa.csv` هست.
 
 ## قدم بعدی (ساخت مود)
 
