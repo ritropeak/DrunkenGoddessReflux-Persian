@@ -1,0 +1,61 @@
+name: fa-drink-pass
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'translations/_fa_payload_3.b64'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply
+        run: |
+          python3 - <<'PY'
+          import base64,lzma,json,pathlib,hashlib,csv,io
+          ls=pathlib.Path('translations/_fa_payload_3.b64').read_text().splitlines()
+          assert ls[0]=='FA-DRINK-PASS-V3'
+          assert [len(x) for x in ls[1:]]==[3000,3000,2112], [len(x) for x in ls[1:]]
+          p=''.join(ls[1:])
+          assert hashlib.sha256(p.encode()).hexdigest()=='24888653d4b483f785c823a30dc82cd2c7e1579000eb134164eaa88cabe790c6'
+          data=json.loads(lzma.decompress(base64.b64decode(p)).decode('utf-8'))
+          cur=pathlib.Path('translations/fa.csv').read_text(encoding='utf-8')
+          assert hashlib.sha256(cur.encode()).hexdigest()=='587e1eefb59d18265263b1d625917f7d565fa2758bf14e063754cc8a09f3406f'
+          rows=list(csv.reader(io.StringIO(cur)))
+          assert len(rows)==1449 and rows[0]==['key','en','fa']
+          keys=[r[0] for r in rows[1:]]
+          assert len(keys)==1448 and len(set(keys))==1448
+          ch=data['changes']
+          assert all(k in keys for k in ch), [k for k in ch if k not in keys]
+          out=io.StringIO(); w=csv.writer(out,quoting=csv.QUOTE_ALL,lineterminator='\n')
+          w.writerow(['key','en','fa']); n=0
+          for k,en,fa in rows[1:]:
+              if k in ch:
+                  if ch[k]!=fa: n+=1
+                  fa=ch[k]
+              w.writerow([k,en,fa])
+          new=out.getvalue()
+          assert n==29, n
+          assert hashlib.sha256(new.encode()).hexdigest()=='6a15e04a71791a8a2f3db7701b06ddf14f9da5c279a3f49f9003499483c764b0'
+          rows2=list(csv.reader(io.StringIO(new)))
+          assert all(r[0]==o[0] and r[1]==o[1] for r,o in zip(rows2[1:],rows[1:]))
+          assert '\u200c' not in ''.join(r[2] for r in rows2[1:])
+          pathlib.Path('translations/fa.csv').write_text(new,encoding='utf-8')
+          g=data['glossary']
+          assert hashlib.sha256(g.encode()).hexdigest()=='750bd086a5aa4eaf06d6e1b02030a5a4a69680380470b4852f7a652779cb62f4'
+          pathlib.Path('docs/GLOSSARY-FA.md').write_text(g,encoding='utf-8')
+          s=data['status']
+          assert hashlib.sha256(s.encode()).hexdigest()=='7893104ac3350b816741279fb3b4828bda2c79fad970916812d8522924d34e66'
+          pathlib.Path('docs/STATUS-FA.md').write_text(s,encoding='utf-8')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "ritropeak"
+          git config user.email "ritropeak@users.noreply.github.com"
+          git add translations/fa.csv docs/GLOSSARY-FA.md docs/STATUS-FA.md
+          git rm -q translations/_fa_payload_3.b64 .github/workflows/fa-drink-pass.yml
+          git commit -m "Drink vocabulary pass: 29 rows fixed (bede bala, mast/masti, no opium slang); glossary updated"
+          git push
