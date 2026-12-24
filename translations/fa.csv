@@ -1826,3 +1826,584 @@ Looks like we had a little too much fun.","آههه. تبریک عزیزم.
 "EVE_CHALLENGE_100_010","Even Hell's liquor has finally run dry.","حتی مشروب جهنم هم بالاخره تموم شد."
 "EVE_CHALLENGE_100_020","Did you enjoy our Hell?","از جهنممون خوشت اومد؟"
 "EVE_DEMO_END_000","Love me down to the last drop.","تا آخرین قطره دوستم داشته باش."
+"SYS_00TRK_PV_00","Sober up with an ice pick","با یخ شکن هشیار شو"
+"SYS_00TRK_PV_01","Reduces intoxication by 3","مستی رو ۳ تا کم میکنه"
+"SYS_00TRK_00_01","Lv. 1","لِوِل ۱"
+"SYS_00TRK_00_02","Lv. 2","لِوِل ۲"
+"SYS_00TRK_00_03","Lv. 3","لِوِل ۳"
+"SYS_00TRK_00_04","Lv. MAX","لِوِل مکس"
+"SYS_00TRK_01_00","Check","چک"
+"SYS_00TRK_01_01","Light a fire to check the contents of a glass.","یه آتش روشن کن تا محتویات یه لیوان رو چک کنی."
+"SYS_00TRK_01_02","Light a fire to check the contents of a glass.
+30% chance to check another random glass.","یه آتش روشن کن تا محتویات یه لیوان رو چک کنی.
+۳۰ درصد احتمال داره یه لیوان تصادفی دیگه رو هم چک کنی."
+"SYS_00TRK_01_03","Light a fire to check the contents of a glass.
+60% chance to check another random glass.","یه آتش روشن کن تا محتویات یه لیوان رو چک کنی.
+۶۰ درصد احتمال داره یه لیوان تصادفی دیگه رو هم چک کنی."
+"SYS_00TRK_01_04","Light a fire to check the contents of a glass.
+90% chance to check another random glass.","یه آتش روشن کن تا محتویات یه لیوان رو چک کنی.
+۹۰ درصد احتمال داره یه لیوان تصادفی دیگه رو هم چک کنی."
+"SYS_00TRK_02_00","Double-Fist","دو دستی"
+"SYS_00TRK_02_01","Choose two glasses to drink.
+Using this card will immediately start the glass selection phase.","دو تا لیوان برای خوردن انتخاب کن.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_02_02","Choose two glasses to drink. 10% chance to halve your intoxication gain from them.
+Using this card will immediately start the glass selection phase.","دو تا لیوان برای خوردن انتخاب کن. ۱۰ درصد احتمال داره مستی ای که ازشون میگیری نصف بشه.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_02_03","Choose two glasses to drink. 25% chance to halve your intoxication gain from them.
+Using this card will immediately start the glass selection phase.","دو تا لیوان برای خوردن انتخاب کن. ۲۵ درصد احتمال داره مستی ای که ازشون میگیری نصف بشه.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_02_04","Choose two glasses to drink. 50% chance to halve your intoxication gain from them.
+Using this card will immediately start the glass selection phase.","دو تا لیوان برای خوردن انتخاب کن. ۵۰ درصد احتمال داره مستی ای که ازشون میگیری نصف بشه.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_03_00","Cool Off","خنک شو"
+"SYS_00TRK_03_01","Use an ice pick to cool off.
+Reduce your intoxication by 8. Reduce your max intoxication by 3","با یخ شکن خنک شو.
+مستیت رو ۸ تا کم کن. حداکثر مستیت رو ۳ تا کم کن."
+"SYS_00TRK_03_02","Use an ice pick to cool off.
+Reduce your intoxication by 8. Reduce your max intoxication by 2.","با یخ شکن خنک شو.
+مستیت رو ۸ تا کم کن. حداکثر مستیت رو ۲ تا کم کن."
+"SYS_00TRK_03_03","Use an ice pick to cool off.
+Reduce your intoxication by 8. Reduce your max intoxication by 1.","با یخ شکن خنک شو.
+مستیت رو ۸ تا کم کن. حداکثر مستیت رو ۱ تا کم کن."
+"SYS_00TRK_03_04","Use an ice pick to cool off.
+Reduce your intoxication by 10. Reduce your max intoxication by 1.","با یخ شکن خنک شو.
+مستیت رو ۱۰ تا کم کن. حداکثر مستیت رو ۱ تا کم کن."
+"SYS_00TRK_04_00","Demon's Blessing","برکت دیو"
+"SYS_00TRK_04_01","Pray to the demon.
+Doubles the ABV of one glass of your choice.","به دیو دعا کن.
+درجه الکل یه لیوان که خودت انتخاب میکنی دو برابر میشه."
+"SYS_00TRK_04_02","Pray to the demon.
+Triples the ABV of one glass of your choice.","به دیو دعا کن.
+درجه الکل یه لیوان که خودت انتخاب میکنی سه برابر میشه."
+"SYS_00TRK_04_03","Pray to the demon.
+Quadruples the ABV of one glass of your choice.","به دیو دعا کن.
+درجه الکل یه لیوان که خودت انتخاب میکنی چهار برابر میشه."
+"SYS_00TRK_04_04","Pray to the demon.
+Quintuples the ABV of one glass of your choice.","به دیو دعا کن.
+درجه الکل یه لیوان که خودت انتخاب میکنی پنج برابر میشه."
+"SYS_00TRK_05_00","Bell of Confusion","زنگ گیجی"
+"SYS_00TRK_05_01","Femme gets confused and drinks 2 glasses. 50% chance to fail.
+Using this card will immediately start the glass selection phase.","فم گیج میشه و ۲ تا لیوان میخوره. ۵۰ درصد احتمال شکست داره.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_05_02","Femme gets confused and drinks 2 glasses. 30% chance to fail.
+Using this card will immediately start the glass selection phase.","فم گیج میشه و ۲ تا لیوان میخوره. ۳۰ درصد احتمال شکست داره.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_05_03","Femme gets confused and drinks 2 glasses. 10% chance to fail.
+Using this card will immediately start the glass selection phase.","فم گیج میشه و ۲ تا لیوان میخوره. ۱۰ درصد احتمال شکست داره.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_05_04","Femme gets confused and drinks 2 glasses. Always succeeds.
+Using this card will immediately start the glass selection phase.","فم گیج میشه و ۲ تا لیوان میخوره. همیشه جواب میده.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_06_00","Breakthrough","شکستن"
+"SYS_00TRK_06_01","Smash a glass of your choice. You no longer get to pick your glass.
+Using this card will immediately start the glass selection phase.","یه لیوان که خودت انتخاب میکنی رو خرد کن. دیگه خودت لیوانت رو انتخاب نمیکنی.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_06_02","Smash a glass of your choice. You no longer get to pick your glass. 50% chance to gain a Check during the draw phase.
+Using this card will immediately start the glass selection phase.","یه لیوان که خودت انتخاب میکنی رو خرد کن. دیگه خودت لیوانت رو انتخاب نمیکنی. ۵۰ درصد احتمال داره توی مرحله کشیدن کارت یه چک هم بگیری.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_06_03","Smash a glass of your choice. You no longer get to pick your glass. Gain a Check during the draw phase.
+Using this card will immediately start the glass selection phase.","یه لیوان که خودت انتخاب میکنی رو خرد کن. دیگه خودت لیوانت رو انتخاب نمیکنی. توی مرحله کشیدن کارت یه چک میگیری.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_06_04","Smash a glass of your choice. You no longer get to pick your glass. Gain 2 Checks during the draw phase.
+Using this card will immediately start the glass selection phase.","یه لیوان که خودت انتخاب میکنی رو خرد کن. دیگه خودت لیوانت رو انتخاب نمیکنی. توی مرحله کشیدن کارت ۲ تا چک میگیری.
+استفاده از این کارت فورا مرحله انتخاب لیوان رو شروع میکنه."
+"SYS_00TRK_07_00","Doping","دوپینگ"
+"SYS_00TRK_07_01","Draw a ""Demon's Liver Lv. 1"" for each glass you've drunk.
+Each ""Demon's Liver Lv. 1"" reduces intoxication gain by 1.","برای هر لیوانی که خوردی، یه «جگر دیو لِوِل ۱» بکش.
+هر «جگر دیو لِوِل ۱» مستی ای که میگیری رو ۱ تا کم میکنه."
+"SYS_00TRK_07_02","Draw a ""Demon's Liver Lv. 2"" for each glass you've drunk.
+Each ""Demon's Liver Lv. 2"" reduces intoxication gain by 2.","برای هر لیوانی که خوردی، یه «جگر دیو لِوِل ۲» بکش.
+هر «جگر دیو لِوِل ۲» مستی ای که میگیری رو ۲ تا کم میکنه."
+"SYS_00TRK_07_03","Draw a ""Demon's Liver Lv. 3"" for each glass you've drunk.
+Each ""Demon's Liver Lv. 3"" reduces intoxication gain by 3.","برای هر لیوانی که خوردی، یه «جگر دیو لِوِل ۳» بکش.
+هر «جگر دیو لِوِل ۳» مستی ای که میگیری رو ۳ تا کم میکنه."
+"SYS_00TRK_07_04","Draw a ""Demon's Liver Lv. MAX"" for each glass you've drunk.
+Each ""Demon's Liver Lv. MAX"" reduces intoxication gain by 4.","برای هر لیوانی که خوردی، یه «جگر دیو لِوِل مکس» بکش.
+هر «جگر دیو لِوِل مکس» مستی ای که میگیری رو ۴ تا کم میکنه."
+"SYS_00TRK_08_00","Heaven or Hell","بهشت یا جهنم"
+"SYS_00TRK_08_01","Flip a coin to turn one glass into either Water or Hellspirytus.","یه سکه بنداز تا یه لیوان یا آب بشه یا هلاسپیریتوس."
+"SYS_00TRK_08_02","Flip a coin to turn one glass into either Water or Hellspirytus.
+The coin spins at 50% speed.","یه سکه بنداز تا یه لیوان یا آب بشه یا هلاسپیریتوس.
+سرعت چرخش سکه ۵۰ درصد میشه."
+"SYS_00TRK_08_03","Flip a coin to turn one glass into either Water or Hellspirytus.
+The coin spins at 25% speed.","یه سکه بنداز تا یه لیوان یا آب بشه یا هلاسپیریتوس.
+سرعت چرخش سکه ۲۵ درصد میشه."
+"SYS_00TRK_08_04","Flip a coin to turn one glass into either Water or Hellspirytus.
+The coin spins at 10% speed.","یه سکه بنداز تا یه لیوان یا آب بشه یا هلاسپیریتوس.
+سرعت چرخش سکه ۱۰ درصد میشه."
+"SYS_00TRK_09_00","Pukey Kiss","بوسه استفراغی"
+"SYS_00TRK_09_01","Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will be empty.","مستی ای که این نوبت میگیری رو میندازه گردن فم سول و مستقیم میری مرحله انتخاب لیوان. بعد از کشیدن بعدی، دستت خالی میشه."
+"SYS_00TRK_09_02","Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will hold only 1 Check.","مستی ای که این نوبت میگیری رو میندازه گردن فم سول و مستقیم میری مرحله انتخاب لیوان. بعد از کشیدن بعدی، دستت فقط ۱ چک داره."
+"SYS_00TRK_09_03","Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will hold only 2 Checks.","مستی ای که این نوبت میگیری رو میندازه گردن فم سول و مستقیم میری مرحله انتخاب لیوان. بعد از کشیدن بعدی، دستت فقط ۲ چک داره."
+"SYS_00TRK_09_04","Shifts this turn's intoxication gain onto Femme Soule and moves straight to glass selection; after the next draw, your hand will hold only 3 Checks.","مستی ای که این نوبت میگیری رو میندازه گردن فم سول و مستقیم میری مرحله انتخاب لیوان. بعد از کشیدن بعدی، دستت فقط ۳ چک داره."
+"SYS_00TRK_10_00","Resetting Shot","شات ریست"
+"SYS_00TRK_10_01","Drunken Deception cards in your hand will turn into random ones from the current card pool.","کارت های فریب مستی توی دستت تبدیل به کارت های تصادفی از مجموعه کارت های فعلی میشن."
+"SYS_00TRK_10_02","Drunken Deception cards in your hand will turn into random ones from the current card pool.
+25% chance to also gain a Check.","کارت های فریب مستی توی دستت تبدیل به کارت های تصادفی از مجموعه کارت های فعلی میشن.
+۲۵ درصد احتمال داره یه چک هم بگیری."
+"SYS_00TRK_10_03","Drunken Deception cards in your hand will turn into random ones from the current card pool.
+50% chance to also gain a Check.","کارت های فریب مستی توی دستت تبدیل به کارت های تصادفی از مجموعه کارت های فعلی میشن.
+۵۰ درصد احتمال داره یه چک هم بگیری."
+"SYS_00TRK_10_04","Drunken Deception cards in your hand will turn into random ones from the current card pool.
+Also gain a Check.","کارت های فریب مستی توی دستت تبدیل به کارت های تصادفی از مجموعه کارت های فعلی میشن.
+یه چک هم میگیری."
+"SYS_00TRK_101_00_01","Demon's Liver Lv. 1","جگر دیو لِوِل ۱"
+"SYS_00TRK_101_00_02","Demon's Liver Lv. 2","جگر دیو لِوِل ۲"
+"SYS_00TRK_101_00_03","Demon's Liver Lv. 3","جگر دیو لِوِل ۳"
+"SYS_00TRK_101_00_04","Demon's Liver Lv. MAX","جگر دیو لِوِل مکس"
+"SYS_00TRK_101_01","When you drink a glass, your intoxication gain is reduced by 1.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۱ تا کم میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_101_02","When you drink a glass, your intoxication gain is reduced by 2.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۲ تا کم میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_101_03","When you drink a glass, your intoxication gain is reduced by 3.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۳ تا کم میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_101_04","When you drink a glass, your intoxication gain is reduced by 4.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۴ تا کم میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_201_00_01","Bad Buzz Lv. 1","کیف بد لِوِل ۱"
+"SYS_00TRK_201_00_02","Bad Buzz Lv. 2","کیف بد لِوِل ۲"
+"SYS_00TRK_201_00_03","Bad Buzz Lv. 3","کیف بد لِوِل ۳"
+"SYS_00TRK_201_00_04","Bad Buzz Lv. MAX","کیف بد لِوِل مکس"
+"SYS_00TRK_201_01","When you drink a glass, your intoxication gain is increased by 1.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۱ تا زیاد میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_201_02","When you drink a glass, your intoxication gain is increased by 2.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۲ تا زیاد میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_201_03","When you drink a glass, your intoxication gain is increased by 3.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۳ تا زیاد میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"SYS_00TRK_201_04","When you drink a glass, your intoxication gain is increased by 4.
+This card disappears after two turns.","وقتی یه لیوان میخوری، مستی ای که میگیری ۴ تا زیاد میشه.
+این کارت بعد از دو نوبت ناپدید میشه."
+"PAST_000_000","Humans are miserable.","آدم ها بدبختن."
+"PAST_000_010","They are born into injustice, suffer injustice, and meet an unjust end.
+That is their reality.","توی بی عدالتی به دنیا میان، توی بی عدالتی رنج میبرن و توی بی عدالتی تموم میشن.
+این واقعیتشونه."
+"PAST_000_020","Even when they fight reality, they rot in despair and oblivion.
+In the end, they curse it and seek salvation from a demon.
+Even if a moment's solace costs them their souls.","حتی وقتی با واقعیت میجنگن، توی ناامیدی و فراموشی میپوسن.
+آخرش لعنتش میکنن و دنبال رستگاری از یه دیو میگردن.
+حتی اگه یه لحظه آرامش به قیمت روحشون تموم شه."
+"PAST_000_030","—Choose life?
+—The wages of sin is death?
+—Resist the devil?","—زندگی رو انتخاب کن؟
+—مزد گناه مرگه؟
+—با دیو مقابله کن؟"
+"PAST_000_040","Righteousness is preached.
+But there are souls that righteousness cannot save.","درستکاری موعظه میشه.
+ولی روح هایی هستن که درستکاری نمیتونه نجاتشون بده."
+"PAST_000_050","Humans are born twice.
+The first time is to exist, but the second time is to live.","آدم ها دو بار به دنیا میان.
+بار اول برای اینکه باشن، بار دوم برای اینکه زندگی کنن."
+"PAST_000_060","Then is simply existing not enough?
+Even if it means rejecting a righteous life and falling into Hell.","پس فقط بودن کافی نیست؟
+حتی اگه یعنی زندگی درستکارانه رو رد کنی و بیفتی توی جهنم."
+"PAST_000_070","I am a demon.
+But there are souls that only I can save.","من یه دیوام.
+ولی روح هایی هستن که فقط من میتونم نجاتشون بدم."
+"PAST_000_080","Isn't that right, Darling?","درسته، نه، عزیزم؟"
+"PAST_010_000","Humans are incomprehensible.","آدم ها نامفهومن."
+"PAST_010_010","They give birth without reason, pray without reason, and curse without reason.
+That is their faith.","بی دلیل بچه میارن، بی دلیل دعا میکنن، بی دلیل نفرین میکنن.
+این ایمانشونه."
+"PAST_010_020","Human hope gave birth to me.
+But hope rots into despair.","امید آدم ها من رو به دنیا آورد.
+ولی امید توی ناامیدی میپوسه."
+"PAST_010_030","Blessings became curses,
+and faith in me became taboo.","برکت ها تبدیل به نفرین شدن،
+و ایمان به من شد تابو."
+"PAST_010_040","Fertility, love, life.
+The power of worship and praise rotted away and evaporated.","باروری، عشق، زندگی.
+قدرت پرستش و ستایش پوسید و بخار شد."
+"PAST_010_050","Intoxication, dreams, death.
+Only the power of earthly desire and temptation was distilled.","مستی، رویا، مرگ.
+فقط قدرت هوس و وسوسه زمینی تقطیر شد."
+"PAST_010_060","The light that once brought fruit to outstretched hands
+fell into darkness that rotted those very hands.","نوری که یه زمانی به دست های دراز شده میوه میرسوند
+توی تاریکی افتاد که همون دست ها رو میپوسوند."
+"PAST_010_070","The joy and praise that once surrounded me
+turned into endless madness and scorn.","شادی و تحسینی که یه زمانی دورم بود
+تبدیل شد به جنون و تحقیر بی پایان."
+"PAST_010_080","The ■■ who helped humans prosper with the blessings of fertility was gone.
+Only a demonic nature remained, corrupting them with the pleasures of intoxication.","■■ که با برکت های باروری به آدم ها کمک میکرد پیشرفت کنن رفته بود.
+فقط یه ذات دیویی موند که با لذت های مستی خرابشون میکنه."
+"PAST_010_090","I am no longer ■■.
+I am nothing but a lowly demon.","من دیگه ■■ نیستم.
+فقط یه دیو حقیرم."
+"PAST_020_000","Humans are beautiful.","آدم ها قشنگن."
+"PAST_020_010","Born fragile, they live with all their might and love with all their hearts.
+That is the nature of their souls.","شکننده به دنیا میان، با تمام توان زندگی میکنن و با تمام قلبشون عشق میورزن.
+این ذات روحشونه."
+"PAST_020_020","The worship of those beautiful souls gave birth to me.
+Then let me answer their wishes with abundance.","پرستش اون روح های قشنگ من رو به دنیا آورد.
+پس بذار آرزوهاشون رو به وفور برآورده کنم."
+"PAST_020_030","Blessings for prayers.
+Miracles for faith.","برای دعاها برکت.
+برای ایمان معجزه."
+"PAST_020_040","Fertility, love, life.
+The power of worship and praise fills me.","باروری، عشق، زندگی.
+قدرت پرستش و ستایش من رو پر میکنه."
+"PAST_020_050","Light for outstretched hands.
+Fruit for everything those hands nurture.","نور برای دست های دراز شده.
+میوه برای هر چیزی که اون دست ها پرورش میدن."
+"PAST_020_060","I am a goddess.
+Born to love, nurture, and bring prosperity to humans.","من یه الهه ام.
+به دنیا اومدم تا آدم ها رو دوست داشته باشم، پرورششون بدم و زندگیشون رو آباد کنم."
+"DEMO_LAST_SERIF","Love me down to the last drop.","تا آخرین قطره دوستم داشته باش."
+"DEMO_LAST_HEADLINE","THANK YOU FOR PLAYING","مرسی که بازی کردی"
+"DEMO_LAST_EXPLANATION","Thank you for playing the demo.
+The story ends here, but you can keep toasting with Femme Soule.","مرسی که دمو رو بازی کردی.
+داستان اینجا تموم میشه، ولی میتونی همچنان با فم سول به سلامتی بگی."
+"DEMO_LAST_CHOICE_YES","Keep Toasting","ادامه به سلامتی"
+"DEMO_LAST_CHOICE_NO","Return to Reality","برگرد به واقعیت"
+"END_000","PERDITION","هلاک ابدی"
+"END_000_VOICE","Now we're together forever, aren't we?","حالا برای همیشه با همیم، مگه نه؟"
+"END_010","LUSSURIA","لوسوریا"
+"END_010_VOICE","You got a little too drunk on me, didn't you?","زیادی از من مست شدی، نه؟"
+"END_020","RIVEDER LE STELLE","دیدن دوباره ستاره ها"
+"END_020_VOICE","Hell is waiting for you.","جهنم منتظرته."
+"END_030","COCYTUS","کوکیتوس"
+"END_030_VOICE","Don't worry. I'll overwrite it with my love.","نگران نباش. با عشقم روش رو بازنویسی میکنم."
+"END_040","DARLING DIED","عزیزم مرد"
+"END_040_VOICE","Sorry. I'll give the floor a good cleaning.","ببخشید. زمین رو حسابی تمیز میکنم."
+"END_050","SELF-POLLUTION","خودآلودگی"
+"END_050_VOICE","No finishing all by yourself!","تنهایی تمومش کردن ممنوعه!"
+"END_060","PANDORA'S BOX","جعبه پاندورا"
+"END_060_VOICE","Just die and forget all about it.","فقط بمیر و همه چیو فراموش کن."
+"END_070","BEHOLD, HELL IS WITHIN YOU","ببین، جهنم توی خودته"
+"END_070_VOICE","What you need is Hell.","چیزی که لازم داری جهنمه."
+"END_080","GODDESS REGAINED","الهه برگشت"
+"END_080_VOICE","Bye-bye.","بای بای."
+"END_090","PARADISE LOST","بهشت گمشده"
+"END_090_VOICE","Let's stay together forever and ever.","بیا تا ابد با هم بمونیم."
+"END_100","A TOAST TO HELL","به سلامتی جهنم"
+"END_100_VOICE","Did you savor every bit of Hell?","از تک تک لحظه های جهنم لذت بردی؟"
+"END_HEADING_BAD","BAD END","پایان بد"
+"END_HEADING_TRUE_Q","TRUE END?","پایان واقعی؟"
+"END_HEADING_TRUE","TRUE END","پایان واقعی"
+"END_HEADING_HAPPY","HAPPY END","پایان خوش"
+"SOULS_UNIQUE_PRIDE01_NAME","Prideful Soul Ⅰ","روح غرور Ⅰ"
+"SOULS_UNIQUE_PRIDE01_TEXT","Hell's liquor ""Lucifabsinthe"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Heaven or Hell"" Drunken Deception card during the next draw phase.","مشروب جهنم «لوسیفابسنت» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «بهشت یا جهنم» رو میگیری."
+"SOULS_UNIQUE_PRIDE02_NAME","Prideful Soul Ⅱ","روح غرور Ⅱ"
+"SOULS_UNIQUE_PRIDE02_TEXT","The ""Heaven or Hell"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect becomes available once your intoxication is high enough.","کارت فریب مستی «بهشت یا جهنم» تقویت میشه.
+اثر لِوِل ۲ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_PRIDE03_NAME","Prideful Soul Ⅲ","روح غرور Ⅲ"
+"SOULS_UNIQUE_PRIDE03_TEXT","The ""Heaven or Hell"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «بهشت یا جهنم» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_PRIDE04_NAME","Prideful Soul Ⅳ","روح غرور Ⅳ"
+"SOULS_UNIQUE_PRIDE04_TEXT","The ""Heaven or Hell"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «بهشت یا جهنم» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_PRIDE05_NAME","Prideful Soul Ⅴ","روح غرور Ⅴ"
+"SOULS_COMMON_PRIDE05_TEXT","During the next round, Hell's liquor ""Lucifabsinthe"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «لوسیفابسنت» بیشتر میشه."
+"SOULS_UNIQUE_SLOTH01_NAME","Slothful Soul Ⅰ","روح تنبلی Ⅰ"
+"SOULS_UNIQUE_SLOTH01_TEXT","Hell's liquor ""Belphemead"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Bell of Confusion"" Drunken Deception card during the next draw phase.","مشروب جهنم «بلفغمید» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «زنگ گیجی» رو میگیری."
+"SOULS_UNIQUE_SLOTH02_NAME","Slothful Soul Ⅱ","روح تنبلی Ⅱ"
+"SOULS_UNIQUE_SLOTH02_TEXT","The ""Bell of Confusion"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect becomes available once your intoxication is high enough.","کارت فریب مستی «زنگ گیجی» تقویت میشه.
+اثر لِوِل ۲ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_SLOTH03_NAME","Slothful Soul Ⅲ","روح تنبلی Ⅲ"
+"SOULS_UNIQUE_SLOTH03_TEXT","The ""Bell of Confusion"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «زنگ گیجی» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_SLOTH04_NAME","Slothful Soul Ⅳ","روح تنبلی Ⅳ"
+"SOULS_UNIQUE_SLOTH04_TEXT","The ""Bell of Confusion"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «زنگ گیجی» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_SLOTH05_NAME","Slothful Soul Ⅴ","روح تنبلی Ⅴ"
+"SOULS_COMMON_SLOTH05_TEXT","During the next round, Hell's liquor ""Belphemead"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «بلفغمید» بیشتر میشه."
+"SOULS_UNIQUE_LUST01_NAME","Lustful Soul Ⅰ","روح شهوت Ⅰ"
+"SOULS_UNIQUE_LUST01_TEXT","Hell's liquor ""Asmoretto"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Pukey Kiss"" Drunken Deception card during the next draw phase.","مشروب جهنم «آسمورتو» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «بوسه استفراغی» رو میگیری."
+"SOULS_UNIQUE_LUST02_NAME","Lustful Soul Ⅱ","روح شهوت Ⅱ"
+"SOULS_UNIQUE_LUST02_TEXT","The ""Pukey Kiss"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect becomes available once your intoxication is high enough.","کارت فریب مستی «بوسه استفراغی» تقویت میشه.
+اثر لِوِل ۲ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_LUST03_NAME","Lustful Soul Ⅲ","روح شهوت Ⅲ"
+"SOULS_UNIQUE_LUST03_TEXT","The ""Pukey Kiss"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «بوسه استفراغی» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_LUST04_NAME","Lustful Soul Ⅳ","روح شهوت Ⅳ"
+"SOULS_UNIQUE_LUST04_TEXT","The ""Pukey Kiss"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «بوسه استفراغی» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_LUST05_NAME","Lustful Soul Ⅴ","روح شهوت Ⅴ"
+"SOULS_COMMON_LUST05_TEXT","During the next round, Hell's liquor ""Asmoretto"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «آسمورتو» بیشتر میشه."
+"SOULS_UNIQUE_WRATH01_NAME","Wrathful Soul Ⅰ","روح خشم Ⅰ"
+"SOULS_UNIQUE_WRATH01_TEXT","Hell's liquor ""Satavodka"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Breakthrough"" Drunken Deception card during the next draw phase.","مشروب جهنم «ساتاوودکا» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «شکستن» رو میگیری."
+"SOULS_UNIQUE_WRATH02_NAME","Wrathful Soul Ⅱ","روح خشم Ⅱ"
+"SOULS_UNIQUE_WRATH02_TEXT","The ""Breakthrough"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect will be unlocked depending on your intoxication.","کارت فریب مستی «شکستن» تقویت میشه.
+اثر لِوِل ۲ بسته به مستیت باز میشه."
+"SOULS_UNIQUE_WRATH03_NAME","Wrathful Soul Ⅲ","روح خشم Ⅲ"
+"SOULS_UNIQUE_WRATH03_TEXT","The ""Breakthrough"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «شکستن» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_WRATH04_NAME","Wrathful Soul Ⅳ","روح خشم Ⅳ"
+"SOULS_UNIQUE_WRATH04_TEXT","The ""Breakthrough"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «شکستن» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_WRATH05_NAME","Wrathful Soul Ⅴ","روح خشم Ⅴ"
+"SOULS_COMMON_WRATH05_TEXT","During the next round, Hell's liquor ""Satavodka"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «ساتاوودکا» بیشتر میشه."
+"SOULS_UNIQUE_GREED01_NAME","Greedy Soul Ⅰ","روح طمع Ⅰ"
+"SOULS_UNIQUE_GREED01_TEXT","Hell's liquor ""Mammotreau"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Demon's Blessing"" Drunken Deception card during the next draw phase.","مشروب جهنم «مامونترو» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «برکت دیو» رو میگیری."
+"SOULS_UNIQUE_GREED02_NAME","Greedy Soul Ⅱ","روح طمع Ⅱ"
+"SOULS_UNIQUE_GREED02_TEXT","The ""Demon's Blessing"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect becomes available once your intoxication is high enough.","کارت فریب مستی «برکت دیو» تقویت میشه.
+اثر لِوِل ۲ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_GREED03_NAME","Greedy Soul Ⅲ","روح طمع Ⅲ"
+"SOULS_UNIQUE_GREED03_TEXT","The ""Demon's Blessing"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «برکت دیو» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_GREED04_NAME","Greedy Soul Ⅳ","روح طمع Ⅳ"
+"SOULS_UNIQUE_GREED04_TEXT","The ""Demon's Blessing"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «برکت دیو» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_GREED05_NAME","Greedy Soul Ⅴ","روح طمع Ⅴ"
+"SOULS_COMMON_GREED05_TEXT","During the next round, Hell's liquor ""Mammotreau"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «مامونترو» بیشتر میشه."
+"SOULS_UNIQUE_ENVY01_NAME","Envious Soul Ⅰ","روح حسادت Ⅰ"
+"SOULS_UNIQUE_ENVY01_TEXT","Hell's liquor ""Leviavit"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Resetting Shot"" Drunken Deception card during the next draw phase.","مشروب جهنم «لویاویت» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «شات ریست» رو میگیری."
+"SOULS_UNIQUE_ENVY02_NAME","Envious Soul Ⅱ","روح حسادت Ⅱ"
+"SOULS_UNIQUE_ENVY02_TEXT","The ""Resetting Shot"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect becomes available once your intoxication is high enough.","کارت فریب مستی «شات ریست» تقویت میشه.
+اثر لِوِل ۲ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_ENVY03_NAME","Envious Soul Ⅲ","روح حسادت Ⅲ"
+"SOULS_UNIQUE_ENVY03_TEXT","The ""Resetting Shot"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «شات ریست» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_ENVY04_NAME","Envious Soul Ⅳ","روح حسادت Ⅳ"
+"SOULS_UNIQUE_ENVY04_TEXT","The ""Resetting Shot"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «شات ریست» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_ENVY05_NAME","Envious Soul Ⅴ","روح حسادت Ⅴ"
+"SOULS_COMMON_ENVY05_TEXT","During the next round, Hell's liquor ""Leviavit"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «لویاویت» بیشتر میشه."
+"SOULS_UNIQUE_GLUTTONY01_NAME","Gluttonous Soul Ⅰ","روح پرخوری Ⅰ"
+"SOULS_UNIQUE_GLUTTONY01_TEXT","Hell's liquor ""Beelzebourbon"" can now show up in Russian roulette.
+After you drink it, you will obtain the ""Doping"" Drunken Deception card during the next draw phase.","مشروب جهنم «بعلزبولبوربن» حالا میتونه توی رولت روسی ظاهر بشه.
+بعد از اینکه خوردیش، توی مرحله کشیدن کارت بعدی کارت فریب مستی «دوپینگ» رو میگیری."
+"SOULS_UNIQUE_GLUTTONY02_NAME","Gluttonous Soul Ⅱ","روح پرخوری Ⅱ"
+"SOULS_UNIQUE_GLUTTONY02_TEXT","The ""Doping"" Drunken Deception card will be enhanced.
+Its Lv. 2 effect becomes available once your intoxication is high enough.","کارت فریب مستی «دوپینگ» تقویت میشه.
+اثر لِوِل ۲ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_GLUTTONY03_NAME","Gluttonous Soul Ⅲ","روح پرخوری Ⅲ"
+"SOULS_UNIQUE_GLUTTONY03_TEXT","The ""Doping"" Drunken Deception card will be enhanced.
+Its Lv. 3 effect becomes available once your intoxication is high enough.","کارت فریب مستی «دوپینگ» تقویت میشه.
+اثر لِوِل ۳ وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_UNIQUE_GLUTTONY04_NAME","Gluttonous Soul Ⅳ","روح پرخوری Ⅳ"
+"SOULS_UNIQUE_GLUTTONY04_TEXT","The ""Doping"" Drunken Deception card will be enhanced.
+Its Lv. MAX effect becomes available once your intoxication is high enough.","کارت فریب مستی «دوپینگ» تقویت میشه.
+اثر لِوِل مکس وقتی مستیت به اندازه کافی بالا بره فعال میشه."
+"SOULS_COMMON_GLUTTONY05_NAME","Gluttonous Soul Ⅴ","روح پرخوری Ⅴ"
+"SOULS_COMMON_GLUTTONY05_TEXT","During the next round, Hell's liquor ""Beelzebourbon"" will be more likely to show up.","توی راند بعدی، احتمال ظاهر شدن مشروب جهنم «بعلزبولبوربن» بیشتر میشه."
+"SOULS_UNIQUE_DAREKA01_NAME","Lost Soul Ⅰ","روح گمشده Ⅰ"
+"SOULS_UNIQUE_DAREKA01_TEXT","The ""Check,"" ""Double-Fist,"" and ""Cool Off"" Drunken Deception cards will be enhanced. Their Lv. 2 effects become available once your intoxication is high enough.","کارت های فریب مستی «چک»، «دو دستی» و «خنک شو» تقویت میشن. وقتی مستیت به اندازه کافی بالا بره، اثر لِوِل ۲ شون فعال میشه."
+"SOULS_UNIQUE_DAREKA02_NAME","Lost Soul Ⅱ","روح گمشده Ⅱ"
+"SOULS_UNIQUE_DAREKA02_TEXT","The ""Check,"" ""Double-Fist,"" and ""Cool Off"" Drunken Deception cards will be enhanced, and their Lv. 3 effects become available once your intoxication is high enough.","کارت های فریب مستی «چک»، «دو دستی» و «خنک شو» تقویت میشن و وقتی مستیت به اندازه کافی بالا بره، اثر لِوِل ۳ شون فعال میشه."
+"SOULS_UNIQUE_DAREKA03_NAME","Lost Soul Ⅲ","روح گمشده Ⅲ"
+"SOULS_UNIQUE_DAREKA03_TEXT","The ""Check,"" ""Double-Fist,"" and ""Cool Off"" Drunken Deception cards will be enhanced, and their Lv. MAX effects become available once your intoxication is high enough.","کارت های فریب مستی «چک»، «دو دستی» و «خنک شو» تقویت میشن و وقتی مستیت به اندازه کافی بالا بره، اثر لِوِل مکس شون فعال میشه."
+"SOULS_COMMON_MISER01_NAME","Miser's Soul","روح خسیس"
+"SOULS_COMMON_MISER01_TEXT","For the next round only, coins gained will be doubled.","فقط برای راند بعدی، سکه هایی که به دست میاری دو برابر میشن."
+"SOULS_COMMON_REJECTION01_NAME","Intolerant Soul","روح بی تحمل"
+"SOULS_COMMON_REJECTION01_TEXT","For the next round only, you can use ""Change"" one additional time per turn at no cost.","فقط برای راند بعدی، هر نوبت میتونی یه بار بیشتر و رایگان از «عوض کن» استفاده کنی."
+"SOULS_COMMON_DRUNKARD01_NAME","Drunkard's Soul","روح مست"
+"SOULS_COMMON_DRUNKARD01_TEXT","For the next round only, your max intoxication will be increased by 6.","فقط برای راند بعدی، حداکثر مستیت ۶ تا زیاد میشه."
+"SOULS_COMMON_BLESSED01_NAME","Blessed Soul","روح متبرک"
+"SOULS_COMMON_BLESSED01_TEXT","For the next round only, your starting hand size will be increased by 1.
+Also, the Drunken Deception cards' required intoxication will be decreased by 3.","فقط برای راند بعدی، تعداد کارت اول دستت ۱ تا بیشتر میشه.
+مستی لازم کارت های فریب مستی هم ۳ تا کم میشه."
+"SOULS_UNIQUE_CHARITY01_NAME","Benevolent Soul","روح خیرخواه"
+"SOULS_UNIQUE_CHARITY01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_HOPE01_NAME","Hopeful Soul","روح امیدوار"
+"SOULS_UNIQUE_HOPE01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_FAITH01_NAME","Faithful Soul","روح با ایمان"
+"SOULS_UNIQUE_FAITH01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_PRUDENCE01_NAME","Prudent Soul","روح محتاط"
+"SOULS_UNIQUE_PRUDENCE01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_JUSTICE01_NAME","Just Soul","روح عادل"
+"SOULS_UNIQUE_JUSTICE01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_COURAGE01_NAME","Courageous Soul","روح شجاع"
+"SOULS_UNIQUE_COURAGE01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_ORDER01_NAME","Disciplined Soul","روح منظم"
+"SOULS_UNIQUE_ORDER01_TEXT","Your max intoxication will be increased by 5.","حداکثر مستیت ۵ تا زیاد میشه."
+"SOULS_UNIQUE_ICE01_NAME","Cursed Soul Ⅰ","روح نفرین شده Ⅰ"
+"SOULS_UNIQUE_ICE01_TEXT","Your max intoxication will be increased by 5.
+You can use ""Change"" one additional time per turn at no cost.","حداکثر مستیت ۵ تا زیاد میشه.
+هر نوبت میتونی یه بار بیشتر و رایگان از «عوض کن» استفاده کنی."
+"SOULS_UNIQUE_ICE02_NAME","Cursed Soul Ⅱ","روح نفرین شده Ⅱ"
+"SOULS_UNIQUE_ICE02_TEXT","Your max intoxication will be increased by 8.
+You can use ""Change"" one additional time per turn at no cost.","حداکثر مستیت ۸ تا زیاد میشه.
+هر نوبت میتونی یه بار بیشتر و رایگان از «عوض کن» استفاده کنی."
+"SOULS_UNIQUE_ICE03_NAME","Cursed Soul Ⅲ","روح نفرین شده Ⅲ"
+"SOULS_UNIQUE_ICE03_TEXT","Your max intoxication will be increased by 12.
+You can use ""Change"" one additional time per turn at no cost.","حداکثر مستیت ۱۲ تا زیاد میشه.
+هر نوبت میتونی یه بار بیشتر و رایگان از «عوض کن» استفاده کنی."
+"SOULS_SPECIAL_SILVER01_NAME","Silver Soul","روح نقره ای"
+"SOULS_SPECIAL_SILVER01_TEXT","Your max hand size will be increased by 1.
+You will be able to bring forth a special key.","حداکثر تعداد کارت دستت ۱ تا بیشتر میشه.
+میتونی یه کلید ویژه بیرون بیاری."
+"SOULS_SPECIAL_GOLD01_NAME","Golden Soul","روح طلایی"
+"SOULS_SPECIAL_GOLD01_TEXT","Your max hand size will be increased by 1.
+You will be able to bring forth a special key.","حداکثر تعداد کارت دستت ۱ تا بیشتر میشه.
+میتونی یه کلید ویژه بیرون بیاری."
+"SYS_01RUL_PV_00","Got Something Fun","یه چیز باحال گیر آوردم"
+"SYS_01RUL_PV_01","Adds Spiritum (ABV Level 9) to the menu","اسپیریتوم (درجه الکل ۹) رو به منو اضافه میکنه"
+"SYS_01RUL_01_00","Double","دو برابر"
+"SYS_01RUL_01_01","Coins earned and spent are doubled. The ABV of every drink is doubled.
+Progress toward triggering Femme's Deception is also doubled.","سکه هایی که به دست میاری و خرج میکنی دو برابر میشن. درجه الکل همه مشروب ها هم دو برابر میشه.
+پیشرفت برای فعال شدن فریب فم هم دو برابر میشه."
+"SYS_01RUL_02_00","Triple","سه برابر"
+"SYS_01RUL_02_01","Coins earned and spent are tripled. The ABV of every drink is tripled.
+Femme's Deception will trigger next turn.","سکه هایی که به دست میاری و خرج میکنی سه برابر میشن. درجه الکل همه مشروب ها هم سه برابر میشه.
+فریب فم نوبت بعد فعال میشه."
+"SYS_01RUL_03_00","Water Chaser","آب بعد از مشروب"
+"SYS_01RUL_03_01","""Water"" will be added to the bottle options.
+Its default ABV is -3.","«آب» به گزینه های بطری اضافه میشه.
+درجه الکل پیش فرضش منفی ۳ هست."
+"SYS_01RUL_04_00","Hellspirytus","هلاسپیریتوس"
+"SYS_01RUL_04_01","""Hellspirytus"" will be added to the bottle options.
+Its default ABV is 9.","«هلاسپیریتوس» به گزینه های بطری اضافه میشه.
+درجه الکل پیش فرضش ۹ هست."
+"SYS_01RUL_05_00","Inferno Seven","اینفرنو هفت"
+"SYS_01RUL_05_01","House Special drinks are twice as likely to show up.","احتمال ظاهر شدن مشروب های ویژه بار دو برابر میشه."
+"SYS_01RUL_06_00","Astaquila","آستاتکیلا"
+"SYS_01RUL_06_01","Femme's intoxication is halved, and ""Astaquila"" will be added to the bottle options.
+Its default ABV equals Femme's (now halved) intoxication.","مستی فم نصف میشه، و «آستاتکیلا» به گزینه های بطری اضافه میشه.
+درجه الکل پیش فرضش برابر با مستی فمه (که الان نصف شده)."
+"SYS_01RUL_07_00","Chaos Trick","فریب آشوب"
+"SYS_01RUL_07_01","Every Drunken Deception card in your hand turns into a random one.
+(""Demon's Liver"" and ""Bad Buzz"" are excluded.)","همه کارت های فریب مستی توی دستت تبدیل به یه کارت تصادفی میشن.
+(«جگر دیو» و «کیف بد» مستثنی هستن.)"
+"SYS_01RUL_08_00","Sudden Death","مرگ ناگهانی"
+"SYS_01RUL_08_01","Bottle options will be limited to those with ABV 5 or higher.","گزینه های بطری فقط محدود میشه به مشروب هایی که درجه الکلشون ۵ به بالاست."
+"SYS_01RUL_09_00","Brain Fog","مه مغزی"
+"SYS_01RUL_09_01","The intoxication requirement for Drunken Deception cards increases by 20.","مستی لازم برای کارت های فریب مستی ۲۰ تا زیاد میشه."
+"SYS_01RUL_11_00","Armageddon","آخرالزمان"
+"SYS_01RUL_11_01","Bottle options will be limited to just ""Water"" and ""Hellspirytus.""
+Their default ABVs are -3 and 9.","گزینه های بطری فقط به «آب» و «هلاسپیریتوس» محدود میشه.
+درجه الکل پیش فرضشون منفی ۳ و ۹ هست."
+"SYS_01RUL_12_00","Limit","محدودیت"
+"SYS_01RUL_12_01","You will only be able to use one random type of Drunken Deception card this turn.","این نوبت فقط میتونی از یه نوع تصادفی کارت فریب مستی استفاده کنی."
+"SYS_01RUL_13_00","Demon's Decree","فرمان دیو"
+"SYS_01RUL_13_01","Femme's Intoxication decreases by the ABV number of the drink she consumes.","مستی فم به اندازه درجه الکل مشروبی که میخوره کم میشه."
+"SYS_01RUL_14_00","Last Call","آخرین دور"
+"SYS_01RUL_14_01","Femme can only be defeated by an Overkill (exceeding Max Intoxication by +10).
+If it's not an Overkill, exceeding Max Intoxication will instead reset her Intoxication to Max Intoxication -6.","فم رو فقط با زیاده روی (۱۰ واحد بیشتر از حداکثر مستی) میشه شکست داد.
+اگه زیاده روی نباشه، با رد کردن حداکثر مستی، مستیش برمیگرده به حداکثر مستی منهای ۶."
+"SYS_01RUL_15_00","Hangover","خماری"
+"SYS_01RUL_15_01","A random card in your hand will turn into a ""Bad Buzz.""
+""Bad Buzz"" increases intoxication gain.","یه کارت تصادفی توی دستت تبدیل به «کیف بد» میشه.
+«کیف بد» مستی ای که میگیری رو بیشتر میکنه."
+"SYS_01RUL_16_00","Blind Shuffle","بُر با چشم بسته"
+"SYS_01RUL_16_01","Your usable Drunken Deception cards are turned face down and shuffled.","کارت های قابل استفاده فریب مستی برمیگردن پشت و قاطی میشن."
+"SYS_01RUL_17_00","Femme's Blessing","برکت فم"
+"SYS_01RUL_17_01","Unless you drink alcohol stronger than Femme's, your Max Intoxication decreases by 10.","اگه مشروبی قوی تر از مال فم نخوری، حداکثر مستیت ۱۰ تا کم میشه."
+"SYS_01RUL_18_00","Prohibition","ممنوعیت"
+"SYS_01RUL_18_01","For this turn only, random cards in your hand will be unusable.","فقط برای همین نوبت، چند تا کارت تصادفی توی دستت غیرقابل استفاده میشن."
+"SYS_01RUL_19_00","Trick Tax","مالیات فریب"
+"SYS_01RUL_19_01","Drunken Deception cards will require coins to use.","استفاده از کارت های فریب مستی سکه میخواد."
+"BAR_F_START000_PHASE000_000","Darling, what a thrilling round that was.
+Let's have lots of fun next time too...","عزیزم، چه راند هیجان انگیزی بود.
+دفعه بعد هم خیلی خوش بگذرونیم..."
+"BAR_F_START000_PHASE000_010","I lost... But with you, Darling,
+I could probably go again and again... as many times as you want?","باختم... ولی با تو، عزیزم،
+احتمالا میتونم باز و باز ادامه بدم... هر چند بار که بخوای؟"
+"BAR_F_START000_PHASE000_020","You beat me again, Darling.
+I could get hooked on letting it all out...","بازم من رو بردی، عزیزم.
+ممکنه به بالا آوردن همه چی عادت کنم..."
+"BAR_F_START000_PHASE000_030","Losing, dying, falling from grace...
+None of it matters if I get to be with you, Darling.","باختن، مردن، از چشم افتادن...
+اگه بتونم با تو باشم هیچ کدوم مهم نیست، عزیزم."
+"BAR_F_START000_PHASE000_040","I lost... But I swear,
+I won't let this end until you die...","باختم... ولی قسم میخورم،
+تا وقتی نمردی نمیذارم تموم بشه..."
+"BAR_F_START000_PHASE000_050","I lost. But the night's just getting started.
+Let's make it one hell of a night you'll never forget...","باختم. ولی شب تازه داره شروع میشه.
+بیا یه شب جهنمی بسازیم که هیچوقت فراموشش نکنی..."
+"BAR_F_START000_PHASE000_060","What happens when the liquor makes you puke?
+Hee hee. Another toast begins, that's all...","وقتی مشروب وادارت میکنه بالا بیاری چی میشه؟
+هی هی. فقط یه به سلامتی دیگه شروع میشه، همین..."
+"BAR_F_START000_PHASE000_070","Next time, I promise,
+I'll satisfy you, Darling...","دفعه بعد، قول میدم،
+رضایتت رو جلب کنم، عزیزم..."
+"BAR_F_START000_PHASE000_080","Darling, aren't you about ready to let it all out too?
+It'll be such a relief... everything, soul and all...","عزیزم، تو هم کم کم آماده نیستی همه شو بالا بیاری؟
+خیلی حالت سبک میشه... همه چی، با روح و همه..."
+"BAR_F_START000_PHASE000_090","Hee hee. Just the warm-up. It gets good after puking.
+We're drinking until you die, Darling...","هی هی. فقط گرم کردن بود. بعد از بالا آوردن خوب میشه.
+تا مرگت مشروب میخوریم، عزیزم..."
+"BAR_F_START000_PHASE000_100","More... more... mo-o-ore.
+I want to keep toasting with you till death, Darling...","بیشتر... بیشتر... بیشششتر.
+میخوام تا مرگ با تو به سلامتی بگم، عزیزم..."
+"BAR_F_START010_PHASE000_000","When you want more, come talk to me.","وقتی بیشتر خواستی، بیا با من حرف بزن."
+"BAR_F_START010_PHASE000_010","Let me know when you're ready, Darling.","عزیزم، هر وقت آماده بودی خبرم کن."
+"BAR_F_START010_PHASE000_020","Oh, I can tell. You're not satisfied at all, are you?
+Let's drink lots more together.","اوه، خوب میفهمم. اصلا راضی نیستی، نه؟
+بیا با هم خیلی بیشتر مشروب بخوریم."
+"BAR_F_START010_PHASE000_030","Darling, Darling, Darling.
+Hurry, I want you... I want your soul.","عزیزم، عزیزم، عزیزم.
+زود باش، تو رو میخوام... روحت رو میخوام."
+"BAR_F_START010_PHASE000_040","If you can't live sober,
+then just drink yourself to death!","اگه نمیتونی هشیار زندگی کنی،
+پس همینطور مشروب بخور تا بمیری!"
+"BAR_F_START010_PHASE000_050","Hell is kinder than reality. You don't even have to live.
+So hurry up and die too, Darling. Let's fall together.","جهنم از واقعیت مهربون تره. حتی لازم نیست زندگی کنی.
+پس تو هم زود بمیر، عزیزم. بیا با هم سقوط کنیم."
+"BAR_F_START010_PHASE000_060","You don't have to live. Just existing earns a gold star.
+So let's toast again and again in Hell.","لازم نیست زندگی کنی. همین که وجود داری یه ستاره طلایی میگیری.
+پس بیا توی جهنم باز و باز به سلامتی بگیم."
+"BAR_F_NEXTBATTLE_PHASE000_000","Hee hee. So, shall we pick up where we left off?","هی هی. خب، از همون جا که ول کردیم ادامه بدیم؟"
+"BAR_F_NEXTBATTLE_PHASE000_010","Want Hell's liquor to make you feel good enough to die?","میخوای مشروب جهنم حالت رو اونقدر خوب کنه که بمیری؟"
+"BAR_F_NEXTBATTLE_PHASE000_020","Ready to say cheers, Darling?","آماده به سلامتی گفتنی، عزیزم؟"
+"BAR_F_NEXTBATTLE_PHASE000_030","Bottoms up.","تا تهش!"
+"BAR_F_NEXTBATTLE_PHASE000_040","Drink! Drink! Driiink!","بخور! بخور! بخووور!"
+"BAR_F_NEXTBATTLE_PHASE000_050","To be, or not to be? Oh, to drink, obviously.","بودن یا نبودن؟ اوه، معلومه که باید بخوریم."
+"BAR_F_NEXTBATTLE_PHASE000_060","Hee hee. In the mood to do it with me?","هی هی. هوس کردی با من انجامش بدی؟"
+"BAR_F_NEXTBATTLE_PHASE000_070","Darling, I'll get you drunk on Hell's liquor.
+Drunk enough to die.","عزیزم، با مشروب جهنم مستت میکنم.
+انقدر مست که بمیری."
+"BAR_F_NEXTBATTLE_PHASE000_080","Hurry, let's do it. Hearts racing, heads floating,
+I'll let you finish happy.","زود باش، انجامش بدیم. دل هامون تند میزنه، سرامون شناوره،
+میذارم خوش و خرم تمومش کنی."
+"BAR_F_NEXTBATTLE_PHASE000_090","Been to the restroom? Said your prayers?
+All set to puke your guts out on Hell's liquor?","دستشویی رفتی؟ دعاهات رو کردی؟
+کاملا آماده ای با مشروب جهنم دل و روده ت رو بالا بیاری؟"
+"BAR_F_NEXTBATTLE_PHASE000_100","The key's over here.","کلید این طرفه."
+"BAR_F_NEXTBATTLE_PHASE000_110","Are you ready?","آماده ای؟"
+"BAR_F_NEXTBATTLE_PHASE000_115","I'm ready","آماده ام"
+"BAR_F_NEXTBATTLE_PHASE000_120","Okay. Let's do
+lots of sinful things together...","باشه. بیا
+کلی کار گناه آلود با هم بکنیم..."
+"BAR_F_NEXTBATTLE_PHASE000_125","Not yet","هنوز نه"
+"BAR_F_NEXTBATTLE_PHASE000_130","Aww... Making me wait? You're so mean...","اوه... منتظرم میذاری؟ چقدر بدجنسی..."
+"BAR_F_NEXTBATTLE_PHASE000_135","Enter the room","برو توی اتاق"
+"BAR_F_NEXTBATTLE_PHASE020_000","Darling... The key to the door is right here...","عزیزم... کلید درست همینجاست..."
+"SYS_02BOT_10_00","Hellmouth","هلماوث"
+"SYS_02BOT_20_00","Hellquila","هلکیلا"
+"SYS_02BOT_30_00","Water","آب"
+"SYS_02BOT_40_00","Hellspirytus","هلاسپیریتوس"
+"SYS_02BOT_50_00","Lucifabsinthe","لوسیفابسنت"
+"SYS_02BOT_60_00","Belphemead","بلفغمید"
+"SYS_02BOT_70_00","Asmoretto","آسمورتو"
+"SYS_02BOT_80_00","Satavodka","ساتاوودکا"
+"SYS_02BOT_90_00","Mammotreau","مامونترو"
+"SYS_02BOT_100_00","Leviavit","لویاویت"
+"SYS_02BOT_110_00","Beelzebourbon","بعلزبولبوربن"
+"SYS_02BOT_120_00","Astaquila","آستاتکیلا"

@@ -23,6 +23,7 @@
 | Drunken Deception | فریب مستی |
 | Femme's Deception | فریب فم |
 | LEVEL | لِوِل |
+| Lv. / Lv. MAX | لِوِل / لِوِل مکس |
 | Round | راند |
 | Showdown | رویارویی |
 | Coins | سکه |
@@ -32,7 +33,10 @@
 | Cursed Soul | روح نفرین شده |
 | Lustful Soul | روح شهوت |
 | Lock In | قفلش کن |
+| Change | عوض کن |
 | Hand (کارت) | دست |
+| ABV | درجه الکل |
+| Overkill | زیاده روی |
 
 ## اسم مشروب‌ها
 
@@ -49,6 +53,7 @@
 | Leviavit | لویاویت |
 | Beelzebourbon | بعلزبولبوربن |
 | Astaquila | آستاتکیلا |
+| Spiritum | اسپیریتوم |
 
 ## روح‌ها (Bar_Souls)
 
@@ -75,6 +80,43 @@
 | Disciplined Soul | روح منظم |
 | Sin of Pride / Sloth / Lust / Wrath / Greed / Envy / Gluttony | گناه غرور / تنبلی / شهوت / خشم / طمع / حسادت / پرخوری |
 
+## کارت‌های فریب مستی (Trick)
+
+| انگلیسی | فارسی |
+|---|---|
+| Check | چک |
+| Double-Fist | دو دستی |
+| Cool Off | خنک شو |
+| Demon's Blessing | برکت دیو |
+| Bell of Confusion | زنگ گیجی |
+| Breakthrough | شکستن |
+| Doping | دوپینگ |
+| Heaven or Hell | بهشت یا جهنم |
+| Pukey Kiss | بوسه استفراغی |
+| Resetting Shot | شات ریست |
+| Demon's Liver | جگر دیو |
+| Bad Buzz | کیف بد |
+
+## قواعد فم (FamRule)
+
+| انگلیسی | فارسی |
+|---|---|
+| Double / Triple | دو برابر / سه برابر |
+| Water Chaser | آب بعد از مشروب |
+| Inferno Seven | اینفرنو هفت |
+| Chaos Trick | فریب آشوب |
+| Sudden Death | مرگ ناگهانی |
+| Brain Fog | مه مغزی |
+| Armageddon | آخرالزمان |
+| Limit | محدودیت |
+| Demon's Decree | فرمان دیو |
+| Last Call | آخرین دور |
+| Hangover | خماری |
+| Blind Shuffle | بُر با چشم بسته |
+| Femme's Blessing | برکت فم |
+| Prohibition | ممنوعیت |
+| Trick Tax | مالیات فریب |
+
 ## قواعد ترجمه
 
 - فارسی محاوره‌ای، خودمونی؛ نه کتابی نه رسمی.
@@ -85,3 +127,4 @@
 - اسم زبان‌های منو (English، 日本語، Українська و…) ترجمه نمی‌شن؛ خود زبان‌ها این‌طور می‌خوان.
 - اصطلاح‌های تخصصی UI (FPS، V-Sync، QWERTY) هم دست نخورده می‌مونن.
 - ارقام رومی اسم روح‌ها (Ⅰ تا Ⅴ) دست نخورده می‌مونن.
+- افعال/اصطلاح‌های سیستمی کوتاه و روون: «فورا مرحله انتخاب لیوان رو شروع میکنه»، «توی مرحله کشیدن کارت».
