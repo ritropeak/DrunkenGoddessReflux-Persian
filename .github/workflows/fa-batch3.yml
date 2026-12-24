@@ -1,0 +1,46 @@
+name: fa-batch3
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'translations/_fa_payload_*.b64'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check payload
+        id: check
+        run: if [ -f translations/_fa_payload_1.b64 ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "go=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Apply
+        if: steps.check.outputs.go == '1'
+        run: |
+          python3 - <<'PY'
+          import base64,lzma,json,pathlib,hashlib,csv,io
+          p=''.join(pathlib.Path('translations/_fa_payload_%d.b64'%i).read_text().strip() for i in (1,))
+          assert hashlib.sha256(p.encode()).hexdigest()=='c4af8a764ad03363b9bd531f00734404e4f86d4197528c956dbe011ce2231d28'
+          data=json.loads(lzma.decompress(base64.b64decode(p)).decode('utf-8'))
+          cur=pathlib.Path('translations/fa.csv').read_text(encoding='utf-8')
+          assert hashlib.sha256(cur.encode()).hexdigest()=='fe71050d4d6f76b42335aeb8d8d6c47b3299d9c1ba94350d259f23c89277a6ab'
+          assert cur.endswith('\n')
+          full=cur+data['append_fa']
+          rows=list(csv.reader(io.StringIO(full)))
+          assert len(rows)==1449, len(rows)
+          assert len({r[0] for r in rows[1:]})==1448
+          assert '\u200c' not in ''.join(r[2] for r in rows[1:])
+          assert hashlib.sha256(full.encode()).hexdigest()=='0639f7f2462756cfb8c2cabf43f6ceb986769418fc62d504e9817f8c945b1967'
+          pathlib.Path('translations/fa.csv').write_text(full,encoding='utf-8')
+          pathlib.Path('docs/STATUS-FA.md').write_text(data['docs/STATUS-FA.md'],encoding='utf-8')
+          pathlib.Path('docs/GLOSSARY-FA.md').write_text(data['docs/GLOSSARY-FA.md'],encoding='utf-8')
+          PY
+      - name: Commit
+        if: steps.check.outputs.go == '1'
+        run: |
+          git config user.name "ritropeak"
+          git config user.email "ritropeak@users.noreply.github.com"
+          git add translations/fa.csv docs/STATUS-FA.md docs/GLOSSARY-FA.md
+          git rm -q translations/_fa_payload_1.b64 .github/workflows/fa-batch3.yml
+          git commit -m "Batch 3: final Persian translations (323 keys) — 1448/1448"
+          git push
