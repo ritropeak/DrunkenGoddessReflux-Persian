@@ -1,0 +1,37 @@
+name: fa-batch2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'translations/_fa_payload_*.b64'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check payload
+        id: check
+        run: if [ -f translations/_fa_payload_1.b64 ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "go=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Apply
+        if: steps.check.outputs.go == '1'
+        run: |
+          python3 - <<'PY'
+          import base64,lzma,json,pathlib,hashlib
+          p=''.join(pathlib.Path('translations/_fa_payload_%d.b64'%i).read_text().strip() for i in (1,2,3))
+          assert hashlib.sha256(p.encode()).hexdigest()=='2ebfcb871567d9e7a973d70fb06ab83d300b9626372e4a6d92a7c81f0efeb20a'
+          data=json.loads(lzma.decompress(base64.b64decode(p)).decode('utf-8'))
+          for path,content in data.items():
+              pp=pathlib.Path(path); pp.parent.mkdir(parents=True,exist_ok=True)
+              pp.write_text(content,encoding='utf-8')
+          PY
+      - name: Commit
+        if: steps.check.outputs.go == '1'
+        run: |
+          git config user.name "ritropeak"
+          git config user.email "ritropeak@users.noreply.github.com"
+          git add translations/fa.csv docs/STATUS-FA.md docs/GLOSSARY-FA.md
+          git rm -q translations/_fa_payload_1.b64 translations/_fa_payload_2.b64 translations/_fa_payload_3.b64 .github/workflows/fa-batch2.yml
+          git commit -m "Batch 2: Persian translations for Battle, BarTalk, Event, Bar_Souls (797 keys)"
+          git push
