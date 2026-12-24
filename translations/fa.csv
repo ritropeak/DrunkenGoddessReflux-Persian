@@ -1,0 +1,523 @@
+"key","en","fa"
+"SYS_05BTN_ING_000","Change","عوض کن"
+"SYS_05BTN_ING_001","Lock In","قفلش کن"
+"SYS_05BTN_ING_030","Pick a Shot","یه شات انتخاب کن"
+"SYS_05BTN_ING_010","Challenge Bonus","جایزه چالش"
+"SYS_05BTN_ING_011","Base Score","امتیاز پایه"
+"SYS_05BTN_ING_012","Type Bonus","جایزه نوع"
+"SYS_05BTN_ING_013","House Special","ویژه بار"
+"SYS_05BTN_ING_020","Drunken Deception","فریب مستی"
+"SYS_05BTN_ING_021","Required Intoxication","مستی لازم"
+"SYS_05BTN_ING_022","Unavailable","در دسترس نیست"
+"SYS_05BTN_ING_040","Rule Change","تغییر قانون"
+"SYS_05BTN_ING_050","Change","عوض کن"
+"SYS_05BTN_ING_051","Accept","قبول"
+"SYS_05BTN_ING_060","Femme's Deception","فریب فم"
+"SYS_05BTN_ING_070","Overkill Bonus","جایزه زیاده روی"
+"SYS_05BTN_ING_080","Hand Size Limit Exceeded","تعداد کارت از حد مجاز بیشتر شد"
+"SYS_05BTN_ING_081","Discard","دور بریز"
+"SYS_05BTN_ING_090","View Status","دیدن وضعیت"
+"SYS_05BTN_ING_091","View Hand","دیدن دست"
+"SYS_05BTN_SET_000","SETTINGS","تنظیمات"
+"SYS_05BTN_SET_010","General Settings","تنظیمات کلی"
+"SYS_05BTN_SET_011","Sound Settings","تنظیمات صدا"
+"SYS_05BTN_SET_012","Language Settings","تنظیمات زبان"
+"SYS_05BTN_SET_020","Change general settings.","تنظیمات کلی رو عوض کن."
+"SYS_05BTN_SET_021","Change sound settings.","تنظیمات صدا رو عوض کن."
+"SYS_05BTN_SET_022","Change language settings.","تنظیمات زبان رو عوض کن."
+"SYS_05BTN_SET_030","Graphics Quality","کیفیت گرافیک"
+"SYS_05BTN_SET_031","Display Settings","تنظیمات نمایش"
+"SYS_05BTN_SET_032","Resolution","رزولوشن"
+"SYS_05BTN_SET_033","Frame Rate","فریم ریت"
+"SYS_05BTN_SET_034","Text Speed","سرعت متن"
+"SYS_05BTN_SET_035","Camera Sensitivity","حساسیت دوربین"
+"SYS_05BTN_SET_036","Invert Camera","دوربین برعکس"
+"SYS_05BTN_SET_ADD_000","Special Effects","جلوه های ویژه"
+"SYS_05BTN_SET_ADD_010","Exploration FOV","میدان دید هنگام گشتن"
+"SYS_05BTN_SET_ADD_020","Movement Speed","سرعت حرکت"
+"SYS_05BTN_SET_037","On","روشن"
+"SYS_05BTN_SET_038","Off","خاموش"
+"SYS_05BTN_SET_040","Master Volume","صدای کل"
+"SYS_05BTN_SET_041","Music","موسیقی"
+"SYS_05BTN_SET_042","Sound Effects","افکت های صوتی"
+"SYS_05BTN_SET_043","Voice","صدای دیالوگ"
+"SYS_05BTN_SET_050","Default","پیش فرض"
+"SYS_05BTN_SET_051","Confirm","تایید"
+"SYS_05BTN_SET_052","Back","برگشت"
+"SYS_05BTN_SET_060","Apply settings?","تنظیمات اعمال بشه؟"
+"SYS_05BTN_MNU_060","OK","باشه"
+"SYS_05BTN_SET_061","YES","آره"
+"SYS_05BTN_SET_062","NO","نه"
+"SYS_05BTN_TTL_000","New Game","بازی جدید"
+"SYS_05BTN_TTL_010","Continue","ادامه"
+"SYS_05BTN_TTL_005","99 Showdowns in Hell","۹۹ رویارویی توی جهنم"
+"SYS_05BTN_TTL_020","Settings","تنظیمات"
+"SYS_05BTN_TTL_030","Quit Game","خروج از بازی"
+"SYS_05BTN_TTL_040","Discord","دیسکورد"
+"SYS_05BTN_TTL_050","X (Twitter)","ایکس (توییتر)"
+"SYS_05BTN_TTL_060","Report a Bug","گزارش باگ"
+"SYS_05BTN_TTL_061","CREDITS","عوامل سازنده"
+"SYS_05BTN_TTL_062","Merch","محصولات"
+"SYS_05BTN_TTL_063","streaming guidelines","قواعد استریم"
+"SYS_05BTN_TTL_070","Delete Save Data","پاک کردن سیو"
+"SYS_05BTN_TTL_071","Delete your save data?","سیوت پاک بشه؟"
+"SYS_05BTN_TTL_080","Overwrite your save data?
+(Your LEVEL and coins will carry over.)","سیوت بازنویسی بشه؟
+(لِوِل و سکه هات میمونن.)"
+"SYS_05BTN_TTL_081","Overwrite your save data?","سیوت بازنویسی بشه؟"
+"SYS_05BTN_TTL_090","Quit the game?","از بازی بیای بیرون؟"
+"SYS_05BTN_MNU_000","MENU","منو"
+"SYS_05BTN_MNU_010","Drunken Deception","فریب مستی"
+"SYS_05BTN_MNU_011","Settings","تنظیمات"
+"SYS_05BTN_MNU_012","Title Screen","صفحه اصلی"
+"SYS_05BTN_MNU_013","Quit Game","خروج از بازی"
+"SYS_05BTN_MNU_014","Back","برگشت"
+"SYS_05BTN_MNU_015","LEVEL","لِوِل"
+"SYS_05BTN_MNU_020","Max Intoxication","حداکثر مستی"
+"SYS_05BTN_MNU_021","Lives (number of candles)","جان ها (تعداد شمع ها)"
+"SYS_05BTN_MNU_022","Starting Hand Size","تعداد کارت اول دست"
+"SYS_05BTN_MNU_023","Max Hand Size","حداکثر کارت دست"
+"SYS_05BTN_MNU_024","Souls","روح ها"
+"SYS_05BTN_MNU_030","NEW","جدید"
+"SYS_05BTN_MNU_040","Return to the title screen?
+The current round will not be saved.","برگردیم به صفحه اصلی؟
+این راند ذخیره نمیشه."
+"SYS_05BTN_MNU_041","Quit the game?
+The current round will not be saved.","از بازی بیای بیرون؟
+این راند ذخیره نمیشه."
+"SYS_05BTN_MNU_050","???","???"
+"SYS_05BTN_MNU_051","Required Intoxication: {0}","مستی لازم: {0}"
+"SYS_05BTN_CHO_000","Challenge Femme","فم رو به چالش بکش"
+"SYS_05BTN_CHO_010","Continue Exploring","ادامه گشتن"
+"SYS_05BTN_CHO_020","One Drink, One Chat","یه مشروب، یه گپ"
+"SYS_05BTN_DRK_SOUL_000","Swallow","قورت بده"
+"SYS_05BTN_DRK_SOUL_010","Don't swallow","قورت نده"
+"SYS_05BTN_INT_000","Examine","بررسی کن"
+"SYS_05BTN_INT_010","Back to the Bar","برگرد به بار"
+"SYS_05BTN_MOV_000","Move","حرکت"
+"SYS_05BTN_END_000","Title Screen","صفحه اصلی"
+"SYS_05BTN_END_010","Retry","دوباره"
+"SYS_05BTN_END_020","Continue","ادامه"
+"SYS_05BTN_TURN_000","Level {0}","لِوِل {0}"
+"SYS_05BTN_TURN_010","Round {0}","راند {0}"
+"SYS_05BTN_TURN_020","TURN","نوبت"
+"SYS_05BTN_BOARD_000","FEMME","فم"
+"SYS_05BTN_BOARD_010","YOU","تو"
+"SYS_05BTN_EVT_000","Skip","رد کن"
+"SYS_BAR_TIPS","Notes","یادداشت ها"
+"SYS_BATTLE_GRASSCHOSEN","Choose","انتخاب کن"
+"SYS_BAR_FEMME","Talk","حرف بزن"
+"SYS_BAR_NOFEMME","Where's Femme?","فم کجاست؟"
+"SYS_BAR_DOOR","It's locked. There's no leaving now.","قفله. دیگه راه خروج نیست."
+"SYS_BAR_TOILET_DOOR","The door to the restroom. It won't open right now.","در دستشویی. فعلا باز نمیشه."
+"SYS_BAR_SEARCHSTART","You sense the presence of souls Femme puked up.","حس میکنی روح هایی که فم بالا آورده یه جایی همین طرفه."
+"SYS_BAR_FAMROOM_DOOR","It's locked.","قفله."
+"SYS_BAR_FAMROOM_STOOL","Femme is resting in the back room.","فم توی اتاق پشتی داره استراحت میکنه."
+"SYS_BAR_FAMROOM_DOCUMENTS","There are documents about Femme's past.","مدارکی درباره گذشته فم اینجاست."
+"SYS_BAR_FAMROOM_DOCUMENTS_READ","Read","بخون"
+"SYS_BAR_FAMROOM_DOCUMENTS_CANCEL","Cancel","بیخیال"
+"SYS_ATTENTION_010","A Request from Hell's Bar","یه درخواست از بار جهنم"
+"SYS_ATTENTION_020","This game contains depictions of alcohol and drinking.
+
+When it comes to Hell's liquor, drink as much as you like.
+With real alcohol, however, please follow the law and enjoy it in moderation, at your own pace and within your limits.
+
+In your match against the demon, wager your soul if you must, but never your life.
+
+And now, cheers to Hell.","این بازی صحنه هایی از الکل و مشروب خوردن داره.
+
+مشروب جهنم رو هرچی دلت خواست بخور.
+ولی در مورد مشروب واقعی، لطفا قانون رو رعایت کن و در حد خودت و با سرعت خودت لذت ببر.
+
+توی مسابقه با دیو، اگه لازم شد روحت رو شرط بذار، ولی هیچوقت زندگیت رو.
+
+و حالا، به سلامتی جهنم."
+"SYS_BAR_DISCOVERYUSAGI","You found some kind of note where the bunny was.","یه جور یادداشتی همون جا که خرگوش بود پیدا کردی."
+"SYS_05BTN_LNG_000","English","English"
+"SYS_05BTN_LNG_010","日本語","日本語"
+"SYS_05BTN_LNG_020","简体中文","简体中文"
+"SYS_05BTN_LNG_030","繁體中文","繁體中文"
+"SYS_05BTN_LNG_040","한국어","한국어"
+"SYS_05BTN_LNG_050","Русский","Русский"
+"SYS_05BTN_LNG_060","Français","Français"
+"SYS_05BTN_LNG_070","Deutsch","Deutsch"
+"SYS_05BTN_LNG_080","Español (España)","Español (España)"
+"SYS_05BTN_LNG_090","Español (Latinoamérica)","Español (Latinoamérica)"
+"SYS_05BTN_LNG_100","Italiano","Italiano"
+"SYS_05BTN_LNG_110","Português (Brasil)","Português (Brasil)"
+"SYS_05BTN_LNG_120","Polski","Polski"
+"SYS_05BTN_LNG_130","Türkçe","Türkçe"
+"SYS_05BTN_LNG_140","ไทย","ไทย"
+"SYS_05BTN_SET_070","Keyboard","کیبورد"
+"SYS_05BTN_SET_071","QWERTY","QWERTY"
+"SYS_05BTN_SET_072","COLEMAK","COLEMAK"
+"SYS_05BTN_SET_073","DVORAK","DVORAK"
+"SYS_05BTN_SET_074","AZERTY","AZERTY"
+"SYS_05BTN_SET_075","LOW","کم"
+"SYS_05BTN_SET_076","MEDIUM","متوسط"
+"SYS_05BTN_SET_077","HIGH","زیاد"
+"SYS_05BTN_SET_078","WINDOWED","پنجره ای"
+"SYS_05BTN_SET_079","FULLSCREEN","تمام صفحه"
+"SYS_05BTN_SET_080","BORDERLESS","بدون حاشیه"
+"SYS_05BTN_SET_081","30FPS","30FPS"
+"SYS_05BTN_SET_082","60FPS","60FPS"
+"SYS_05BTN_SET_083","V-Sync","V-Sync"
+"SYS_05BTN_SET_084","Slow","کند"
+"SYS_05BTN_SET_085","Normal","عادی"
+"SYS_05BTN_SET_086","Fast","تند"
+"SYS_05BTN_SET_087","MAX","حداکثر"
+"SYS_AUTOSAVE_000","Autosave Complete","سیو خودکار انجام شد"
+"SYS_SELECT_DIFFICULTY","Difficulty","سختی"
+"SYS_SELECT_DIFFICULTY_01_TITLE","[Straight]","[معمولی]"
+"SYS_SELECT_DIFFICULTY_01_TEXT","Straightforward difficulty.
+Recommended for humans who want to savor Hell's liquor.","درجه سختی سرراست.
+برای آدم هایی که میخوان مزه مشروب جهنم رو بچشن."
+"SYS_SELECT_DIFFICULTY_02_TITLE","[Strong]","[سخت]"
+"SYS_SELECT_DIFFICULTY_02_TEXT","A stronger dose of difficulty.
+Recommended for humans who want to puke their guts out on Hell's liquor.","یه دوز سفت تر از سختی.
+برای آدم هایی که میخوان با مشروب جهنم دل و روده شون رو بالا بیارن."
+"SYS_DIALOGUE_99inHELL_TITLE","99 Showdowns in Hell","۹۹ رویارویی توی جهنم"
+"SYS_DIALOGUE_99inHELL_TEXT","Battle Femme Soule for 99 rounds and drain Hell's cup to the last drop!
+Each win takes you to the next round. Pay a tip in coins to jump ahead to later rounds.
+
+● +5 rounds: 400 coins
+● +10 rounds: 800 coins","۹۹ راند با فم سول بجنگ و جام جهنم رو تا آخرین قطره سر بکش!
+با هر برد میری راند بعدی. با سکه انعام بده تا بپری جلو به راندهای بعدی.
+
+● +۵ راند: ۴۰۰ سکه
+● +۱۰ راند: ۸۰۰ سکه"
+"SYS_DIALOGUE_99inHELL_CHOICE01","Challenge the Next Round","چالش راند بعدی"
+"SYS_DIALOGUE_99inHELL_CHOICE02","Challenge 5 Rounds Ahead (400 coins)","چالش ۵ راند جلوتر (۴۰۰ سکه)"
+"SYS_DIALOGUE_99inHELL_CHOICE03","Challenge 10 Rounds Ahead (800 coins)","چالش ۱۰ راند جلوتر (۸۰۰ سکه)"
+"SYS_DIALOGUE_FEMMEART_01_TITLE","The Demon of Drink","دیو مشروب"
+"SYS_DIALOGUE_FEMMEART_01_TEXT","A triptych depicting Femme Soule.
+This is the first panel.
+Once you know the first, the second will appear in a place frozen over.
+
+Know them all, and you'll be k█lled by Femme Soule.","یه نقاشی سه تکه از فم سول.
+این قاب اوله.
+قاب اول رو که شناختی، قاب دوم توی یه جای یخ زده ظاهر میشه.
+
+همه شون رو بشناسی، فم سول میک█شتت."
+"SYS_DIALOGUE_FEMMEART_02_TITLE","Decay","پوسیدگی"
+"SYS_DIALOGUE_FEMMEART_02_TEXT","A triptych depicting Femme Soule.
+This is the second panel.
+Once you know the second, the third will appear beside the guardian.
+
+Know them all, and you'll be k█lled by Femme Soule.","یه نقاشی سه تکه از فم سول.
+این قاب دومه.
+قاب دوم رو که شناختی، قاب سوم کنار نگهبان ظاهر میشه.
+
+همه شون رو بشناسی، فم سول میک█شتت."
+"SYS_DIALOGUE_FEMMEART_03_TITLE","Goddess of Fertility","الهه باروری"
+"SYS_DIALOGUE_FEMMEART_03_TEXT","A triptych depicting Femme Soule.
+This is the last panel.
+A goddess of fertility worshiped in ancient times, █████, would later become the demon Femme Soule.
+
+Darling.
+You've learned a maiden's secret, so you can't complain if I k█ll you, can you?","یه نقاشی سه تکه از فم سول.
+این قاب آخره.
+یه الهه باروری که توی دوران باستان پرستش میشد، █████، بعدها دیو مشروب یعنی فم سول شد.
+
+عزیزم.
+راز یه دختر رو فهمیدی، پس اگه بک█شتت حق گله نداری، مگه نه؟"
+"SYS_05BTN_CHO_99","Change the Mood","حال و هوا رو عوض کن"
+"SYS_05BTN_CHO_99_LEVEL1","Breezy Mood","حال خنک"
+"SYS_05BTN_CHO_99_LEVEL2","Hellish Mood","حال جهنمی"
+"SYS_05BTN_CHO_99_LEVEL3","Solemn Mood","حال سنگین"
+"SYS_05BTN_CHO_99_LEVEL4","Wild Vibe","حال وحشی"
+"SYS_05BTN_CHO_99_LEVEL5","Challenging Mood","حال چالشی"
+"SYS_CONTINUE_EVE_SKIP","Skip the event scenes
+until the first match?","صحنه های داستانی تا اولین مسابقه
+رد بشن؟"
+"SYS_CONTINUE_EVE_SKIP_NORMAL","Skip the event scenes?","صحنه های داستانی رد بشن؟"
+"SYS_05BTN_LNG_150","Українська","Українська"
+"HELP_000_TITLE","Russian Roulette: Drink to Survive","رولت روسی: مشروب بخور تا زنده بمونی"
+"HELP_000_TEXT","Choose your fate from 3 glasses. Get the demon drunk enough to puke up a soul and you win. If you puke, you lose.
+Stake your soul with a toast!","از بین ۳ لیوان سرنوشتت رو انتخاب کن. دیو رو انقدر مست کن که یه روح بالا بیاره تا ببری. اگه خودت بالا بیاری، میبازی.
+روحت رو با یه به سلامتی شرط بذار!"
+"HELP_010_TITLE","Hell's Liquor Combinations","ترکیب های مشروب جهنم"
+"HELP_010_TEXT","Hell's liquor for Russian roulette. The combination also determines your coin reward. Select ""Lock In"" to play with this selection.
+If it's not to your taste, select ""Change.""","مشروب جهنم برای رولت روسی. ترکیبش جایزه سکه هات رو هم تعیین میکنه. «قفلش کن» رو بزن تا با همین انتخاب بازی کنی.
+اگه به ذایقهت نمیخوره، «عوض کن» رو بزن."
+"HELP_020_TITLE","Drunken Deception Cards","کارت های فریب مستی"
+"HELP_020_TEXT","You must meet the Required Intoxication shown on a card to use it. Check its effect and requirement, then use it before choosing a glass. Turn the tables with a little drunken cunning!","برای استفاده از هر کارت باید به مستی لازم نوشته شده روش برسی. اثر و شرطش رو ببین و قبل از انتخاب لیوان استفاده کن. با یه کم زرنگی مستانه ورق رو برگردون!"
+"HELP_030_TITLE","Coins","سکه ها"
+"HELP_030_TEXT","How many coins you get depends on whether you win or lose and on the liquor combination. Use them to change the liquor or Femme's rule, or to strengthen your soul. Even in Hell, money talks!","تعداد سکه هات به برد یا باختت و ترکیب مشروب بستگی داره. باهاشون میتونی مشروب یا قانون فم رو عوض کنی یا روحت رو قوی تر کنی. حتی توی جهنم هم پول حرف اول رو میزنه!"
+"HELP_040_TITLE","Femme's Deception","فریب فم"
+"HELP_040_TEXT","Femme changes the rules every 3 glasses she drinks. Check the effect, and if you don't like it, spend coins to change it!","فم هر ۳ لیوان که بخوره قانون رو عوض میکنه. اثرش رو ببین و اگه خوشت نیومد با سکه عوضش کن!"
+"HELP_050_TITLE","One Drink, One Chat","یه مشروب، یه گپ"
+"HELP_050_TEXT","Chat with Femme over a drink.
+You'll both start your next showdown with +1 intoxication.
+Enjoy a little liquid courage!","با فم یه مشروب بخور و گپ بزن.
+هر دوتون رویارویی بعدی رو با +۱ مستی شروع میکنید.
+از یه کم جرات مایع لذت ببر!"
+"HELP_060_TITLE","LEVEL","لِوِل"
+"HELP_060_TEXT","The ""Intoxication"" you build up from drinking is your experience! The more you drink, the higher your LEVEL climbs!
+Your liver evolves!!!","«مستی»ای که از مشروب خوردن جمع میکنی، همون تجربه ته! هرچی بیشتر بخوری، لِوِلت بالاتر میره!
+کبدت تکامل پیدا میکنه!!!"
+"SYS_STARTUP_000","Pact sealed.","قرار بسته شد."
+"SYS_STARTUP_010","Welcome to Hell.","به جهنم خوش اومدی."
+"SYS_NEWGAME_000","Abandon all despair, ye who enter here.","ای که وارد میشی، هر ناامیدی رو بذار کنار."
+"SYS_CONTINUE_000","I've been waiting for so, so long.","خیلی خیلی وقته منتظرتم."
+"SYS_CONTINUE_010","Who have you been with all this time?","این همه مدت پیش کی بودی؟"
+"SYS_CONTINUE_020","Hell with me beats reality, doesn't it?","جهنم با من از واقعیت بهتره، مگه نه؟"
+"SYS_SETTINGS_000","Settings.","تنظیمات."
+"SYS_SETTINGS_010","You can do whatever you want, okay?","هر کاری دلت میخواد بکن، باشه؟"
+"SYS_SETTINGS_020","Just the way you like it.","دقیقا همون طور که دوست داری."
+"SYS_SETTINGS_030","So, what do you want to fiddle with?","خب، دلت میخواد چیو دستکاری کنی؟"
+"SYS_SETTINGS_000_TEXT","Settings.","تنظیمات."
+"SYS_SETTINGS_010_TEXT","You can do whatever you want, okay?","هر کاری دلت میخواد بکن، باشه؟"
+"SYS_SETTINGS_020_TEXT","Just the way you like it.","دقیقا همون طور که دوست داری."
+"SYS_SETTINGS_030_TEXT","So, what do you want to fiddle with?","خب، دلت میخواد چیو دستکاری کنی؟"
+"SYS_EXIT_000","Am I not enough for you...?","من برات کافی نیستم...؟"
+"SYS_EXIT_010","You'll come out and play with me again some night, won't you...?","یه شب دوباره میای با من بازی کنی، نه...؟"
+"SYS_EXIT_020","I'll be waiting for you in Hell...","توی جهنم منتظرتم..."
+"SYS_POSE_000","Hm? What is it?","هوم؟ چی شده؟"
+"SYS_POSE_010","What's wrong?","چیشده؟"
+"SYS_POSE_020","Okay. I'll wait for you.","باشه. منتظرت میمونم."
+"SYS_POSE_030","A little break, then.","پس یه کم استراحت."
+"SYS_POSE_040","Lost in thought?","توی فکری؟"
+"SYS_COPYRIGHT","©Alliance Arts Inc.","©Alliance Arts Inc."
+"SYS_WINDOW_TITLE_010","Drunken Goddess Reflux","Drunken Goddess Reflux"
+"SYS_WINDOW_TITLE_020","Drunken Goddess Reflux","Drunken Goddess Reflux"
+"SYS_VERSION_000","Ver.1.0.0","Ver.1.0.0"
+"SYS_VERSION_DEMO_000","DEMO","دمو"
+"SYS_VERSION_DEMO_010","DEMO Ver.1.0.1","دمو نسخه 1.0.1"
+"EPILOGUE_000_000","Humans are born twice.
+The first time is to exist, but the second time is to live.","آدم ها دو بار به دنیا میان.
+بار اول برای اینکه باشن، بار دوم برای اینکه زندگی کنن."
+"EPILOGUE_000_010","Is reality too painful? Is living just too hard?
+Hee hee. Then the second time can wait, right?","واقعیت خیلی دردناکه؟ زندگی خیلی سخته؟
+هی هی. پس بار دوم میتونه صبر کنه، نه؟"
+"EPILOGUE_000_020","Cheers, Darling!","به سلامتی، عزیزم!"
+"EPILOGUE_010_000","Getting to say cheers with you makes me so happy, Darling.","اینکه با تو میتونم به سلامتی بگم خیلی خوشحالم میکنه، عزیزم."
+"EPILOGUE_010_010","Thank you for existing.","مرسی که هستی."
+"SYS_00KEY_01_00","Silver Key","کلید نقره ای"
+"SYS_00KEY_01_01","Key of Sin. Opens and closes Hell.","کلید گناه. جهنم رو باز و بسته میکنه."
+"SYS_00KEY_02_00","Golden Key","کلید طلایی"
+"SYS_00KEY_02_01","Key of Absolution. Opens and closes Hell.","کلید رستگاری. جهنم رو باز و بسته میکنه."
+"SYS_00KEY_03_00","Goddess Fragment","تکه الهه"
+"SYS_00KEY_03_01","Key of the Mother. Seals the demon and opens the Goddess.","کلید مادر. دیو رو میبنده و الهه رو باز میکنه."
+"SYS_MEMO_000_TITLE","Someone's Notes","یادداشت یه نفر"
+"SYS_MEMO_000_TEXT","Someone. Or perhaps myself.
+To the soul who has come to Pandemonium and is reading this note:
+I leave my discoveries—our discoveries—here.
+I can only hope that this time, you will be freed from this Hell.","یه نفر. یا شاید خودم.
+به روحی که به پاندمونیوم اومده و داره این یادداشت رو میخونه:
+کشفیاتمو، یعنی کشفیات خودمون رو، اینجا جا میذارم.
+فقط میتونم امیدوار باشم که این بار از این جهنم خلاص بشی."
+"SYS_MEMO_010_TITLE","The Door","در"
+"SYS_MEMO_010_TEXT","The bar's entrance is locked from the inside.
+Gold and silver.
+Find both keys, and you can get out.","ورودی بار از داخل قفله.
+طلا و نقره.
+هر دو کلید رو پیدا کنی، میتونی بری بیرون."
+"SYS_MEMO_020_TITLE","Bunny","خرگوش"
+"SYS_MEMO_020_TEXT","A black bunny.
+Since it's in Pandemonium, it might be a demon.
+But whatever the devil it is, it's still a bunny.
+
+It seems especially fond of Hell's liquor.
+If I get a second life, I'd like to be something small and cute like this.","یه خرگوش سیاه.
+چون توی پاندمونیومه، شاید یه دیو باشه.
+ولی هر چی که هست، بازم خرگوشه.
+
+به نظر میاد از مشروب جهنم خیلی خوشش میاد.
+اگه یه زندگی دوم گیرم بیاد، دلم میخواد یه چیز کوچولو و بامزه مثل این باشم."
+"SYS_MEMO_030_TITLE","The Restroom","دستشویی"
+"SYS_MEMO_030_TEXT","The door at the back leads to the restroom.
+You have to go down a steep flight of stairs.
+Naturally, you have to climb those same stairs on the way back.
+
+Drink too far beyond your limit, and you might miss a step and die.","در ته سالن به دستشویی میره.
+باید از یه راه پله تند بری پایین.
+طبیعتا برگشتنی باید همون پله ها رو بیای بالا.
+
+زیادی از حدت بگذری، ممکنه یه پله رو اشتباه بری و بمیری."
+"SYS_MEMO_040_TITLE","Femme Soule","فم سول"
+"SYS_MEMO_040_TEXT","The demon of drink.
+She makes the humans who visit Pandemonium drink Hell's liquor and puke up their souls.
+To bind their souls to Hell.
+To free them from the pain of living in reality.","دیو مشروب.
+آدم هایی که به پاندمونیوم میان رو وادار میکنه مشروب جهنم بخورن و روح شون رو بالا بیارن.
+تا روح شون رو به جهنم ببنده.
+تا از درد زندگی توی واقعیت آزادشون کنه."
+"SYS_MEMO_050_TITLE","Darling","عزیزم"
+"SYS_MEMO_050_TEXT","The special soul Femme Soule has been searching for.
+The two are said to be deeply bound by fate.
+
+If that is you, I pity you.
+She will surely never give up on you.","روح خاصی که فم سول همش دنبالشه.
+میگن این دو تا عمیقا با سرنوشت به هم بسته شدن.
+
+اگه اونی که تو باشی، دلم برات میسوزه.
+اون قطعا هیچوقت از تو دست نمیکشه."
+"SYS_MEMO_060_TITLE","Pandemonium","پاندمونیوم"
+"SYS_MEMO_060_TEXT","Liquor is a demon. So this bar is a gathering place for demons. Pandemonium.
+A place to get drunk and puke everything out, soul and all.
+There is no despair here. But there is no future, either.","مشروب خودش یه دیوه. پس این بار گردهمایی دیوهاست. پاندمونیوم.
+جایی برای مست شدن و همه چی رو بالا آوردن، حتی روح رو.
+اینجا ناامیدی نیست. ولی آینده ای هم نیست."
+"SYS_MEMO_070_TITLE","Souls","روح ها"
+"SYS_MEMO_070_TEXT","The souls who visit this bar seek salvation from reality.
+Pain, hunger, poverty, envy, conflict, boredom.
+A void that cannot be filled. Only numbed by drink.
+That is the pain they carry.
+
+You should understand. You are one of them.","روح هایی که به این بار میان دنبال رهایی از واقعیتن.
+درد، گرسنگی، فقر، حسادت، کشمکش، بی حوصلگی.
+یه پوچی که پر نمیشه. فقط با مشروب بی حس میشه.
+این همون دردیست که با خودشون دارن.
+
+باید بفهمی. تو هم یکیشونی."
+"SYS_MEMO_080_TITLE","Hell","جهنم"
+"SYS_MEMO_080_TEXT","Hell is inside your head. Even Pandemonium is.
+That is why no one can escape Hell.
+
+The only choice is to lock Hell away inside yourself.
+That is why the key exists only within yourself.","جهنم توی سر خودته. حتی پاندمونیوم هم.
+واسه همینه که هیچکس نمیتونه از جهنم فرار کنه.
+
+تنها راه اینه که جهنم رو توی خودت قفل کنی.
+واسه همینه که کلید فقط توی خودته."
+"SYS_MEMO_090_TITLE","Paintings","نقاشی ها"
+"SYS_MEMO_090_TEXT","Pandemonium has countless paintings.
+Most of them concern liquor.
+
+But three particular paintings are different.","پاندمونیوم نقاشی های بی شماری داره.
+بیشترشون مربوط به مشروبن.
+
+ولی سه تا نقاشی خاص فرق دارن."
+"SYS_MEMO_100_TITLE","Cursed Soul","روح نفرین شده"
+"SYS_MEMO_100_TEXT","Souls beyond saving, even in Hell.
+
+In exchange for power, your soul is eaten away.","روح هایی که حتی توی جهنم هم دیگه نجات پیدا نمیکنن.
+
+در عوض قدرت، روحت خورده میشه."
+"SYS_MEMO_110_TITLE","Key","کلید"
+"SYS_MEMO_110_TEXT","Two keys if you want to open the door.
+Three if you want to close Hell.
+
+Femme Soule said these words, but I do not know what they mean.","دو تا کلید اگه میخوای در رو باز کنی.
+سه تا اگه میخوای جهنم رو ببندی.
+
+فم سول این حرفا رو گفت، ولی نمیدونم یعنی چی."
+"SYS_MEMO_120_TITLE","Femme Soule's Secret","راز فم سول"
+"SYS_MEMO_120_TEXT","It seems Femme Soule's secret is hidden in the room behind the bar counter.
+
+If you can get her drunk far beyond her limit...
+If you are her Darling...
+
+You might find a chance to enter that room.","به نظر میاد راز فم سول توی اتاق پشت بار پنهونه.
+
+اگه بتونی انقدر مستش کنی که از حدش خیلی بگذره...
+اگه عزیز دلش باشی...
+
+شاید یه فرصت پیدا کنی بری تو اون اتاق."
+"SYS_MEMO_130_TITLE","Femme Soule's Note","یادداشت فم سول"
+"SYS_MEMO_130_TEXT","Good morning, Darling.
+You had sweet dreams, didn't you?","صبح بخیر، عزیزم.
+خواب های شیرین دیدی، نه؟"
+"SYS_MEMO_140_TITLE","Goddess Fragment","تکه الهه"
+"SYS_MEMO_140_TEXT","The power she had when she was a goddess.
+It slumbers deep within Femme Soule.
+
+The third key, which seals away her demonic power.
+Only the power of Lust can make her puke it up.","قدرتی که وقتی الهه بود داشته.
+عمیق تو وجود فم سول خوابیده.
+
+کلید سوم، که قدرتش رو به عنوان دیو میبنده.
+فقط قدرت شهوت میتونه وادارش کنه بالا بیارش."
+"SYS_MEMO_150_TITLE","Lustful Soul","روح شهوت"
+"SYS_MEMO_150_TEXT","Your secret tryst with Femme Soule has unlocked the Lustful Soul.
+From now on, the Lustful Soul will appear during exploration unless you reset your save data.","قرار عاشقانه پنهانیت با فم سول روح شهوت رو باز کرد.
+از این به بعد، تا وقتی سیوت رو ریست نکردی، روح شهوت موقع گشتن ظاهر میشه."
+"TROPHY_01_NAME","First Toast","اولین به سلامتی"
+"TROPHY_01_TEXT","I took your first time, Darling.","عزیزم، اولین بارت رو من گرفتم."
+"TROPHY_02_NAME","Pukey","بالا آوردم"
+"TROPHY_02_TEXT","Bleeeurgh...","بغغغ..."
+"TROPHY_03_NAME","Drunken Deception","فریب مستی"
+"TROPHY_03_TEXT","I'll allow any kind of play.","هر نوع بازی رو قبول دارم."
+"TROPHY_04_NAME","Water","آب"
+"TROPHY_04_TEXT","There's nothing written on it!
+Darling, this one's a dud!","روش هیچی ننوشته!
+عزیزم، این یکی بیخوده!"
+"TROPHY_05_NAME","PERDITION","هلاک ابدی"
+"TROPHY_05_TEXT","Now we're together forever, aren't we?","حالا برای همیشه با همیم، مگه نه؟"
+"TROPHY_06_NAME","LUSSURIA","لوسوریا"
+"TROPHY_06_TEXT","You got a little too drunk on me, didn't you?","زیادی از من مست شدی، نه؟"
+"TROPHY_07_NAME","RIVEDER LE STELLE","دیدن دوباره ستاره ها"
+"TROPHY_07_TEXT","Hell is waiting for you.","جهنم منتظرته."
+"TROPHY_08_NAME","I'm In","من پایه ام"
+"TROPHY_08_TEXT","I'll disinfect you nice and thoroughly with my love.","با عشقم قشنگ و کامل ضدعفونیت میکنم."
+"TROPHY_09_NAME","DARLING DIED","عزیزم مرد"
+"TROPHY_09_TEXT","...D-did I make you drink too much...?","...ن-نکنه زیادی بهت مشروب دادم...؟"
+"TROPHY_10_NAME","SELF-POLLUTION","خودآلودگی"
+"TROPHY_10_TEXT","Going off all by yourself is kinda lame, you know?","تنهایی کار خودت رو راه انداختن یه کم بی حاله، میدونی؟"
+"TROPHY_11_NAME","PANDORA'S BOX","جعبه پاندورا"
+"TROPHY_11_TEXT","Just die and forget all about it.","فقط بمیر و همه چیو فراموش کن."
+"TROPHY_12_NAME","BEHOLD, HELL IS WITHIN YOU","ببین، جهنم توی خودته"
+"TROPHY_12_TEXT","What you need is Hell.","چیزی که لازم داری جهنمه."
+"TROPHY_13_NAME","GODDESS REGAINED","الهه برگشت"
+"TROPHY_13_TEXT","Bye-bye.","بای بای."
+"TROPHY_14_NAME","PARADISE LOST","بهشت گمشده"
+"TROPHY_14_TEXT","Let's stay together
+forever and ever.","بیا تا همیشه
+با هم بمونیم."
+"TROPHY_15_NAME","Lucifabsinthe","لوسیفابسنت"
+"TROPHY_15_TEXT","Heaven or Hell, it's all up to you, Darling.","بهشت یا جهنم، همه ش دست خودته، عزیزم."
+"TROPHY_16_NAME","Mammotreau","مامونترو"
+"TROPHY_16_TEXT","You're starting to want something more thrilling, aren't you?","کم کم دلت یه چیز هیجانی تر میخواد، نه؟"
+"TROPHY_17_NAME","Asmoretto","آسمورتو"
+"TROPHY_17_TEXT","Love forgives every sin, you know.","عشق همه گناها رو میبخشه، میدونی."
+"TROPHY_18_NAME","Leviavit","لویاویت"
+"TROPHY_18_TEXT","Spit it all out and feel better, okay?","همه شو تف کن بیرون تا حالت بهتر شه، باشه؟"
+"TROPHY_19_NAME","Beelzebourbon","بعلزبولبوربن"
+"TROPHY_19_TEXT","Now your body just can't settle for normal anymore, huh?","حالا دیگه بدنت به معمولی راضی نمیشه، ها؟"
+"TROPHY_20_NAME","Satavodka","ساتاوودکا"
+"TROPHY_20_TEXT","Darling, you can take all your frustration out on me.","عزیزم، میتونی همه دلخوریت رو سر من خالی کنی."
+"TROPHY_21_NAME","Belphemead","بلفغمید"
+"TROPHY_21_TEXT","You can leave aaall of it to me, okay?","میتونی همه شووو به من بسپاری، باشه؟"
+"TROPHY_22_NAME","Hellspirytus","هلاسپیریتوس"
+"TROPHY_22_TEXT","Hehe... I just can't wait to finish you off.","هههه... نمیتونم صبر کنم تا تمومت کنم."
+"TROPHY_23_NAME","Astaquila","آستاتکیلا"
+"TROPHY_23_TEXT","You got me drunk, so you'd better take responsibility.","مستم کردی، بهتره مسئولیتش رو قبول کنی."
+"TROPHY_24_NAME","Engagement Shot","شات نامزدی"
+"TROPHY_24_TEXT","I vow to share a toast with my Darling for all eternity.","قسم میخورم تا ابد با عزیزم به سلامتی بگم."
+"TROPHY_25_NAME","Bad Buzz","کیف بد"
+"TROPHY_25_TEXT","Is it hard? Does it hurt?
+You could just die and be at peace.","سخته؟ درد داره؟
+میتونی فقط بمیری و راحت شی."
+"TROPHY_26_NAME","Pukey Kiss","بوسه استفراغی"
+"TROPHY_26_TEXT","W-Wait... a kiss...?!","ص-صبر کن... یه بوسه...؟!"
+"TROPHY_27_NAME","One-Night Stand","رابطه یک شبه"
+"TROPHY_27_TEXT","Did you have sweet dreams?","خواب های شیرین دیدی؟"
+"TROPHY_28_NAME","99","۹۹"
+"TROPHY_28_TEXT","This one...
+Isn't it seriously off-limits...?","این یکی...
+واقعا دیگه خط قرمزه، نه...؟"
+"TROPHY_29_NAME","Silver Key","کلید نقره ای"
+"TROPHY_29_TEXT","Key of Sin.
+Opens and closes Hell.","کلید گناه.
+جهنم رو باز و بسته میکنه."
+"TROPHY_30_NAME","Golden Key","کلید طلایی"
+"TROPHY_30_TEXT","Key of Absolution.
+Opens and closes Hell.","کلید رستگاری.
+جهنم رو باز و بسته میکنه."
+"TROPHY_31_NAME","Goddess Fragment","تکه الهه"
+"TROPHY_31_TEXT","Key of the Mother.
+Seals the demon and opens the Goddess.","کلید مادر.
+دیو رو میبنده و الهه رو باز میکنه."
+"TROPHY_32_NAME","Bunny","خرگوش"
+"TROPHY_32_TEXT","Huh?
+Was this thing always here?","ها؟
+این از اول اینجا بود؟"
+"TROPHY_33_NAME","COCYTUS","کوکیتوس"
+"TROPHY_33_TEXT","Puke it all out.","همه شو بالا بیار."
+"TROPHY_34_NAME","DELIRIUM","هذیان"
+"TROPHY_34_TEXT","This is where the real Hell begins, you know?","اینجا دیگه جهنم واقعی شروع میشه، میدونی؟"
+"TROPHY_35_NAME","Flat Broke","بی پول"
+"TROPHY_35_TEXT","It's sad, but...
+even in Hell, money talks.","غمگین کننده ست، ولی...
+حتی توی جهنم هم پول حرف اول رو میزنه."
