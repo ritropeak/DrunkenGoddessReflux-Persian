@@ -16,7 +16,9 @@ jobs:
         run: |
           python3 - <<'PY'
           import base64,lzma,json,pathlib,hashlib,csv,io
-          p=pathlib.Path('translations/_fa_payload_1.b64').read_text().strip().splitlines()[-1]
+          ls=pathlib.Path('translations/_fa_payload_1.b64').read_text().strip().splitlines()
+          assert ls[0]=='FA-SLANG-POLISH-PAYLOAD-V1'
+          p=''.join(ls[1:])
           assert hashlib.sha256(p.encode()).hexdigest()=='33ced22688e8b2bc1a2847855a0a5e56c9b50cf55428d9f9904f50225cc87a07'
           data=json.loads(lzma.decompress(base64.b64decode(p)).decode('utf-8'))
           cur=pathlib.Path('translations/fa.csv').read_text(encoding='utf-8')
