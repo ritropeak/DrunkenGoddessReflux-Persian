@@ -521,3 +521,1308 @@ Was this thing always here?","ها؟
 "TROPHY_35_TEXT","It's sad, but...
 even in Hell, money talks.","غمگین کننده ست، ولی...
 حتی توی جهنم هم پول حرف اول رو میزنه."
+"SOULS_SPECIAL_SILVER01_000","Silver Soul","روح نقره ای"
+"SOULS_SPECIAL_SILVER01_010","I am a part of you. A fragment of a sin you forgot.
+If you have the courage to swallow me, I shall grant you the Key.","من بخشی از توام. تکه ای از یه گناه که فراموشش کردی.
+اگه جرات قورت دادنم رو داشته باشی، کلید رو بهت میدم."
+"SOULS_SPECIAL_SILVER01_020","Repent, for the kingdom of heaven is at hand.","توبه کن، که پادشاهی بهشت نزدیکه."
+"SOULS_SPECIAL_GOLD01_000","Golden Soul","روح طلایی"
+"SOULS_SPECIAL_GOLD01_010","I am a part of you. A fragment of a sin that was never forgiven.
+If you have the courage to swallow me, I shall grant you the Key.","من بخشی از توام. تکه ای از یه گناه که هیچوقت بخشیده نشد.
+اگه جرات قورت دادنم رو داشته باشی، کلید رو بهت میدم."
+"SOULS_SPECIAL_GOLD01_020","Thy sins are forgiven.","گناهانت بخشیده شد."
+"SOULS_UNIQUE_PRIDE01_000","Prideful Soul Ⅰ","روح غرور Ⅰ"
+"SOULS_UNIQUE_PRIDE01_010","If you desire my power,
+admit the Sin of Pride and confess.","اگه قدرت من رو میخوای،
+گناه غرور رو قبول کن و اعتراف کن."
+"SOULS_UNIQUE_PRIDE01_020","You who bear sin. In deference to that sin, I entrust my soul to you.
+Drain it in a single breath.","ای که گناه رو به دوش میکشی. به احترام اون گناه، روحم رو به تو میسپارم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_PRIDE02_000","Prideful Soul Ⅱ","روح غرور Ⅱ"
+"SOULS_UNIQUE_PRIDE02_010","If you desire my power,
+boast of the Sin of Pride and confess.","اگه قدرت من رو میخوای،
+به گناه غرور فخر کن و اعتراف کن."
+"SOULS_UNIQUE_PRIDE02_020","You who pile sin upon sin. In deference to that sin, I entrust my soul to you.
+Drain it in a single breath.","ای که گناه روی گناه انبار میکنی. به احترام اون گناه، روحم رو به تو میسپارم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_PRIDE03_000","Prideful Soul Ⅲ","روح غرور Ⅲ"
+"SOULS_UNIQUE_PRIDE03_010","If you desire my power,
+glory in the Sin of Pride and confess.","اگه قدرت من رو میخوای،
+به گناه غرور افتخار کن و اعتراف کن."
+"SOULS_UNIQUE_PRIDE03_020","You who are steeped in sin. In deference to that sin, I entrust my soul to you.
+Drain it in a single breath.","ای که غرق گناهی. به احترام اون گناه، روحم رو به تو میسپارم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_PRIDE04_000","Prideful Soul Ⅳ","روح غرور Ⅳ"
+"SOULS_UNIQUE_PRIDE04_010","If you desire my power,
+confess the Sin of Pride that can no longer be redeemed.","اگه قدرت من رو میخوای،
+به گناه غروری که دیگه جبران نمیشه اعتراف کن."
+"SOULS_UNIQUE_PRIDE04_020","You who make a faith of sin. In deference to that sin, I entrust my soul to you.
+Drain it in a single breath.","ای که گناه رو به ایمان تبدیل کردی. به احترام اون گناه، روحم رو به تو میسپارم.
+توی یه نفس سر بکشش."
+"SOULS_COMMON_PRIDE05_000","Prideful Soul Ⅴ","روح غرور Ⅴ"
+"SOULS_COMMON_PRIDE05_010","If you desire my power,
+confess the Sin of Pride carved into your soul.","اگه قدرت من رو میخوای،
+به گناه غروری که توی روحت حک شده اعتراف کن."
+"SOULS_COMMON_PRIDE05_020","You who worship vice. In deference to that sin, I entrust my soul to you.
+Drain it in a single breath.","ای که رذیلت رو میپرستی. به احترام اون گناه، روحم رو به تو میسپارم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_SLOTH01_000","Slothful Soul Ⅰ","روح تنبلی Ⅰ"
+"SOULS_UNIQUE_SLOTH01_010","If you desire my power...
+Admit the Sin of Sloth and confess...","اگه قدرت من رو میخوای...
+گناه تنبلی رو قبول کن و اعتراف کن..."
+"SOULS_UNIQUE_SLOTH01_020","You who bear sin. In deference to that sin, I shall entrust my soul to you.
+Drink it down in one breath, if you would...","ای که گناه رو به دوش میکشی. به احترام اون گناه، روحم رو به تو میسپارم.
+اگه بشه، توی یه نفس سر بکشش..."
+"SOULS_UNIQUE_SLOTH02_000","Slothful Soul Ⅱ","روح تنبلی Ⅱ"
+"SOULS_UNIQUE_SLOTH02_010","If you desire my power...
+Indulge in the Sin of Sloth and confess...","اگه قدرت من رو میخوای...
+توی گناه تنبلی غرق شو و اعتراف کن..."
+"SOULS_UNIQUE_SLOTH02_020","You who pile sin upon sin. In deference to that sin, I shall entrust my soul to you.
+Drink it down in one breath, if you would...","ای که گناه روی گناه انبار میکنی. به احترام اون گناه، روحم رو به تو میسپارم.
+اگه بشه، توی یه نفس سر بکشش..."
+"SOULS_UNIQUE_SLOTH03_000","Slothful Soul Ⅲ","روح تنبلی Ⅲ"
+"SOULS_UNIQUE_SLOTH03_010","If you desire my power...
+Wallow in the Sin of Sloth and confess...","اگه قدرت من رو میخوای...
+توی گناه تنبلی ولو شو و اعتراف کن..."
+"SOULS_UNIQUE_SLOTH03_020","You who wallow in sin. In deference to that sin, I shall entrust my soul to you.
+Drink it down in one breath, if you would...","ای که توی گناه ولو شدی. به احترام اون گناه، روحم رو به تو میسپارم.
+اگه بشه، توی یه نفس سر بکشش..."
+"SOULS_UNIQUE_SLOTH04_000","Slothful Soul Ⅳ","روح تنبلی Ⅳ"
+"SOULS_UNIQUE_SLOTH04_010","If you desire my power...
+Confess the Sin of Sloth that can no longer be redeemed...","اگه قدرت من رو میخوای...
+به گناه تنبلی که دیگه جبران نمیشه اعتراف کن..."
+"SOULS_UNIQUE_SLOTH04_020","You who make a faith of sin. In deference to that sin, I shall entrust my soul to you.
+Drink it down in one breath, if you would...","ای که گناه رو به ایمان تبدیل کردی. به احترام اون گناه، روحم رو به تو میسپارم.
+اگه بشه، توی یه نفس سر بکشش..."
+"SOULS_COMMON_SLOTH05_000","Slothful Soul Ⅴ","روح تنبلی Ⅴ"
+"SOULS_COMMON_SLOTH05_010","If you desire my power...
+Confess the Sin of Sloth carved into your soul...","اگه قدرت من رو میخوای...
+به گناه تنبلی که توی روحت حک شده اعتراف کن..."
+"SOULS_COMMON_SLOTH05_020","You who worship sin. In deference to that sin, I shall entrust my soul to you.
+Drink it down in one breath, if you would...","ای که گناه رو میپرستی. به احترام اون گناه، روحم رو به تو میسپارم.
+اگه بشه، توی یه نفس سر بکشش..."
+"SOULS_UNIQUE_LUST01_000","Lustful Soul Ⅰ","روح شهوت Ⅰ"
+"SOULS_UNIQUE_LUST01_010","If you want my power, dear,
+admit the Sin of Lust and confess.","اگه قدرت من رو میخوای عزیزم،
+گناه شهوت رو قبول کن و اعتراف کن."
+"SOULS_UNIQUE_LUST01_020","You who bear sin. For the sake of that sin, I'll give my soul over to you.
+Now drink it down in one breath, won't you?","ای که گناه رو به دوش میکشی. به خاطر اون گناه، روحم رو به تو میدم.
+حالا توی یه نفس سر بکشش، باشه؟"
+"SOULS_UNIQUE_LUST02_000","Lustful Soul Ⅱ","روح شهوت Ⅱ"
+"SOULS_UNIQUE_LUST02_010","If you want my power, dear,
+crave the Sin of Lust and confess.","اگه قدرت من رو میخوای عزیزم،
+هوس گناه شهوت کن و اعتراف کن."
+"SOULS_UNIQUE_LUST02_020","You who pile sin upon sin. For the sake of that sin, I'll give my soul over to you.
+Now drink it down in one breath, won't you?","ای که گناه روی گناه انبار میکنی. به خاطر اون گناه، روحم رو به تو میدم.
+حالا توی یه نفس سر بکشش، باشه؟"
+"SOULS_UNIQUE_LUST03_000","Lustful Soul Ⅲ","روح شهوت Ⅲ"
+"SOULS_UNIQUE_LUST03_010","If you want my power, dear,
+drown in the Sin of Lust and confess.","اگه قدرت من رو میخوای عزیزم،
+توی گناه شهوت غرق شو و اعتراف کن."
+"SOULS_UNIQUE_LUST03_020","You who drown in sin. For the sake of that sin, I'll give my soul over to you.
+Now drink it down in one breath, won't you?","ای که توی گناه غرق شدی. به خاطر اون گناه، روحم رو به تو میدم.
+حالا توی یه نفس سر بکشش، باشه؟"
+"SOULS_UNIQUE_LUST04_000","Lustful Soul Ⅳ","روح شهوت Ⅳ"
+"SOULS_UNIQUE_LUST04_010","If you want my power, dear,
+confess the Sin of Lust that can no longer be redeemed.","اگه قدرت من رو میخوای عزیزم،
+به گناه شهوتی که دیگه جبران نمیشه اعتراف کن."
+"SOULS_UNIQUE_LUST04_020","You who make a faith of sin. For the sake of that sin, I'll give my soul over to you.
+Now drink it down in one breath, won't you?","ای که گناه رو به ایمان تبدیل کردی. به خاطر اون گناه، روحم رو به تو میدم.
+حالا توی یه نفس سر بکشش، باشه؟"
+"SOULS_COMMON_LUST05_000","Lustful Soul Ⅴ","روح شهوت Ⅴ"
+"SOULS_COMMON_LUST05_010","If you want my power, dear,
+confess the Sin of Lust carved into your soul.","اگه قدرت من رو میخوای عزیزم،
+به گناه شهوتی که توی روحت حک شده اعتراف کن."
+"SOULS_COMMON_LUST05_020","You who worship sin. For the sake of that sin, I'll give my soul over to you.
+Now drink it down in one breath, won't you?","ای که گناه رو میپرستی. به خاطر اون گناه، روحم رو به تو میدم.
+حالا توی یه نفس سر بکشش، باشه؟"
+"SOULS_UNIQUE_WRATH01_000","Wrathful Soul Ⅰ","روح خشم Ⅰ"
+"SOULS_UNIQUE_WRATH01_010","You want my power?
+Then admit the Sin of Wrath and confess.","قدرت من رو میخوای؟
+پس گناه خشم رو قبول کن و اعتراف کن."
+"SOULS_UNIQUE_WRATH01_020","You who bear sin. For that sin, I'll hand my soul over to you.
+Drink it down in one go.","ای که گناه رو به دوش میکشی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_WRATH02_000","Wrathful Soul Ⅱ","روح خشم Ⅱ"
+"SOULS_UNIQUE_WRATH02_010","You want my power?
+Then glorify the Sin of Wrath and confess.","قدرت من رو میخوای؟
+پس گناه خشم رو بستای و اعتراف کن."
+"SOULS_UNIQUE_WRATH02_020","You who pile sin upon sin. For that sin, I'll hand my soul over to you.
+Drink it down in one go.","ای که گناه روی گناه انبار میکنی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_WRATH03_000","Wrathful Soul Ⅲ","روح خشم Ⅲ"
+"SOULS_UNIQUE_WRATH03_010","You want my power?
+Then burn with the Sin of Wrath and confess.","قدرت من رو میخوای؟
+پس با گناه خشم بسوز و اعتراف کن."
+"SOULS_UNIQUE_WRATH03_020","You who burn with sin. For that sin, I'll hand my soul over to you.
+Drink it down in one go.","ای که با گناه میسوزی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_WRATH04_000","Wrathful Soul Ⅳ","روح خشم Ⅳ"
+"SOULS_UNIQUE_WRATH04_010","You want my power?
+Then confess the Sin of Wrath that can no longer be redeemed.","قدرت من رو میخوای؟
+پس به گناه خشم که دیگه جبران نمیشه اعتراف کن."
+"SOULS_UNIQUE_WRATH04_020","You who make a faith of sin. For that sin, I'll hand my soul over to you.
+Drink it down in one go.","ای که گناه رو به ایمان تبدیل کردی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_COMMON_WRATH05_000","Wrathful Soul Ⅴ","روح خشم Ⅴ"
+"SOULS_COMMON_WRATH05_010","You want my power?
+Then confess the Sin of Wrath carved into your soul.","قدرت من رو میخوای؟
+پس به گناه خشم که توی روحت حک شده اعتراف کن."
+"SOULS_COMMON_WRATH05_020","You who worship sin. For that sin, I'll hand my soul over to you.
+Drink it down in one go.","ای که گناه رو میپرستی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_GREED01_000","Greedy Soul Ⅰ","روح طمع Ⅰ"
+"SOULS_UNIQUE_GREED01_010","If you desire Our power,
+admit the Sin of Greed and confess.","اگه قدرت ما رو میخوای،
+گناه طمع رو قبول کن و اعتراف کن."
+"SOULS_UNIQUE_GREED01_020","You who bear sin. In consideration of that sin, We shall entrust Our soul to you.
+Drain it in a single breath.","ای که گناه رو به دوش میکشی. به پاس اون گناه، ما روحمون رو به تو میسپاریم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_GREED02_000","Greedy Soul Ⅱ","روح طمع Ⅱ"
+"SOULS_UNIQUE_GREED02_010","If you desire Our power,
+covet the Sin of Greed and confess.","اگه قدرت ما رو میخوای،
+به گناه طمع حریص شو و اعتراف کن."
+"SOULS_UNIQUE_GREED02_020","You who pile sin upon sin. In consideration of that sin, We shall entrust Our soul to you.
+Drain it in a single breath.","ای که گناه روی گناه انبار میکنی. به پاس اون گناه، ما روحمون رو به تو میسپاریم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_GREED03_000","Greedy Soul Ⅲ","روح طمع Ⅲ"
+"SOULS_UNIQUE_GREED03_010","If you desire Our power,
+devour the Sin of Greed and confess.","اگه قدرت ما رو میخوای،
+گناه طمع رو ببلع و اعتراف کن."
+"SOULS_UNIQUE_GREED03_020","You who devour sin. In consideration of that sin, We shall entrust Our soul to you.
+Drain it in a single breath.","ای که گناه رو میبلعی. به پاس اون گناه، ما روحمون رو به تو میسپاریم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_GREED04_000","Greedy Soul Ⅳ","روح طمع Ⅳ"
+"SOULS_UNIQUE_GREED04_010","If you desire Our power,
+confess the Sin of Greed that can no longer be redeemed.","اگه قدرت ما رو میخوای،
+به گناه طمعی که دیگه جبران نمیشه اعتراف کن."
+"SOULS_UNIQUE_GREED04_020","You who make a faith of sin. In consideration of that sin, We shall entrust Our soul to you.
+Drain it in a single breath.","ای که گناه رو به ایمان تبدیل کردی. به پاس اون گناه، ما روحمون رو به تو میسپاریم.
+توی یه نفس سر بکشش."
+"SOULS_COMMON_GREED05_000","Greedy Soul Ⅴ","روح طمع Ⅴ"
+"SOULS_COMMON_GREED05_010","If you desire Our power,
+confess the Sin of Greed carved into your soul.","اگه قدرت ما رو میخوای،
+به گناه طمعی که توی روحت حک شده اعتراف کن."
+"SOULS_COMMON_GREED05_020","You who worship sin. In consideration of that sin, We shall entrust Our soul to you.
+Drain it in a single breath.","ای که گناه رو میپرستی. به پاس اون گناه، ما روحمون رو به تو میسپاریم.
+توی یه نفس سر بکشش."
+"SOULS_UNIQUE_ENVY01_000","Envious Soul Ⅰ","روح حسادت Ⅰ"
+"SOULS_UNIQUE_ENVY01_010","If you want my power,
+please admit the Sin of Envy and confess.","اگه قدرت من رو میخوای،
+لطفا گناه حسادت رو قبول کن و اعتراف کن."
+"SOULS_UNIQUE_ENVY01_020","You who bear sin. For the sake of that sin, I'll entrust my soul to you.
+Please, drink it down in one breath.","ای که گناه رو به دوش میکشی. به خاطر اون گناه، روحم رو به تو میسپارم.
+لطفا توی یه نفس سر بکشش."
+"SOULS_UNIQUE_ENVY02_000","Envious Soul Ⅱ","روح حسادت Ⅱ"
+"SOULS_UNIQUE_ENVY02_010","If you want my power,
+please nurture the Sin of Envy and confess.","اگه قدرت من رو میخوای،
+لطفا گناه حسادت رو پرورش بده و اعتراف کن."
+"SOULS_UNIQUE_ENVY02_020","You who pile sin upon sin. For the sake of that sin, I'll entrust my soul to you.
+Please, drink it down in one breath.","ای که گناه روی گناه انبار میکنی. به خاطر اون گناه، روحم رو به تو میسپارم.
+لطفا توی یه نفس سر بکشش."
+"SOULS_UNIQUE_ENVY03_000","Envious Soul Ⅲ","روح حسادت Ⅲ"
+"SOULS_UNIQUE_ENVY03_010","If you want my power,
+please let yourself be held captive by the Sin of Envy and confess.","اگه قدرت من رو میخوای،
+لطفا بذار گناه حسادت اسیرت کنه و اعتراف کن."
+"SOULS_UNIQUE_ENVY03_020","You who are held captive by sin. For the sake of that sin, I'll entrust my soul to you.
+Please, drink it down in one breath.","ای که اسیر گناهی. به خاطر اون گناه، روحم رو به تو میسپارم.
+لطفا توی یه نفس سر بکشش."
+"SOULS_UNIQUE_ENVY04_000","Envious Soul Ⅳ","روح حسادت Ⅳ"
+"SOULS_UNIQUE_ENVY04_010","If you want my power,
+please confess the Sin of Envy that can no longer be redeemed.","اگه قدرت من رو میخوای،
+لطفا به گناه حسادتی که دیگه جبران نمیشه اعتراف کن."
+"SOULS_UNIQUE_ENVY04_020","You who make a faith of sin. For the sake of that sin, I'll entrust my soul to you.
+Please, drink it down in one breath.","ای که گناه رو به ایمان تبدیل کردی. به خاطر اون گناه، روحم رو به تو میسپارم.
+لطفا توی یه نفس سر بکشش."
+"SOULS_COMMON_ENVY05_000","Envious Soul Ⅴ","روح حسادت Ⅴ"
+"SOULS_COMMON_ENVY05_010","If you want my power,
+please confess the Sin of Envy carved into your soul.","اگه قدرت من رو میخوای،
+لطفا به گناه حسادتی که توی روحت حک شده اعتراف کن."
+"SOULS_COMMON_ENVY05_020","You who worship sin. For the sake of that sin, I'll entrust my soul to you.
+Please, drink it down in one breath.","ای که گناه رو میپرستی. به خاطر اون گناه، روحم رو به تو میسپارم.
+لطفا توی یه نفس سر بکشش."
+"SOULS_UNIQUE_GLUTTONY01_000","Gluttonous Soul Ⅰ","روح پرخوری Ⅰ"
+"SOULS_UNIQUE_GLUTTONY01_010","Want my power, pal?
+Then own up to the Sin of Gluttony and confess.","قدرت من رو میخوای رفیق؟
+پس گناه پرخوری رو قبول کن و اعتراف کن."
+"SOULS_UNIQUE_GLUTTONY01_020","You who bear sin. For that sin, I'll hand my soul over to you.
+Chug it down in one go.","ای که گناه رو به دوش میکشی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_GLUTTONY02_000","Gluttonous Soul Ⅱ","روح پرخوری Ⅱ"
+"SOULS_UNIQUE_GLUTTONY02_010","Want my power, pal?
+Then savor the Sin of Gluttony and confess.","قدرت من رو میخوای رفیق؟
+پس گناه پرخوری رو مزه مزه کن و اعتراف کن."
+"SOULS_UNIQUE_GLUTTONY02_020","You who pile sin upon sin. For that sin, I'll hand my soul over to you.
+Chug it down in one go.","ای که گناه روی گناه انبار میکنی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_GLUTTONY03_000","Gluttonous Soul Ⅲ","روح پرخوری Ⅲ"
+"SOULS_UNIQUE_GLUTTONY03_010","Want my power, pal?
+Then gorge on the Sin of Gluttony and confess.","قدرت من رو میخوای رفیق؟
+پس در گناه پرخوری غرق شو و اعتراف کن."
+"SOULS_UNIQUE_GLUTTONY03_020","You who gorge on sin. For that sin, I'll hand my soul over to you.
+Chug it down in one go.","ای که از گناه سیر نمیشی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_GLUTTONY04_000","Gluttonous Soul Ⅳ","روح پرخوری Ⅳ"
+"SOULS_UNIQUE_GLUTTONY04_010","Want my power, pal?
+Then confess the Sin of Gluttony that can no longer be redeemed.","قدرت من رو میخوای رفیق؟
+پس به گناه پرخوری که دیگه جبران نمیشه اعتراف کن."
+"SOULS_UNIQUE_GLUTTONY04_020","You who make a faith of sin. For that sin, I'll hand my soul over to you.
+Chug it down in one go.","ای که گناه رو به ایمان تبدیل کردی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_COMMON_GLUTTONY05_000","Gluttonous Soul Ⅴ","روح پرخوری Ⅴ"
+"SOULS_COMMON_GLUTTONY05_010","Want my power, pal?
+Then confess the Sin of Gluttony carved into your soul.","قدرت من رو میخوای رفیق؟
+پس به گناه پرخوری که توی روحت حک شده اعتراف کن."
+"SOULS_COMMON_GLUTTONY05_020","You who worship sin. For that sin, I'll hand my soul over to you.
+Chug it down in one go.","ای که گناه رو میپرستی. به خاطر اون گناه، روحم رو به تو میدم.
+یهو سر بکشش."
+"SOULS_UNIQUE_DAREKA01_000","Lost Soul Ⅰ","روح گمشده Ⅰ"
+"SOULS_UNIQUE_DAREKA01_010","(If you desire power,
+confess the sin sleeping in your soul.)","(اگه قدرت میخوای،
+به گناهی که توی روحت خوابیده اعتراف کن.)"
+"SOULS_UNIQUE_DAREKA01_020","(You who bear sin. To take back your power,
+drink this soul down in one breath.)","(ای که گناه رو به دوش میکشی. برای پس گرفتن قدرتت،
+این روح رو توی یه نفس سر بکش.)"
+"SOULS_UNIQUE_DAREKA02_000","Lost Soul Ⅱ","روح گمشده Ⅱ"
+"SOULS_UNIQUE_DAREKA02_010","(If you desire power,
+confess the sin eating away at your soul.)","(اگه قدرت میخوای،
+به گناهی که روحت رو میخوره اعتراف کن.)"
+"SOULS_UNIQUE_DAREKA02_020","(You who are cursed by sin. To take back your power,
+drink this soul down in one breath.)","(ای که نفرین گناهی. برای پس گرفتن قدرتت،
+این روح رو توی یه نفس سر بکش.)"
+"SOULS_UNIQUE_DAREKA03_000","Lost Soul Ⅲ","روح گمشده Ⅲ"
+"SOULS_UNIQUE_DAREKA03_010","(If you desire power,
+confess your sin to prove who you are.)","(اگه قدرت میخوای،
+به گناهت اعتراف کن تا ثابت کنی کی هستی.)"
+"SOULS_UNIQUE_DAREKA03_020","(You who exist alongside sin. To take back your power,
+drink this soul down in one breath.)","(ای که در کنار گناه زندگی میکنی. برای پس گرفتن قدرتت،
+این روح رو توی یه نفس سر بکش.)"
+"SOULS_COMMON_MISER01_000","Miser's Soul","روح خسیس"
+"SOULS_COMMON_MISER01_010","If you want my power, youngster,
+admit your fixation on money and confess.","اگه قدرت من رو میخوای جوون،
+وسواس به پولت رو قبول کن و اعتراف کن."
+"SOULS_COMMON_MISER01_020","You who are chained to money. In light of that fixation, I'll entrust my soul to you.
+Drink it down in one breath, go on.","ای که به پول زنجیر شدی. با توجه به اون وسواس، روحم رو به تو میسپارم.
+بیا دیگه، توی یه نفس سر بکشش."
+"SOULS_COMMON_REJECTION01_000","Intolerant Soul","روح بی تحمل"
+"SOULS_COMMON_REJECTION01_010","If you seek my power,
+admit the sin of intolerance and confess.","اگه دنبال قدرت منی،
+گناه بی تحملی رو قبول کن و اعتراف کن."
+"SOULS_COMMON_REJECTION01_020","You who reject others. In light of that narrowness of mind, I shall entrust my soul to you.
+Drink it down in one breath.","ای که دیگران رو رد میکنی. با توجه به اون تنگ نظری، روحم رو به تو میسپارم.
+توی یه نفس سر بکشش."
+"SOULS_COMMON_DRUNKARD01_000","Drunkard's Soul","روح مست"
+"SOULS_COMMON_DRUNKARD01_010","If you... want power,
+admit the sin of drowning in drink and confess...","اگه... قدرت میخوای،
+گناه غرق شدن توی مشروب رو قبول کن و اعتراف کن..."
+"SOULS_COMMON_DRUNKARD01_020","You who drown in drink. In light of that weakness... I'll entrust my soul to you.
+Drink it down in one breath... Bleeeurgh.","ای که توی مشروب غرق شدی. با توجه به اون ضعف... روحم رو به تو میسپارم.
+توی یه نفس سر بکشش... بغغغ."
+"SOULS_COMMON_BLESSED01_000","Blessed Soul","روح متبرک"
+"SOULS_COMMON_BLESSED01_010","If you desire the power of blessing,
+kindly confess your repentance for the sins you have committed.","اگه قدرت برکت رو میخوای،
+لطفا از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_COMMON_BLESSED01_020","In honor of your repentance, I shall entrust my soul to you.
+Kindly drink this blessing down in one breath.","به احترام توبهت، روحم رو به تو میسپارم.
+لطفا این برکت رو توی یه نفس سر بکش."
+"SOULS_UNIQUE_CHARITY01_000","Benevolent Soul","روح خیرخواه"
+"SOULS_UNIQUE_CHARITY01_010","If you desire the power of benevolence,
+confess your repentance for the sins you have committed, child.","اگه قدرت خیرخواهی رو میخوای،
+بچه، از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_UNIQUE_CHARITY01_020","In honor of your repentance, I shall entrust my soul to you.
+Drink this benevolence down in one breath.","به احترام توبهت، روحم رو به تو میسپارم.
+این خیرخواهی رو توی یه نفس سر بکش."
+"SOULS_UNIQUE_HOPE01_000","Hopeful Soul","روح امیدوار"
+"SOULS_UNIQUE_HOPE01_010","If you desire the power of hope,
+confess your repentance for the sins you have committed.","اگه قدرت امید رو میخوای،
+از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_UNIQUE_HOPE01_020","In honor of your repentance, I entrust my soul to you.
+Drink this hope down in one breath.","به احترام توبهت، روحم رو به تو میسپارم.
+این امید رو توی یه نفس سر بکش."
+"SOULS_UNIQUE_FAITH01_000","Faithful Soul","روح با ایمان"
+"SOULS_UNIQUE_FAITH01_010","If you desire the power of faith,
+confess your repentance for the sins you have committed.","اگه قدرت ایمان رو میخوای،
+از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_UNIQUE_FAITH01_020","In honor of your repentance, I entrust my soul to you.
+For faith, drink it down in one breath.","به احترام توبهت، روحم رو به تو میسپارم.
+به خاطر ایمان، توی یه نفس سر بکشش."
+"SOULS_UNIQUE_PRUDENCE01_000","Prudent Soul","روح محتاط"
+"SOULS_UNIQUE_PRUDENCE01_010","If you desire the power of prudence,
+confess your repentance for the sins you have committed.","اگه قدرت احتیاط رو میخوای،
+از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_UNIQUE_PRUDENCE01_020","In honor of your repentance, I entrust this soul to you.
+Think it through, then drink it down.","به احترام توبهت، این روح رو به تو میسپارم.
+خوب فکرش رو بکن، بعد سر بکشش."
+"SOULS_UNIQUE_JUSTICE01_000","Just Soul","روح عادل"
+"SOULS_UNIQUE_JUSTICE01_010","If you desire the power of justice,
+confess your repentance for the sins you have committed!","اگه قدرت عدالت رو میخوای،
+از گناهانی که کردی توبه کن و اعتراف کن!"
+"SOULS_UNIQUE_JUSTICE01_020","In honor of your repentance, I entrust my soul to you!
+For justice, drink it down in one gulp!","به احترام توبهت، روحم رو به تو میسپارم!
+به خاطر عدالت، یهو سر بکشش!"
+"SOULS_UNIQUE_COURAGE01_000","Courageous Soul","روح شجاع"
+"SOULS_UNIQUE_COURAGE01_010","If you desire the power of courage,
+confess your repentance for the sins you have committed.","اگه قدرت شجاعت رو میخوای،
+از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_UNIQUE_COURAGE01_020","In honor of your repentance, I entrust my soul to you.
+With courage, drink it down in one breath.","به احترام توبهت، روحم رو به تو میسپارم.
+با شجاعت، توی یه نفس سر بکشش."
+"SOULS_UNIQUE_ORDER01_000","Disciplined Soul","روح منظم"
+"SOULS_UNIQUE_ORDER01_010","If you desire order in your power,
+confess your repentance for the sins you have committed.","اگه توی قدرتت نظم میخوای،
+از گناهانی که کردی توبه کن و اعتراف کن."
+"SOULS_UNIQUE_ORDER01_020","In honor of your repentance, this soul is hereby entrusted to you.
+Drink it down in due order.","به احترام توبهت، این روح بدین وسیله به تو سپرده میشه.
+به ترتیب درست سر بکشش."
+"SOULS_UNIQUE_ICE01_000","Cursed Soul Ⅰ","روح نفرین شده Ⅰ"
+"SOULS_UNIQUE_ICE01_010","Heehee... If you wish to live, even at the cost of denying yourself,
+admit the Sin of Existing and confess...","هیهی... اگه میخوای زنده بمونی، حتی به قیمت انکار خودت،
+گناه وجود داشتن رو قبول کن و اعتراف کن..."
+"SOULS_UNIQUE_ICE01_020","Foolish soul, denying your own self.
+Let my soul defile you...","روح احمق، که خودت رو انکار میکنی.
+بذار روحم آلوده ت کنه..."
+"SOULS_UNIQUE_ICE02_000","Cursed Soul Ⅱ","روح نفرین شده Ⅱ"
+"SOULS_UNIQUE_ICE02_010","Heehee... If you wish to live, even at the cost of denying yourself,
+admit the Sin of Existing and confess...","هیهی... اگه میخوای زنده بمونی، حتی به قیمت انکار خودت،
+گناه وجود داشتن رو قبول کن و اعتراف کن..."
+"SOULS_UNIQUE_ICE02_020","Foolish soul, denying your own self.
+Let my soul ravish you...","روح احمق، که خودت رو انکار میکنی.
+بذار روحم تاراج ت کنه..."
+"SOULS_UNIQUE_ICE03_000","Cursed Soul Ⅲ","روح نفرین شده Ⅲ"
+"SOULS_UNIQUE_ICE03_010","Heehee... If you wish to live, even at the cost of denying yourself,
+admit the Sin of Existing and confess...","هیهی... اگه میخوای زنده بمونی، حتی به قیمت انکار خودت،
+گناه وجود داشتن رو قبول کن و اعتراف کن..."
+"SOULS_UNIQUE_ICE03_020","Foolish soul, denying your own self.
+Let my soul swallow you whole...","روح احمق، که خودت رو انکار میکنی.
+بذار روحم یکجا ببلعت..."
+"BAR_TALK_PHASE000_000_000","Darling, have you ever seen a bunny in Pandemonium?
+That bunny...","عزیزم، تا حالا توی پاندیمونیوم خرگوش دیدی؟
+همون خرگوشه..."
+"BAR_TALK_PHASE000_000_010","What on earth is it, anyway?","اصلا چیه آخه؟"
+"BAR_TALK_PHASE000_010_000","These moments, sharing a toast with you... they make me happy.","این لحظه ها، به سلامتی گفتن با تو... خوشحالم میکنه."
+"BAR_TALK_PHASE000_010_010","I don't say that to just anyone, you know.
+I'm not some cheap demon.","این حرف رو به هر کسی نمیزنم، میدونی.
+من یه دیو ارزون قیمت نیستم."
+"BAR_TALK_PHASE000_020_000","Darling. Darling. Darling.","عزیزم. عزیزم. عزیزم."
+"BAR_TALK_PHASE000_020_010","Ehehe! I just felt like saying your name.
+I looove you.","اههه! فقط دلم خواست اسمت رو بگم.
+خیلی خیلی دوستت دارم."
+"BAR_TALK_PHASE000_030_000","Toasting is funny, isn't it? You can drink perfectly well on your own.","به سلامتی گفتن عجیبه، نه؟ آدم میتونه تنهایی هم خیلی راحت مشروب بخوره."
+"BAR_TALK_PHASE000_030_010","But just clinking our glasses together makes the moment taste even sweeter.","ولی همین به هم زدن لیوان ها لحظه رو شیرین تر میکنه."
+"BAR_TALK_PHASE000_040_000","Are there any drinks you don't like, Darling?","مشروبی هست که دوست نداشته باشی، عزیزم؟"
+"BAR_TALK_PHASE000_040_010","I want to know what you hate, too. Not just what you love.","میخوام بدونم از چی بدت میاد، نه فقط چی رو دوست داری."
+"BAR_TALK_PHASE000_050_000","Everyone says your liver needs a day off now and then, right?","همه میگن کبدت یه وقت استراحت لازم داره، نه؟"
+"BAR_TALK_PHASE000_050_010","But what's a day off without a nice drink to enjoy it?","ولی یه روز تعطیل بی یه مشروب خوب چه فایده ای داره؟"
+"BAR_TALK_PHASE000_060_000","Is Hell's liquor to your liking?","مشروب جهنم به ذایقهت خورد؟"
+"BAR_TALK_PHASE000_060_010","Sin tastes sweeter than honey.
+We make it with some very special spirits, you see.","گناه از عسل شیرین تره.
+ما با یه روح های خیلی خاص درستش میکنیم، میدونی."
+"BAR_TALK_PHASE000_070_000","There's nothing wrong with working hard or being sensible.
+But there's nothing wrong with taking it easy or going crazy, either.","کار سخت کردن یا عاقل بودن هیچ عیبی نداره.
+ولی راحت گرفتن یا دیوونه شدن هم هیچ عیبی نداره."
+"BAR_TALK_PHASE000_070_010","There's nothing wrong with you, just the way you are.","تو همین جوری که هستی هیچ عیبی نداری."
+"BAR_TALK_PHASE000_080_000","I'd rather you didn't go into that back room.","ترجیح میدم نری تو اون اتاق پشتی."
+"BAR_TALK_PHASE000_080_010","There are things I don't want you to see. Things that don't suit who I am anymore.","چیزهایی هست که نمیخوام ببینی. چیزهایی که دیگه به من نمیخوره."
+"BAR_TALK_PHASE000_090_000","They say you should drink the liquor, not let the liquor drink you...","میگن باید مشروب بخوری، نه اینکه بذاری مشروب بخورت..."
+"BAR_TALK_PHASE000_090_010","But you wouldn't mind letting me drink you up, would you, Darling?","ولی بدت نمیاد بذاری من سر بکشمت، نه عزیزم؟"
+"BAR_TALK_PHASE000_100_000","Humans keep their own little Hells inside their heads.
+And each Hell has a demon to match.","آدم ها جهنم کوچولوی خودشون رو توی سرشون دارن.
+و هر جهنمی یه دیو مخصوص خودش داره."
+"BAR_TALK_PHASE000_100_010","Drink, romance,
+radio waves... all sorts, you know?","مشروب، عشق،
+امواج رادیویی... هر جور چیزی، میدونی؟"
+"BAR_TALK_PHASE000_110_000","Hey, Darling, I've just realized something.","هی عزیزم، یه چیزی تازه فهمیدم."
+"BAR_TALK_PHASE000_110_010","Pouring a drink makes your glass heavier, but drinking it makes your heart lighter.
+One of life's great mysteries.","ریختن مشروب لیوانت رو سنگین تر میکنه، ولی خوردنش قلبت رو سبک تر.
+یکی از رازهای بزرگ زندگی."
+"BAR_TALK_PHASE000_120_000","Have you heard of happy hour, Darling?","اسم ساعت خوش رو شنیدی، عزیزم؟"
+"BAR_TALK_PHASE000_120_010","That's one happy hour, right? Repeat it twenty-four times, and every day's a happy day!","این میشه یه ساعت خوش، نه؟ بیست و چهار بار تکرارش کنی، هر روز یه روز خوشه!"
+"BAR_TALK_PHASE000_130_000","Darling! They say liquor tastes better if you let it rest.","عزیزم! میگن اگه مشروب رو بذاری استراحت کنه مزه ش بهتر میشه."
+"BAR_TALK_PHASE000_130_010","So if I get lots of beauty sleep, maybe I'll be an even more irresistible demon?","پس اگه خواب زیبایی زیاد بخوابم، شاید دیو جذاب تر و گیراتری بشم؟"
+"BAR_TALK_PHASE000_140_000","Aiming for one drink a day?","هدفت روزی یه مشروبه؟"
+"BAR_TALK_PHASE000_140_010","All right! Quota met! On to the next one!","خوبه! سهم امروز رد شد! بریم سر بعدی!"
+"BAR_TALK_PHASE000_150_000","Whoo whoo whoo whooo! Whooo!","اووو اووو اووو اووو! اووو!"
+"BAR_TALK_PHASE000_150_010","Hey, Darling... what does ""whoo"" even mean?","هی عزیزم... «اووو» اصلا یعنی چی؟"
+"BAR_TALK_PHASE000_160_000","Drinking straight is for straight shooters, right, Darling?","مشروب خالی مال آدم های رک و راسته، نه عزیزم؟"
+"BAR_TALK_PHASE000_160_010","Then I'll tell it to you straight, too! I looove you!","پس منم رک و راست میگم! خیلی خیلی دوستت دارم!"
+"BAR_TALK_PHASE000_170_000","A quick drink means you only have a little, right?","یه مشروب سریع یعنی فقط یه کم میخوری، نه؟"
+"BAR_TALK_PHASE000_170_010","So if I have lots of quick drinks... that adds up to a lot! Math!","پس اگه کلی مشروب سریع بخورم... جمعش کلی میشه! ریاضی!"
+"BAR_TALK_PHASE000_180_000","A hangover only happens the morning after, right, Darling?","خماری فقط صبح بعدش پیش میاد، نه عزیزم؟"
+"BAR_TALK_PHASE000_180_010","So we just have to keep today from ending. Hee hee! Now we can toast forever!","پس فقط باید نذاریم امروز تموم شه. هی هی! حالا میتونیم تا ابد به سلامتی بگیم!"
+"BAR_TALK_PHASE000_190_000","Here's a multiple-choice question, Darling.
+Do you like me? Really like me? Or love me?","یه سوال چهار گزینه ای، عزیزم.
+از من خوشت میاد؟ خیلی خوشت میاد؟ یا عاشقمی؟"
+"BAR_TALK_PHASE000_190_010","Oh? Were all the answers right?","اوه؟ یعنی همه جواب ها درست بود؟"
+"BAR_TALK_PHASE000_200_000","There's always an angel and a demon fighting inside every human's head, right?","همیشه یه فرشته و یه دیو توی سر هر آدم با هم میجنگن، نه؟"
+"BAR_TALK_PHASE000_200_010","The angel says, ""One more drink!"" And the demon says, ""Two more drinks!""","فرشته میگه «یه مشروب دیگه!» و دیو میگه «دو مشروب دیگه!»"
+"BAR_TALK_PHASE000_210_000","They say to drink in moderation...","میگن در حد اعتدال مشروب بخور..."
+"BAR_TALK_PHASE000_210_010","Hey, Darling, where can I buy some moderation?","هی عزیزم، اعتدال رو از کجا میشه خرید؟"
+"BAR_TALK_PHASE000_220_000","Do you know liquor's one weakness, Darling?","نقطه ضعف مشروب رو میدونی، عزیزم؟"
+"BAR_TALK_PHASE000_220_010","Drink it, and it's gone! That means I'm stronger than liquor!","بخورده میشه و تمومه! یعنی من از مشروب قوی ترم!"
+"BAR_TALK_PHASE000_230_000","I've said ""Cheers!"" so much the word's starting to lose all meaning.
+If only I could come up with something else to say...","انقدر «به سلامتی» گفتم که دیگه داره معنی ش رو از دست میده.
+ای کاش یه چیز دیگه به ذهنم میرسید بگم..."
+"BAR_TALK_PHASE000_230_010","Rim de Lacent! How about that?
+Ahaha. That'd be another demon's catchphrase.","ریم دولاسنت! این چطوره؟
+آههه. این دیگه شعار یه دیو دیگه ست."
+"BAR_TALK_PHASE000_240_000","Apparently, whisky has something called the ""angel's share.""","ظاهرا ویسکی یه چیزی داره به اسم «سهم فرشته»."
+"BAR_TALK_PHASE000_240_010","Where's the demon's share?!","سهم دیو کجاست؟!"
+"BAR_TALK_PHASE000_250_000","It used to be my job to answer human prayers.","قبلا کارم بود که دعای آدم ها رو جواب بدم."
+"BAR_TALK_PHASE000_250_010","So I know what you wish for before you even ask, Darling!
+You want to stay with me, right?","پس قبل از اینکه بخوای هم میدونم چی آرزو میکنی، عزیزم!
+میخوای پیش من بمونی، نه؟"
+"BAR_TALK_PHASE010_000_000","Every soul that comes to Pandemonium
+is looking for relief from the pain of reality.","هر روحی که به پاندیمونیوم میاد
+دنبال رهایی از درد واقعیته."
+"BAR_TALK_PHASE010_000_010","Your soul is so beautiful, Darling.
+Reality really is an unfair place, isn't it?","روحت خیلی قشنگه، عزیزم.
+واقعیت واقعا جای ناعادلانه ایه، نه؟"
+"BAR_TALK_PHASE010_010_000","They asked me to save them. I only reached out because they wanted me to.
+But everyone speaks so badly of liquor.","خودشون ازم خواستن نجاتشون بدم. فقط چون میخواستن دست دراز کردم.
+ولی همه انقدر بد از مشروب حرف میزنن."
+"BAR_TALK_PHASE010_010_010","All I did was offer a glass
+to humans looking for salvation.","من فقط یه لیوان تعارف کردم
+به آدم هایی که دنبال رستگاری بودن."
+"BAR_TALK_PHASE010_020_000","I used to want the humans who prayed to me to smile again tomorrow.","قبلا دلم میخواست آدم هایی که بهم دعا میکنن فردا هم لبخند بزنن."
+"BAR_TALK_PHASE010_020_010","Now I just want them to smile, even if tomorrow never comes. Funny, isn't it?","حالا فقط میخوام لبخند بزنن، حتی اگه فردا هیچوقت نیاد. خنده داره، نه؟"
+"BAR_TALK_PHASE010_030_000","Hey, Darling. I keep dreaming that we've said goodbye, over and over.","هی عزیزم. هی خواب میبینم که خداحافظی کردیم، باز و باز."
+"BAR_TALK_PHASE010_030_010","But in the end, we always wind up toasting here again. Strange dreams, huh?","ولی آخرش بازم سر از به سلامتی گفتن اینجا درمیاریم. خواب های عجیبیه، ها؟"
+"BAR_TALK_PHASE010_040_000","Once, the voices calling my name sounded like prayers.","یه زمانی صداهایی که اسمم رو صدا میکردن شبیه دعا بود."
+"BAR_TALK_PHASE010_040_010","Now I'm a little afraid to listen closely enough to tell whether they're prayers or curses.","حالا یه کم میترسم خوب گوش کنم بفهمم دعان یا نفرین."
+"BAR_TALK_PHASE010_050_000","All I wanted was to make someone happy. Why does it turn out like this?","فقط میخواستم یکی رو خوشحال کنم. چرا آخرش اینجوری میشه؟"
+"BAR_TALK_PHASE010_050_010","Whatever I offer always ends up making someone miserable.","هر چی تعارف میکنم آخرش یکی رو بدبخت میکنه."
+"BAR_TALK_PHASE010_060_000","""Better to reign in Hell than serve in Heaven.""
+That's how the saying goes, but...","«توی جهنم پادشاهی کردن بهتر از بهشت خدمت کردنه.»
+این یه ضرب المثله، ولی..."
+"BAR_TALK_PHASE010_060_010","""Better to be my Darling in Hell than serve in reality.""
+Don't you think?","«توی جهنم عزیز من بودن بهتر از خدمت به واقعیته.»
+این طور فکر نمیکنی؟"
+"BAR_TALK_PHASE010_070_000","Humans are so foolish, aren't they?","آدم ها خیلی ساده لوحن، نه؟"
+"BAR_TALK_PHASE010_070_010","They'd be happier raising a glass
+than praying to a god.","خوشحال ترن لیوان بالا بگیرن
+تا به یه خدا دعا کنن."
+"BAR_TALK_PHASE010_080_000","You always look like you're really enjoying your drink, Darling.","همیشه انگار واقعا از مشروبت لذت میبری، عزیزم."
+"BAR_TALK_PHASE010_080_010","Hee hee! That makes me happy.
+I wanted to prove that even a demon could save someone.","هی هی! این خوشحالم میکنه.
+میخواستم ثابت کنم حتی یه دیو هم میتونه یکی رو نجات بده."
+"BAR_TALK_PHASE010_090_000","When was the last time I shared a drink like this,
+just to enjoy someone's company?","آخرین بار کی بود اینجوری یه مشروب خوردم،
+فقط برای اینکه از همصحبتی لذت ببرم؟"
+"BAR_TALK_PHASE010_090_010","Thank you, Darling.
+Ever since I became a demon, I'd forgotten what moments like these felt like.","مرسی عزیزم.
+از وقتی دیو شدم، یادم رفته بود این لحظه ها چه حسی دارن."
+"BAR_TALK_PHASE010_100_000","I'm so glad you exist, Darling.","خیلی خوشحالم که هستی، عزیزم."
+"BAR_TALK_PHASE010_100_010","I don't have any anniversaries,
+but maybe the day we first toasted together could be one?","من هیچ سالگردی ندارم،
+ولی شاید روزی که اولین بار با هم به سلامتی گفتیم بتونه یکیش باشه؟"
+"BAR_TALK_PHASE010_110_000","Darling, I like toasts.
+No, Darling, I LOVE TOASTS!","عزیزم، به سلامتی گفتن رو دوست دارم.
+نه عزیزم، عاشق به سلامتی گفتنم!"
+"BAR_TALK_PHASE010_110_010","Celebrating! Drowning our sorrows! Hair of the dog! All of it, aaall of it!
+Huh? You too, Darling? Very well. Then a ""toast"" is what you shall have!","جشن گرفتن! غرق کردن غم ها! یه جرعه برای رفع خماری! همه ش، همممه ش!
+ها؟ تو هم همین رو میخوای، عزیزم؟ خیلی خب. پس یه «به سلامتی» میگیری!"
+"BAR_TALK_PHASE010_120_000","Do humans who are suffering want someone to make tomorrow happier?","آدم هایی که در عذابَن میخوان یکی فردا رو خوشحال تر کنه؟"
+"BAR_TALK_PHASE010_120_010","Or do they just want to forget the pain, even if it's only for tonight?","یا فقط میخوان درد رو فراموش کنن، حتی اگه فقط برای امشب باشه؟"
+"BAR_TALK_PHASE010_130_000","The more humans want forgiveness, the harder they are on themselves.","هر چی آدم ها بیشتر طالب بخشش باشن، سخت تر با خودشون رفتار میکنن."
+"BAR_TALK_PHASE010_130_010","No matter how many drinks I give them, they still can't forgive themselves.","هر چقدر هم مشروب بهشون بدم، بازم نمیتونن خودشون رو ببخشن."
+"BAR_TALK_PHASE010_140_000","I like to think I know a lot about humans, Darling.","دوست دارم فکر کنم درباره آدم ها خیلی میدونم، عزیزم."
+"BAR_TALK_PHASE010_140_010","But the one thing I still can't figure out is how they can be happy.","ولی تنها چیزی که هنوز نفهمیدم اینه که چطور میتونن خوشحال باشن."
+"BAR_TALK_PHASE010_150_000","Some humans go red in the face when they drink, right, Darling?","بعضی آدم ها وقتی مشروب میخورن صورتشون سرخ میشه، نه عزیزم؟"
+"BAR_TALK_PHASE010_150_010","Is that their body announcing, ""I'm having fuuun!"" all on its own? How cute!","یعنی بدنشون خودش اعلام میکنه «دارم خوش میگذرووونم!»؟ چقدر بامزه!"
+"BAR_TALK_PHASE010_160_000","When I'm with you, Darling, I'm happy even when neither of us says a word.","وقتی با توام عزیزم، حتی وقتی هیچ کدوم حرفی نمیزنیم خوشحالم."
+"BAR_TALK_PHASE010_160_010","Huh? I've been talking this whole time? Have I really?","ها؟ من این مدت داشتم حرف میزدم؟ واقعا؟"
+"BAR_TALK_PHASE010_170_000","There are three rather unusual paintings in Pandemonium.","توی پاندیمونیوم سه تا نقاشی نسبتا غیرعادی هست."
+"BAR_TALK_PHASE010_170_010","They show some embarrassing things, so don't go looking for them, okay?","چیزهای خجالت آوری نشون میدن، پس دنبالشون نگرد، باشه؟"
+"BAR_TALK_PHASE010_180_000","I feel like I used to be something much grander, Darling!","حس میکنم قبلا یه چیز خیلی باشکوه تر بودم، عزیزم!"
+"BAR_TALK_PHASE010_180_010","A grand... a grand... um... a really, really grand something!","یه باشکوه... یه باشکوه... ام... یه چیز خیلی خیلی باشکوه!"
+"BAR_TALK_PHASE020_000_000","Hey, Darling, you don't have to force yourself to live.
+As long as you can share a toast with me, that's enough, right?","هی عزیزم، مجبور نیستی به زور زندگی کنی.
+همین که بتونی با من به سلامتی بگی کافیه، نه؟"
+"BAR_TALK_PHASE020_000_010","Let's sink a little deeper into depravity together, okay?","بیا با هم یه کم عمیق تر توی فساد فرو بریم، باشه؟"
+"BAR_TALK_PHASE020_010_000","Until I met you, I was alone.","تا تو رو دیدم، تنها بودم."
+"BAR_TALK_PHASE020_010_010","Now that I've had a taste of you,
+I can't go back to being alone.","حالا که مزهت به دهنم چسبیده،
+نمیتونم برگردم به تنهایی."
+"BAR_TALK_PHASE020_020_000","Do people tell you ""well done"" often enough, Darling?","آدم ها به اندازه کافی بهت میگن «آفرین»، عزیزم؟"
+"BAR_TALK_PHASE020_020_010","I'll say it anytime you want.
+I'm a demon. I can see how beautiful your soul is.","هر وقت بخوای میگم.
+من یه دیوم. میبینم روحت چقدر قشنگه."
+"BAR_TALK_PHASE020_030_000","Humans say your first love never bears fruit.","آدم ها میگن عشق اول هیچوقت به نتیجه نمیرسه."
+"BAR_TALK_PHASE020_030_010","You can't say that to a former goddess of fertility! I'll make it bear fruit. Just you watch!","این حرف رو به یه الهه باروری سابق نمیگن! من به نتیجه میرسونمش. ببین!"
+"BAR_TALK_PHASE020_040_000","Weak or strong, Darling, I love you just the same.","ضعیف باشی یا قوی، عزیزم، همینقدر دوستت دارم."
+"BAR_TALK_PHASE020_040_010","But once you're strong, will you still love me, too?","ولی وقتی قوی شدی، تو هم بازم دوستم داری؟"
+"BAR_TALK_PHASE020_050_000","Are you afraid of me? Of course you are. I'm a demon.","از من میترسی؟ معلومه که میترسی. من یه دیوم."
+"BAR_TALK_PHASE020_050_010","But please believe me when I say I'm not doing it because I want to scare you.","ولی باور کن وقتی میگم این کار رو نمیکنم که بترسونمت."
+"BAR_TALK_PHASE020_060_000","Even if, someday, you stop loving me, Darling...","حتی اگه یه روزی دیگه دوستم نداشته باشی، عزیزم..."
+"BAR_TALK_PHASE020_060_010","Please don't pretend today's toast never happened.","لطفا وانمود نکن که به سلامتی امروز هیچوقت اتفاق نیفتاد."
+"BAR_TALK_PHASE020_070_000","What if motion sickness pills work on being drunk, too? Pretty terrifying, right?","اگه قرص ماشین گرفتگی روی مستی هم اثر کنه چی؟ خیلی ترسناکه، نه؟"
+"BAR_TALK_PHASE020_070_010","That would put a stop to my power...
+Could pharmacies be carrying on the tradition of exorcism?","اونوقت قدرتم از کار میوفته...
+نکنه داروخونه ها سنت جن گیری رو ادامه میدن؟"
+"BAR_TALK_PHASE020_080_000","I want to save you. I really do.","میخوام نجاتت بدم. واقعا میخوام."
+"BAR_TALK_PHASE020_080_010","But I don't want to let you go. So I want to make you happy here.","ولی نمیخوام رهات کنم. پس میخوام اینجا خوشحالت کنم."
+"BAR_TALK_PHASE020_090_000","I wish people wouldn't call it a ""bad buzz."" It makes the liquor sound like the bad guy.","ای کاش مردم بهش نمیگفتن «کیف بد». اینجوری مشروب رو آدم بده نشون میده."
+"BAR_TALK_PHASE020_090_010","The only bad girl around here is me! Ehehe... Aren't I clever?","تنها دختر بد این طرف خودمم! اههه... باهوش نیستم؟"
+"BAR_TALK_PHASE020_100_000","""Living"" is just a word humans made up.
+All that matters is whether you exist or not.","«زندگی» فقط یه کلمه ست که آدم ها از خودشون درآوردن.
+تنها چیزی که مهمه اینه که هستی یا نه."
+"BAR_TALK_PHASE020_100_010","You can ignore everything that makes you suffer.
+As long as you exist, that's enough for me.","میتونی هر چی که اذیتت میکنه نادیده بگیری.
+همین که هستی برای من کافیه."
+"BAR_TALK_PHASE020_110_000","They always say love is something you give, right?","همیشه میگن عشق چیزیه که میبخشی، نه؟"
+"BAR_TALK_PHASE020_110_010","That's why I'm pouring so much love into you.","واسه همینه اینقدر عشق توی تو میریزم."
+"BAR_TALK_PHASE020_120_000","Demons exist to grant humans their wishes, you know.","دیوها وجود دارن تا آرزوهای آدم ها رو برآورده کنن، میدونی."
+"BAR_TALK_PHASE020_120_010","That's why I'm certain humans love their own ruin.","واسه همینه مطمئنم آدم ها خودشون عاشق نابودی خودشونن."
+"BAR_TALK_PHASE020_130_000","Gold or silver. Which do you like better, Darling?","طلا یا نقره. کدوم رو بیشتر دوست داری، عزیزم؟"
+"BAR_TALK_PHASE020_130_010","Me? I hate them both.","من؟ از هر دو متنفرم."
+"BAR_TALK_PHASE020_140_000","Sometimes you get this look, Darling, like you're someone I've never met.","بعضی وقتا یه جوری نگاه میکنی، عزیزم، انگار یکی هستی که هیچوقت ندیدمش."
+"BAR_TALK_PHASE020_140_010","But you're still you, right? You are, aren't you?","ولی تو هنوز خودتی، نه؟ آره، خودتی؟"
+"BAR_TALK_PHASE030_000_000","You don't really think you're going to Heaven, do you, Darling?","واقعا فکر نمیکنی داری میری بهشت، نه عزیزم؟"
+"BAR_TALK_PHASE030_000_010","Of course not, right?
+Good. So I'll make you happy here in Hell.","معلومه که نه، درسته؟
+خوبه. پس من اینجا توی جهنم خوشحالت میکنم."
+"BAR_TALK_PHASE030_010_000","You, and only you, are my Darling.","تو، فقط تو، عزیزم منی."
+"BAR_TALK_PHASE030_010_010","Your soul proves it.
+I'm a demon. I know how beautiful your soul is.","روحت این رو ثابت میکنه.
+من یه دیوم. میدونم روحت چقدر قشنگه."
+"BAR_TALK_PHASE030_020_000","Even if you get out of Hell, that doesn't mean Hell will disappear.","حتی اگه از جهنم بیای بیرون، معنیش این نیست که جهنم ناپدید میشه."
+"BAR_TALK_PHASE030_020_010","You have no choice but to get along with Hell. And with me.","چاره ای نداری جز اینکه با جهنم بسازی. و با من."
+"BAR_TALK_PHASE030_030_000","They say love is blind, right, Darling?","میگن عشق کوره، نه عزیزم؟"
+"BAR_TALK_PHASE030_030_010","But I can see you perfectly well.
+It's everyone else I can't see!","ولی من تو رو خیلی هم خوب میبینم.
+فقط بقیه رو نمیبینم!"
+"BAR_TALK_PHASE030_040_000","I will never, ever, ever let you exorcise me.","هیچوقت، هیچوقت، هیچوقت نمیذارم من رو جن گیری کنی."
+"BAR_TALK_PHASE030_040_010","You can't manage without me.","بدون من نمیتونی سر کنی."
+"BAR_TALK_PHASE030_050_000","I love you so much I could eat you aaall up.","انقدر دوستت دارم که میتونم همممهت رو بخورم."
+"BAR_TALK_PHASE030_050_010","I mean that literally.","دقیقا همین معنی رو میدم."
+"BAR_TALK_PHASE030_060_000","You can't run from me, Darling.","نمیتونی از من فرار کنی، عزیزم."
+"BAR_TALK_PHASE030_060_010","Humans should know by now.
+You don't run from a demon.","آدم ها تا حالا باید فهمیده باشن.
+از یه دیو فرار نمیکنن."
+"BAR_TALK_PHASE030_070_000","Sharing a toast with you makes me happy.","به سلامتی گفتن با تو خوشحالم میکنه."
+"BAR_TALK_PHASE030_070_010","So hurry up and die, and this will last forever. Die for me.","پس زودتر بمیر تا این تا ابد ادامه داشته باشه. برای من بمیر."
+"BAR_TALK_PHASE030_080_000","You know, Darling, I want to believe anything you tell me.","میدونی عزیزم، میخوام هر چی میگی رو باور کنم."
+"BAR_TALK_PHASE030_080_010","But I must have misheard the part about closing Hell, right? Right?","ولی حتما بخش بستن جهنم رو اشتباه شنیدم، نه؟ نه؟"
+"BAR_TALK_PHASE030_090_000","You know, Darling, as long as you're happy, that's enough for me.","میدونی عزیزم، تا وقتی تو خوشحالی برای من کافیه."
+"BAR_TALK_PHASE030_090_010","So as long as I'm happy, that's enough for you too, right?
+Ehehe! We're in agreement! Let's die, okay?","پس تا وقتی من خوشحالم برای تو هم کافیه، نه؟
+اههه! توافق کردیم! پس بمیریم، باشه؟"
+"BAR_TALK_PHASE030_100_000","People make ""falling into depravity"" sound like such a bad thing.","مردم «سقوط توی فساد» رو خیلی چیز بدی نشون میدن."
+"BAR_TALK_PHASE030_100_010","But you found me at the bottom of that fall, Darling...
+Hee hee! Sounds more like you hit the jackpot!","ولی تو ته اون سقوط من رو پیدا کردی، عزیزم...
+هی هی! بیشتر شبیه اینه که بردی جایزه بزرگ!"
+"BAR_TALK_PHASE030_110_000","Where do you draw the line on cheating, Darling?","خط قرمزی برای خیانت کجا میکشی، عزیزم؟"
+"BAR_TALK_PHASE030_110_010","If you lock eyes with a drink that isn't mine? Or if it's the drink that's eyeing you?","اگه با یه مشروب که مال من نیست چشم تو چشم شی؟ یا اگه مشروب به تو چشم بدوزه؟"
+"BAR_TALK_PHASE030_120_000","Starting today, I'm going to be a generous demon, Darling.","از امروز میخوام یه دیو سخاوتمند باشم، عزیزم."
+"BAR_TALK_PHASE030_120_010","You can run away. Three steps. On the fourth, it's the Hell Tag Championships.","میتونی فرار کنی. سه قدم. قدم چهارم، مسابقات قهرمانی تیک جهنم شروع میشه."
+"BAR_TALK_CHALLENGE_000_000","You have a knack for making me greedy, Darling.","استعدادی داری که من رو طمعکار میکنی، عزیزم."
+"BAR_TALK_CHALLENGE_000_010","Loving you isn't enough. I can't help wanting you to love me back.","دوست داشتن تو کافی نیست. نمیتونم جلوی خودم رو بگیرم که بخوام تو هم دوستم داشته باشی."
+"BAR_TALK_CHALLENGE_010_000","Reality's got it all wrong, hasn't it?","واقعیت همه چیو اشتباه گفته، نه؟"
+"BAR_TALK_CHALLENGE_010_010","Even a demon like me can see
+how beautiful your soul is.","حتی یه دیو مثل من هم میبینه
+روحت چقدر قشنگه."
+"BAR_TALK_CHALLENGE_020_000","I want to know all about you, Darling.
+I bet every little thing I learn will just make me want to know more.","میخوام همه چیو دربارهت بدونم، عزیزم.
+شرط میبندم هر چیز کوچیکی که یاد بگیرم بیشتر میخوام بدونم."
+"BAR_TALK_CHALLENGE_020_010","And once I know everything? Ehehe! I want to love every bit of it.","و وقتی همه چیو بدونم؟ اههه! میخوام هر تیکه ش رو دوست داشته باشم."
+"BAR_TALK_CHALLENGE_030_000","Is my love for you a little too strong, Darling? I don't want to water it down, though.","عشقم به تو یه کم زیادی قویه، عزیزم؟ ولی نمیخوام رقیقش کنم."
+"BAR_TALK_CHALLENGE_030_010","I want you to savor me undiluted.","میخوام من رو خالص و بی رقیق مزه مزه کنی."
+"BAR_TALK_CHALLENGE_040_000","You don't have to try to look cool around me, you know.","لازم نیست پیش من سعی کنی باحال نشون بدی، میدونی."
+"BAR_TALK_CHALLENGE_040_010","If you look cool to me anyway, that's on me.","اگه به نظر من باحال میای، دیگه مشکل خودمه."
+"BAR_TALK_CHALLENGE_080_000","They call liquor the best of a hundred medicines...","میگن مشروب بهترینِ صد تا داروئه..."
+"BAR_TALK_CHALLENGE_080_010","So if we mix a hundred kinds of liquor, wouldn't that make the strongest medicine of all?","پس اگه صد نوع مشروب رو با هم قاطی کنیم، قوی ترین داروی عالم نمیشه؟"
+"BAR_TALK_CHALLENGE_081_000","I'm really good at holding my liquor.","من توی تحمل مشروب خیلی خوبم."
+"BAR_TALK_CHALLENGE_081_010","I can hold any number of bottles in a single night. Every last drop, right here inside me.","میتونم هر تعداد بطری رو توی یه شب تحمل کنم. تا آخرین قطره، همین تو وجودم."
+"BAR_TALK_CHALLENGE_082_000","Did you know it's bad to drink on an empty stomach?","میدونستی با شکم خالی مشروب خوردن بده؟"
+"BAR_TALK_CHALLENGE_082_010","Let's fill up on liquor before we drink, Darling.","بیا قبل از خوردن مشروب، با مشروب سیر شیم، عزیزم."
+"BAR_TALK_CHALLENGE_083_000","They say a drink can make your head spin, right?","میگن مشروب میتونه سرت رو بچرخونه، نه؟"
+"BAR_TALK_CHALLENGE_083_010","So if you spin round and round the other way, wouldn't that undo it?","پس اگه برعکسش بچرخی، خنثی نمیشه؟"
+"BAR_TALK_CHALLENGE_084_000","Ever heard of ""booze bonding,"" Darling?","اسم «همبستگی مشروبی» رو شنیدی، عزیزم؟"
+"BAR_TALK_CHALLENGE_084_010","The more we drink, the closer we get!
+So how many drinks till we get married?","هر چی بیشتر بخوریم به هم نزدیک تر میشیم!
+پس چند تا مشروب تا ازدواج کنیم؟"
+"BAR_TALK_CHALLENGE_085_000","A hangover is a gift from yesterday's you...","خماری یه هدیه از خود دیروزته..."
+"BAR_TALK_CHALLENGE_085_010","Return to sender! I want a refund!","برگرد به فرستنده! پولش رو پس میخوام!"
+"BAR_TALK_CHALLENGE_086_000","I absorb new things like a sponge.","من مثل اسفنج چیزهای جدید رو جذب میکنم."
+"BAR_TALK_CHALLENGE_086_010","Only when it's liquor, though!","فقط وقتی مشروبه، دیگه!"
+"BAR_TALK_CHALLENGE_087_000","Toast! We're toast! One more toast!","به سلامتی! ما سوختیم! یه به سلامتی دیگه!"
+"BAR_TALK_CHALLENGE_087_010","Win or lose, we still get to toast. Hell really is Heaven!","ببریم یا ببازیم، بازم به سلامتی میگیم. جهنم واقعا بهشته!"
+"BAR_TALK_CHALLENGE_088_000","Dum-daka dum-daka! Dum-daka duuum!","دوم دکا دوم دکا! دوم دکا دوووم!"
+"BAR_TALK_CHALLENGE_088_010","Ehehe! Doesn't it have that Hell festival feel?","اههه! حس جشنواره جهنم رو نمیده؟"
+"BAR_TALK_CHALLENGE_089_000","I never, ever black out when I'm drunk!","هیچوقت، هیچوقت وقتی مستم بیهوش نمیشم!"
+"BAR_TALK_CHALLENGE_089_010","Because I don't remember ever blacking out!","چون یادم نمیاد هیچوقت بیهوش شده باشم!"
+"BAR_TALK_CHALLENGE_090_000","Some people tell the same story over and over when they drink.","بعضی ها وقتی مشروب میخورن یه داستان رو باز و باز تعریف میکنن."
+"BAR_TALK_CHALLENGE_090_010","By the way, Darling, how many times have I told you this one?","راستی عزیزم، این یکی رو چند بار برات تعریف کردم؟"
+"BAR_TALK_CHALLENGE_091_000","I'm the sort who can walk in a straight line, even when I'm drunk.","من از اون هاییم که حتی مست هم باشه صاف راه میره."
+"BAR_TALK_CHALLENGE_091_010","Direction of travel cannot be selected, however. Thank you for your understanding.","ولی مسیر حرکت قابل انتخاب نیست. ممنون از حسن تفهیمتون."
+"BAR_TALK_CHALLENGE_092_000","We're a perfect match, aren't we, Darling?","ما یه جفت عالی هستیم، نه عزیزم؟"
+"BAR_TALK_CHALLENGE_092_010","You're in charge of drinking, and I'm in charge of drinking. A perfect division of labor.","تو مسئول مشروب خوردنی و من مسئول مشروب خوردن. یه تقسیم کار عالی."
+"BAR_TALK_CHALLENGE_093_000","Darling! I think I might be done for tonight...","عزیزم! فکر کنم امشب دیگه کارم تمومده..."
+"BAR_TALK_CHALLENGE_093_010","The liquor... it tastes too good... This could be serious.","مشروب... خیلی خوشمزه ست... این میتونه جدی باشه."
+"BAR_TALK_CHALLENGE_094_000","My love for you has zero calories, Darling.","عشق من به تو صفر کالریه، عزیزم."
+"BAR_TALK_CHALLENGE_094_010","So you can have as much as you like. An endless open bar.","پس هر چقدر بخوای میتونی بخوری. یه بار بی پایان با مشروب مجانی."
+"BAR_TALK_CHALLENGE_095_000","I'd love to aim straight for your heart, Darling...","دلم میخواست مستقیم قلبت رو نشونه بگیرم، عزیزم..."
+"BAR_TALK_CHALLENGE_095_010","But where is your heart, anyway?
+I only know where to find your liver.","ولی قلبت اصلا کجاست؟
+من فقط میدونم کبدت کجاست."
+"BAR_TALK_CHALLENGE_096_000","They say liquor's a jeweled broom that sweeps your worries away!","میگن مشروب یه جاروی جواهر نشانه که نگرانی هات رو جارو میکنه!"
+"BAR_TALK_CHALLENGE_096_010","Hee hee. No idea what that's supposed to mean, huh?","هی هی. اصلا نفهمیدی یعنی چی، ها؟"
+"BAR_TALK_CHALLENGE_097_000","Falling in love and falling over drunk... they're kinda similar, aren't they?","عاشق شدن و از مستی افتادن... یه کم شبیه همدیگه ن، نه؟"
+"BAR_TALK_CHALLENGE_097_010","Can I blame you for both, Darling?","میتونم هر دوتاش رو گردن تو بندازم، عزیزم؟"
+"BAR_TALK_CHALLENGE_099_000","What would happen if I retired from being the demon of drink, Darling?","اگه از دیو مشروب بودن بازنشسته شم چی میشه، عزیزم؟"
+"BAR_TALK_CHALLENGE_099_010","Would I just be an ordinary girl? Ehehe... Then I could get a new job as your wife!","یه دختر معمولی میشم؟ اههه... اونوقت میتونم شغلم رو عوض کنم و زنت شم!"
+"BAR_TALK_CHALLENGE_100_000","Ever heard the old saying ""Live drunk, die dreaming""?","این ضرب المثل قدیمی رو شنیدی، «مست زندگی کن، خوابیده بمیر»؟"
+"BAR_TALK_CHALLENGE_100_010","Get drunk, dream, die... Huh? Isn't that our date plan?","مست شو، خواب ببین، بمیر... ها؟ این برنامه قرارمون نیست؟"
+"BAR_TALK_CHALLENGE_101_000","Femme femme femme femme.","فم فم فم فم."
+"BAR_TALK_CHALLENGE_101_010","Femme.","فم."
+"BAR_TALK_CHALLENGE_103_000","Why do people raise their glasses so high when they toast, Darling?","چرا آدم ها وقت به سلامتی گفتن لیوانشون رو انقدر بالا میبرن، عزیزم؟"
+"BAR_TALK_CHALLENGE_103_010","Oh, I know! They're showing off to Heaven! Higher, higher!","اوه، میدونم! دارن به بهشت پز میدن! بالاتر، بالاتر!"
+"BATTLE_BOTTLE_PHASE000_000","Russian roulette, with Hell's liquor.","رولت روسی، با مشروب جهنم."
+"BATTLE_BOTTLE_PHASE000_010","Darling, not a fan of this sort of thing?","عزیزم، اهل این جور چیزها نیستی؟"
+"BATTLE_BOTTLE_PHASE000_020","So, which one do you want to finish you off?","خب، کدومش رو میخوای کارت رو تموم کنه؟"
+"BATTLE_BOTTLE_PHASE000_030","Think you'll like it?","فکر میکنی خوشت میاد؟"
+"BATTLE_BOTTLE_PHASE000_040","How about a combo like this?","یه ترکیب این طوری چطوره؟"
+"BATTLE_BOTTLE_PHASE000_100","Come on, let's play till we die!","بیا دیگه، تا مرگ بازی کنیم!"
+"BATTLE_BOTTLE_PHASE000_110","Which one's to your taste, Darling?","کدومش به ذایقهت میخوره، عزیزم؟"
+"BATTLE_BOTTLE_PHASE000_120","I want you to savor even more of Hell.","دلم میخواد جهنم رو بیشتر مزه مزه کنی."
+"BATTLE_BOTTLE_PHASE000_130","Are you getting enough of my love?","عشقم بهت به اندازه کافیه؟"
+"BATTLE_BOTTLE_PHASE000_140","Hee hee. Let's get even wilder!","هی هی. بیا دیگه وحشی تر شیم!"
+"BATTLE_BOTTLE_PHASE000_200","This time, you'll die for me, won't you?","این بار برای من میمیری، نه؟"
+"BATTLE_BOTTLE_PHASE000_210","Take all my love, okay?","همه عشقم رو بگیر، باشه؟"
+"BATTLE_BOTTLE_PHASE000_220","This time, I'll finish you off.","این بار خودم تمومت میکنم."
+"BATTLE_BOTTLE_PHASE000_230","Drink up all my love, okay?","همه عشقم رو سر بکش، باشه؟"
+"BATTLE_BOTTLE_PHASE000_240","Shall we keep toasting together forever?","تا ابد با هم به سلامتی بگیم؟"
+"BATTLE_BOTTLE_PHASE000_400","Rim de Lacent!","ریم دولاسنت!"
+"BATTLE_BOTTLE_PHASE000_410","Bleeeurgh! A toast to the death!","بغغغ! یه به سلامتی تا پای مرگ!"
+"BATTLE_BOTTLE_PHASE000_420","They're all to die for!","همه شون حرف ندارن!"
+"BATTLE_BOTTLE_PHASE000_430","Which one's the winner?","کدومش برنده ست؟"
+"BATTLE_BOTTLE_PHASE000_440","Let's say cheers!","بیا به سلامتی بگیم!"
+"BATTLE_BOTTLE_PHASE000_450","Pick your favorite Hell!","جهنم مورد علاقهت رو انتخاب کن!"
+"BATTLE_BOTTLE_PHASE000_460","Be brave! Let's go out with a bang!","شجاع باش! با یه انفجار بریم بیرون!"
+"BATTLE_BOTTLE_PHASE000_470","Go on, drink up.","بیا دیگه، بخور."
+"BATTLE_BOTTLE_PHASE000_480","Ta-daaa!","تا-دااا!"
+"BATTLE_BOTTLE_PHASE000_490","Ready to get drunk?","آماده مست شدن هستی؟"
+"BATTLE_BOTTLE_PHASE010_000","Let Hell's liquor make you feel good enough to die, okay?","بذار مشروب جهنم انقدر حالت رو خوب کنه که بمیری، باشه؟"
+"BATTLE_BOTTLE_PHASE010_010","You like a thrill, don't you?","هیجان رو دوست داری، نه؟"
+"BATTLE_BOTTLE_PHASE010_020","I want to do it with this one, Darling.","میخوام با این یکی انجامش بدم، عزیزم."
+"BATTLE_BOTTLE_PHASE020_000","Hmm, which one shall I pick?","هوم، کدومش رو بردارم؟"
+"BATTLE_BOTTLE_PHASE020_010","Ooh, feeling tingly? Heart racing?","اوه، یه مور مور شدی؟ قلبت تند میزنه؟"
+"BATTLE_BOTTLE_PHASE020_020","Hee hee. I saved this one just for you.","هی هی. این یکی رو مخصوصا برات نگه داشتم."
+"BATTLE_BOTTLE_PHASE020_030","Sometimes you just have to feel it!","بعضی وقتا باید فقط حسش کنی!"
+"BATTLE_BOTTLE_PHASE030_000","Samba, rumba, Rio de Janeiro!","سامبا، رومبا، ریو دو ژانیرو!"
+"BATTLE_BOTTLE_PHASE030_010","Drink, drink, drink, driiink!","بخور، بخور، بخور، بخووور!"
+"BATTLE_BOTTLE_PHASE030_020","Whoo whoo whoo whoo!","اووو اووو اووو اووو!"
+"BATTLE_BOTTLE_PHASE030_030","What will it be? What will it be?!","چی باشه؟ چی باشه؟!"
+"BATTLE_BOTTLE_PHASE040_000","Choose.","انتخاب کن."
+"BATTLE_BOTTLE_PHASE040_010","The finest Hell there is.","بهترین جهنم عالم."
+"BATTLE_BOTTLE_PHASE040_020","Which one do you want to die from?","دلت میخواد از کدومش بمیری؟"
+"BATTLE_BOTTLE_PHASE040_030","Russian roulette.","رولت روسی."
+"BATTLE_BOTTLE_PHASE040_040","Hurry, hurry, hurry.","زود، زود، زود."
+"BATTLE_BOTTLE_PHASE040_100","More! More! More Hell for you!","بیشتر! بیشتر! جهنم بیشتر برات!"
+"BATTLE_BOTTLE_PHASE040_110","What you need is Hell, Darling.","چیزی که لازم داری جهنمه، عزیزم."
+"BATTLE_BOTTLE_PHASE040_120","It'll be okay. I promise, it'll be okay.","درست میشه. قول میدم، درست میشه."
+"BATTLE_BOTTLE_PHASE040_130","I'll make you forget reality.","واقعیت رو از یادت میبرم."
+"BATTLE_BOTTLE_PHASE040_140","Let's be happy, okay?","بیا خوشحال باشیم، باشه؟"
+"BATTLE_B-CANCEL_PHASE000_000","Hee hee.","هی هی."
+"BATTLE_B-CANCEL_PHASE000_010","Fine by me.","برای من اشکالی نداره."
+"BATTLE_B-CANCEL_PHASE000_020","This one?","این یکی؟"
+"BATTLE_B-CANCEL_PHASE000_030","Well?","خب؟"
+"BATTLE_B-CANCEL_PHASE020_000","Okie-dokie.","باشه."
+"BATTLE_B-CANCEL_PHASE020_010","Oh?","اوه؟"
+"BATTLE_B-CANCEL_PHASE020_020","Running away?","فرار میکنی؟"
+"BATTLE_B-CANCEL_PHASE020_030","Come on, let's drink already!","بیا دیگه، دیگه بخوریم!"
+"BATTLE_B-CANCEL_PHASE040_000","You little wimp.","تو ترسوی کوچولو."
+"BATTLE_B-CANCEL_PHASE040_010","You can't change fate.","سرنوشت رو نمیتونی عوض کنی."
+"BATTLE_B-CANCEL_PHASE040_020","You're mine, Darling.","تو مال منی، عزیزم."
+"BATTLE_B-CANCEL_PHASE040_030","Heh heh heh heh.","هه هه هه هه."
+"BATTLE_B-CANCEL_PHASE040_040","You'll never get away.","هیچوقت نمیتونی فرار کنی."
+"BATTLE_B-CANCEL_PHASE040_050","Whatever you pick, you're still in Hell.","هر چی انتخاب کنی، بازم توی جهنمی."
+"BATTLE_B-CONFIRM_PHASE000_000","Hee hee.","هی هی."
+"BATTLE_B-CONFIRM_PHASE000_010","Let's have some fun.","بیا یه کم خوش بگذرونیم."
+"BATTLE_B-CONFIRM_PHASE000_020","Nice!","خوب شد!"
+"BATTLE_B-CONFIRM_PHASE000_030","Okay!","باشه!"
+"BATTLE_B-CONFIRM_PHASE020_000","All right!","خب دیگه!"
+"BATTLE_B-CONFIRM_PHASE020_010","Here we go!","بریم که!"
+"BATTLE_B-CONFIRM_PHASE020_020","Let's drink!","بیا بخوریم!"
+"BATTLE_B-CONFIRM_PHASE020_030","Yay!","هوورا!"
+"BATTLE_B-CONFIRM_PHASE040_000","Let's drown together.","بیا با هم غرق شیم."
+"BATTLE_B-CONFIRM_PHASE040_010","Got it.","فهمیدم."
+"BATTLE_B-CONFIRM_PHASE040_020","It's your choice, Darling.","انتخاب با خودته، عزیزم."
+"BATTLE_B-CONFIRM_PHASE040_030","Done deal.","قرارمون شد."
+"BATTLE_B-CONFIRM_PHASE040_040","No regrets?","پشیمونی نداری؟"
+"BATTLE_B-CONFIRM_PHASE040_050","Here's to a tasty Hell.","به سلامتی یه جهنم خوشمزه."
+"BATTLE_B-CHOICE_PHASE000_000","Hee hee, the first drink of the round.","هی هی، اولین مشروب راند."
+"BATTLE_B-CHOICE_PHASE000_010","Go on, Darling, you can pick first.","بیا عزیزم، اول تو انتخاب کن."
+"BATTLE_B-CHOICE_PHASE000_020","Choose, Darling.","انتخاب کن، عزیزم."
+"BATTLE_B-CHOICE_PHASE000_030","Let's make it an exciting night.","بیا یه شب هیجان انگیز بسازیم."
+"BATTLE_B-CHOICE_PHASE000_040","Let's make each other feel good, okay?","بیا حال همدیگه رو خوب کنیم، باشه؟"
+"BATTLE_B-CHOICE_PHASE000_050","Demons respect free will, you know.","دیوها به اختیار آدم ها احترام میذارن، میدونی."
+"BATTLE_CHEERS_PHASE000_000","Cheers.","به سلامتی."
+"BATTLE_CHEERS_PHASE000_010","To love and fate.","به عشق و سرنوشت."
+"BATTLE_CHEERS_PHASE000_020","To you and me, Darling.","به تو و من، عزیزم."
+"BATTLE_CHEERS_PHASE000_030","Get me good and drunk, okay?","من رو حسابی مست کن، باشه؟"
+"BATTLE_CHEERS_PHASE000_040","Drink, or die.","بخور، یا بمیر."
+"BATTLE_CHEERS_PHASE020_000","Cheeers!","به سلامتییی!"
+"BATTLE_CHEERS_PHASE020_010","My heart's racing!","قلبم تند میزنه!"
+"BATTLE_CHEERS_PHASE020_020","To love and fate!","به عشق و سرنوشت!"
+"BATTLE_CHEERS_PHASE020_030","Let's melt away!","بیا آب شیم!"
+"BATTLE_CHEERS_PHASE020_040","Yaaay!","هوورااا!"
+"BATTLE_CHEERS_PHASE020_050","Whoo whoo!","اووو اووو!"
+"BATTLE_CHEERS_PHASE040_000","Let's driiink!","بیا بخوووریم!"
+"BATTLE_CHEERS_PHASE040_010","My heart's racing!","قلبم تند میزنه!"
+"BATTLE_CHEERS_PHASE040_020","To love and fate!","به عشق و سرنوشت!"
+"BATTLE_CHEERS_PHASE040_030","To your death, Darling!","به مرگت، عزیزم!"
+"BATTLE_CHEERS_PHASE040_040","Ahahaha!","آهههه!"
+"BATTLE_CHEERS_PHASE040_050","To our eternity!","به ابدیت ما!"
+"BATTLE_CHEERS_PHASE999_000","To your happiness, Darling.","به خوشبختی تو، عزیزم."
+"BATTLE_D-LOW_PHASE000_000","Hmm?","هوم؟"
+"BATTLE_D-LOW_PHASE000_010","Hmm.","هوم."
+"BATTLE_D-LOW_PHASE000_020","Meh.","بیخود."
+"BATTLE_D-LOW_PHASE000_030","Aww.","اوه."
+"BATTLE_D-LOW_PHASE040_000","Huh?","ها؟"
+"BATTLE_D-LOW_PHASE040_010","Mm?","مم؟"
+"BATTLE_D-LOW_PHASE040_020","Just water?","فقط آب؟"
+"BATTLE_D-LOW_PHASE040_030","So lame.","خیلی بی مزه."
+"BATTLE_D-HIGH_PHASE000_000","Mmm!","ممم!"
+"BATTLE_D-HIGH_PHASE000_010","That hits the spot!","این چسبید!"
+"BATTLE_D-HIGH_PHASE000_020","Ooh, that burns so good!","اوه، چه خوبی میسوزه!"
+"BATTLE_D-HIGH_PHASE000_030","That's the stuff!","این همون چیزیه که میخواستم!"
+"BATTLE_D-HIGH_PHASE000_040","I'm getting all worked up!","دارم داغ میکنم!"
+"BATTLE_D-HIGH_PHASE040_000","Viva liquor!","زنده باد مشروب!"
+"BATTLE_D-HIGH_PHASE040_010","Ahaha!","آههه!"
+"BATTLE_D-HIGH_PHASE040_020","Hahaha!","ههههه!"
+"BATTLE_D-HIGH_PHASE040_030","Oh, I needed that!","اوه، چقدر لازمش داشتم!"
+"BATTLE_D-HIGH_PHASE040_040","It's kicking in!","داره کار میکنه!"
+"BATTLE_D-HIGH_PHASE040_050","My soul's quivering!","روحم داره میلرزه!"
+"BATTLE_D-TRICK_PHASE000_000","Hee hee. Did the drink give you an idea?","هی هی. مشروب بهت فکر داده؟"
+"BATTLE_D-TRICK_PHASE000_010","I'll let you play any way you like.","میذارم هر جور دوست داری بازی کنی."
+"BATTLE_D-TRICK_PHASE000_020","Feel free to blame it on the drink.","راحت بندازش گردن مشروب."
+"BATTLE_D-TRICK_PHASE000_030","I'll take it all. Every last bit.","همه ش رو قبول میکنم. تا آخرین ذره."
+"BATTLE_D-TRICK_PHASE020_000","Do whatever you like, Darling!","هر کاری دلت میخواد بکن، عزیزم!"
+"BATTLE_D-TRICK_PHASE020_010","Hit me with all you got, Darling!","با هر چی داری بزن بهم، عزیزم!"
+"BATTLE_D-TRICK_PHASE020_020","Go, go, let's go!","برو، برو، بریم!"
+"BATTLE_D-TRICK_PHASE020_030","I just looove being bad.","خیلی خیلی بدم رو دوست دارم."
+"BATTLE_D-TRICK_PHASE040_000","Hee hee. Ahahaha.","هی هی. آهههه."
+"BATTLE_D-TRICK_PHASE040_010","You can't fight fate.","با سرنوشت نمیتونی بجنگی."
+"BATTLE_D-TRICK_PHASE040_020","I'll forgive any sin.","هر گناهی رو میبخشم."
+"BATTLE_D-TRICK_PHASE040_030","Demons accept every soul, you know.","دیوها هر روحی رو قبول میکنن، میدونی."
+"BATTLE_F-TRICK_FIRST_000","Ehehe. Why don't we make the game a bit more fun,
+so you don't get bored?","اههه. چرا بازی رو یه کم بامزه تر نکنیم
+که حوصلهت سر نره؟"
+"BATTLE_F-TRICK_DOUBLE_000","You like it strong, don't you?","قویش رو دوست داری، نه؟"
+"BATTLE_F-TRICK_DOUBLE_010","Let's have twice the fun!","بیا دو برابر خوش بگذرونیم!"
+"BATTLE_F-TRICK_CHASER_000","This is what you wanted, isn't it?","این همون چیزی بود که میخواستی، نه؟"
+"BATTLE_F-TRICK_CHASER_010","W-a-t-e-r!","آ-ب!"
+"BATTLE_F-TRICK_SPIRYTUS_000","You like a thrill, don't you?","هیجان دوست داری، نه؟"
+"BATTLE_F-TRICK_SPIRYTUS_010","Open the gates of Hell!","دروازه های جهنم رو باز کن!"
+"BATTLE_F-TRICK_SEVEN_000","You like being bad, don't you?","بد بودن رو دوست داری، نه؟"
+"BATTLE_F-TRICK_SEVEN_010","Eloim, Essaim!","الویم، اسایم!"
+"BATTLE_F-TRICK_ASTARQUIL_000","Savor every drop of me!","هر قطره من رو مزه مزه کن!"
+"BATTLE_F-TRICK_ASTARQUIL_010","Let's make each other feel even better, okay?","بیا حال همدیگه رو حتی بهتر کنیم، باشه؟"
+"BATTLE_F-TRICK_CHAOS_000","I'll wreck you!","خردت میکنم!"
+"BATTLE_F-TRICK_CHAOS_010","Can't let things get stale, right?","نمیشه گذاشت همه چی تکراری شه، نه؟"
+"BATTLE_F-TRICK_SUDDENDEATH_000","Do or die? Drink and die!","یا بکن یا بمیر؟ بخور و بمیر!"
+"BATTLE_F-TRICK_SUDDENDEATH_010","Drink like your life depends on it. Dying's allowed, too!","طوری بخور که انگار جونته. مردن هم آزاده!"
+"BATTLE_F-TRICK_FOG_000","Let's float a little higher, okay?","بیا یه کم بالاتر شناور شیم، باشه؟"
+"BATTLE_F-TRICK_FOG_010","Brain fog? Just drink it away!","مغزت مه گرفته؟ با مشروب پاکش کن!"
+"BATTLE_F-TRICK_ARMAGEDDON_000","The final war between Heaven and Hell!","جنگ نهایی بین بهشت و جهنم!"
+"BATTLE_F-TRICK_ARMAGEDDON_010","It's all or nothing!","یا همه چی یا هیچی!"
+"BATTLE_F-TRICK_LIMIT_000","You like being tied down, don't you?","دوست داری ببندنت، نه؟"
+"BATTLE_F-TRICK_LIMIT_010","Let me tie you down, okay?","بذار ببندمت، باشه؟"
+"BATTLE_F-TRICK_DECREE_000","I make the rules here!","اینجا قانون رو من میذارم!"
+"BATTLE_F-TRICK_DECREE_010","You haven't had enough to drink, have you?","هنوز به اندازه کافی مشروب نخوردی، نه؟"
+"BATTLE_F-TRICK_LAST_000","One last toast!","آخرین به سلامتی!"
+"BATTLE_F-TRICK_LAST_010","Savor it as you drink!","موقع خوردن مزه ش کن!"
+"BATTLE_F-TRICK_TRIPLE_000","You like it strong, don't you?!","قویش رو دوست داری، نه؟!"
+"BATTLE_F-TRICK_TRIPLE_010","Let's have three times the fun!","بیا سه برابر خوش بگذرونیم!"
+"BATTLE_F-TRICK_HANGOVER_000","A hangover is the spice of happiness!","خماری ادویه خوشحالیه!"
+"BATTLE_F-TRICK_HANGOVER_010","There's no trial you can't overcome!","هیچ سختی ای نیست که نتونی ازش رد شی!"
+"BATTLE_F-TRICK_BLIND_000","Not being able to see makes it so much more thrilling.","ندیدن همه چیز رو خیلی هیجانی تر میکنه."
+"BATTLE_F-TRICK_BLIND_010","Have fun with the blindfold on.","با چشم بسته خوش بگذرون."
+"BATTLE_F-TRICK_BLESS_000","A healthy death to you, Darling.","مرگ سلامت بهت، عزیزم."
+"BATTLE_F-TRICK_BLESS_010","A goddess's prayer, just for you.","یه دعای الهه، مخصوص تو."
+"BATTLE_F-TRICK_NG_000","No, no, no. I won't allow that.","نه، نه، نه. اجازه نمیدم."
+"BATTLE_F-TRICK_NG_010","No misbehaving, okay?","بدرفتاری نکن، باشه؟"
+"BATTLE_F-TRICK_TAX_000","Betrayal has its price.","خیانت قیمت داره."
+"BATTLE_F-TRICK_TAX_010","Even in Hell, money talks.","حتی توی جهنم هم پول حرف اول رو میزنه."
+"BATTLE_F-TRICK_COMBO_000","I'll show you what a demon can really do!","نشونت میدم یه دیو واقعا چیکار میتونه بکنه!"
+"BATTLE_F-TRICK_COMBO_010","Here's a taste of Hell's hospitality!","بفرما، یه مزه از مهمون نوازی جهنم!"
+"BATTLE_F-TRICK_COMBO_020","Let's get greedy, Darling!","بیا طمع کنیم، عزیزم!"
+"BATTLE_F-TRICK_COMBO_030","Let's shake things even harder!","بیا همه چی رو محکم تر تکون بدیم!"
+"BATTLE_F-TRICK_COMBO_040","I'll torment you good and hard!","حسابی عذابت میدم!"
+"BATTLE_F-TRICK_COMBO_050","The fun's just getting started!","تازه داره خوش میگذره!"
+"BATTLE_F-TRICK_COMBO_060","Don't you dare finish yet!","جسارت نکنی تموم کنی!"
+"BATTLE_F-TRICK_COMBO_070","I'll make it even rougher!","سخت ترش هم میکنم!"
+"BATTLE_F-TRICK_COMBO_080","Let's make it a night we'll never forget!","بیا یه شبی بسازیم که هیچوقت یادمون نره!"
+"BATTLE_F-TRICK_COMBO_090","Let's melt away together!","بیا با هم آب شیم!"
+"BATTLE_WIN_PHASE000_000","Bleeeurgh...","بغغغ..."
+"BATTLE_WIN_PHASE000_010","Uuurgh...","اوووغ..."
+"BATTLE_WIN_PHASE000_020","Hueeergh...","هوووغ..."
+"BATTLE_WIN_PHASE010_000","Hurk!","هوق!"
+"BATTLE_WIN_PHASE010_010","Too much!","زیاده!"
+"BATTLE_WIN_PHASE010_020","Urp!","ارپ!"
+"BATTLE_WIN_PHASE010_030","I give up...","تسلیمم..."
+"BATTLE_WIN_PHASE010_040","Nnngh!","نننغ!"
+"BATTLE_WIN_PHASE040_000","Aaaagh!","آآآه!"
+"BATTLE_WIN_PHASE040_010","No!","نه!"
+"BATTLE_TRICK_CHECK_000","Burn.","بسوز."
+"BATTLE_TRICK_CHECK_010","Burns nicely, doesn't it?","قشنگ میسوزه، نه؟"
+"BATTLE_TRICK_CHECK_020","FIRE.","آتش."
+"BATTLE_TRICK_CHECK_030","BOMB!","بمب!"
+"BATTLE_TRICK_TWOHAND_000","Someone's greedy.","یکی طمع کرده."
+"BATTLE_TRICK_TWOHAND_010","Love me with both hands.","با دو دست عاشقم باش."
+"BATTLE_TRICK_TWOHAND_020","Don't hold back...","رودربایستی نکن..."
+"BATTLE_TRICK_TWOHAND_030","Crave more. Lots more.","بیشتر بخواه. خیلی بیشتر."
+"BATTLE_TRICK_COOLDOWN_000","Feeling better now?","حالا بهتر شدی؟"
+"BATTLE_TRICK_COOLDOWN_010","Look how much came out.","ببین چقدر بیرون اومد."
+"BATTLE_TRICK_COOLDOWN_020","You've perked right back up.","سرحال اومدی."
+"BATTLE_TRICK_COOLDOWN_030","You can go again, can't you?","میتونی دوباره بری، نه؟"
+"BATTLE_TRICK_BREAKTHROUGH_000","I like it rough.","خشنش رو دوست دارم."
+"BATTLE_TRICK_BREAKTHROUGH_010","Do it harder.","محکم تر انجامش بده."
+"BATTLE_TRICK_BREAKTHROUGH_020","Don't go easy on me.","رحم نکن بهم."
+"BATTLE_TRICK_BREAKTHROUGH_030","Wreck me.","خردم کن."
+"BATTLE_TRICK_DEMONBLESSING_000","Ruin me even more.","بیشتر خرابم کن."
+"BATTLE_TRICK_DEMONBLESSING_010","Go on, fall deeper.","بیا دیگه، عمیق تر بیفت."
+"BATTLE_TRICK_DEMONBLESSING_020","Hee hee. Naughty, naughty!","هی هی. شیطون شیطون!"
+"BATTLE_TRICK_DEMONBLESSING_030","There's no going back now.","دیگه برگشتی نیست."
+"BATTLE_TRICK_HEAVENHELL_000","Leaving it up to the gods?","میذاری به عهده خدایان؟"
+"BATTLE_TRICK_HEAVENHELL_010","Did your prayer get through?","دعایت اجابت شد؟"
+"BATTLE_TRICK_HEAVENHELL_020","Blasphemy feels good, doesn't it?","کفر حس خوبی داره، نه؟"
+"BATTLE_TRICK_HEAVENHELL_030","The gods are such pushovers.","خدایان چقدر آسون گیرن!"
+"BATTLE_TRICK_MADNESSBELL_000","I'm starting to feel strange...","دارم حس عجیبی میکنم..."
+"BATTLE_TRICK_MADNESSBELL_010","I might come undone...","شاید از هم بپاشم..."
+"BATTLE_TRICK_MADNESSBELL_020","My head's melting...","سرم داره آب میشه..."
+"BATTLE_TRICK_MADNESSBELL_030","My brain's turning to mush...","مغزم داره شل میشه..."
+"BATTLE_TRICK_PUKEYKISS_000","Darling...?","عزیزم...؟"
+"BATTLE_TRICK_PUKEYKISS_001","Huh?! W-Wait... a kiss?!","ها؟! ص-صبر کن... یه بوسه؟!"
+"BATTLE_TRICK_PUKEYKISS_010","Feeling sick...?","حالت بد شده...؟"
+"BATTLE_TRICK_PUKEYKISS_011","Wha?! W-Wait, over here?!","چی؟! ص-صبر کن، اینجا؟!"
+"BATTLE_TRICK_PUKEYKISS_020","Darling...?","عزیزم...؟"
+"BATTLE_TRICK_PUKEYKISS_021","Huh?! W-Wait, your eyes... You're scaring me!","ها؟! ص-صبر کن، چشم هات... ترسوندیم!"
+"BATTLE_TRICK_PUKEYKISS_030","About to... finish?","نزدیکه... تموم کنی؟"
+"BATTLE_TRICK_PUKEYKISS_031","What? Huh... not there... no!","چی؟ ها... نه اونجا... نه!"
+"BATTLE_TRICK_RESETSHOT_000","Any bright ideas pop out?","فکر بکری به ذهنت رسید؟"
+"BATTLE_TRICK_RESETSHOT_010","Did that do the trick?","جواب داد؟"
+"BATTLE_TRICK_RESETSHOT_020","Did you hit a good one?","یکی خوبش زدی؟"
+"BATTLE_TRICK_RESETSHOT_030","Blew your mind?","ذهنت منفجر شد؟"
+"BATTLE_TRICK_DOPING_000","Did it all go in?","همه ش رفت تو؟"
+"BATTLE_TRICK_DOPING_010","Playing with it again?","بازم داری باهاش ور میری؟"
+"BATTLE_TRICK_DOPING_020","Your body remembers it now, doesn't it?","بدنت دیگه یادش گرفته، نه؟"
+"BATTLE_TRICK_DOPING_030","Talk about a demonic makeover.","عجب تغییر ظاهر شیطانی ای."
+"BATTLE_DRAW_000","Well, that was an anticlimactic way to finish, Darling...
+Shall we go again?","خب، پایان خیلی بی حالی بود، عزیزم...
+دوباره بریم؟"
+"BATTLE_DRAW_010","Hee hee. A draw... how friendly of us.
+You'll play with me one more time, won't you?","هی هی. مساوی... چقدر با هم دوستانه بودیم.
+یه بار دیگه باهام بازی میکنی، نه؟"
+"BATTLE_DRAW_020","An ending like this leaves us both unsatisfied...
+Next time, I promise I'll make you finish.","این جور تموم شدن هر دوتامون رو ناراضی میذاره...
+دفعه بعد قول میدم تمومت کنم."
+"BATTLE_DRAW_030","A draw...?
+One more time. This time, we settle it for real.","مساوی...؟
+یه بار دیگه. این بار جدی جدی تمومش میکنیم."
+"BATTLE_DRAW_040","No. No, no, no, no...
+We're going again, Darling...","نه. نه، نه، نه، نه...
+بازم بازی میکنیم، عزیزم..."
+"EVE_000_000","Oh, I'm so happy, Darling!
+I've been waiting for you for so, so long!","اوه، چقدر خوشحالم، عزیزم!
+خیلی خیلی وقته منتظرتم!"
+"EVE_000_010","I love you. I love you sooo much. I adore you.
+I won't let you go home. We're together forever, okay?","دوستت دارم. خیلی خیلی دوستت دارم. میپرستمت.
+نمیذارم بری خونه. تا ابد با همیم، باشه؟"
+"EVE_000_020","This way.","از این طرف."
+"EVE_000_030","I'm Femme Soule.
+The demon of drink, fated to be bound to you, Darling.","من فم سولم.
+دیو مشروب، که سرنوشت به تو بسته، عزیزم."
+"EVE_000_040","Hehe. This is a bar, and I'm the demon of drink.
+So, you know... shall we say cheers?","ههه. این یه باره و من دیو مشروبه.
+پس، میدونی... به سلامتی بگیم؟"
+"EVE_000_050","To love and fate.","به عشق و سرنوشت."
+"EVE_000_060","Huh? Wait, wait, wait.
+That's weird. That's so, so weird.","ها؟ صبر کن، صبر کن، صبر کن.
+این عجیبه. خیلی خیلی عجیبه."
+"EVE_000_070","A normal human would be
+dead after that!","یه آدم معمولی بعد از این
+میمرد!"
+"EVE_000_080","Hell's liquor didn't even faze you... Darling,
+you must be a very depraved human. You're no stranger to pleasure, are you?","مشروب جهنم حتی یه ذره هم بهت اثر نکرد... عزیزم،
+حتما آدم خیلی فاسدی هستی. با لذت غریبه نیستی، نه؟"
+"EVE_000_090","But don't worry. I'll help you get there,
+and it'll feel sooo good!","ولی نگران نباش. کمکت میکنم برسی،
+و خیلی خیلی هم کیف میده!"
+"EVE_000_100","Get drunk on Hell's liquor, drown in it,
+and then puke it all out...","از مشروب جهنم مست شو، توش غرق شو،
+و بعد همه ش رو بالا بیار..."
+"EVE_000_110","Let's die, okay? Die for me. Come on, let's just die.
+Then you'll be with me forever, see?","بیا بمیریم، باشه؟ برای من بمیر. بیا دیگه، فقط بمیر.
+اونوقت تا ابد با من میمونی، ببین؟"
+"EVE_000_CHOISE_000","Okay.","باشه."
+"EVE_000_CHOISE_010","I refuse.","قبول نمیکنم."
+"EVE_000_120","Ahh... I'm so happy...
+Leave it to me. I'll take you all the way.","آه... چقدر خوشحالم...
+به من بسپار. تا آخرش میبرمت."
+"EVE_000_130","No, no. I won't let you go. I won't allow it.
+You're fated to be bound to me, Darling.","نه، نه. نمیذارم بری. اجازه نمیدم.
+سرنوشتت به من بسته، عزیزم."
+"EVE_000_140","Humans are born twice.
+The first time is to exist, but the second time is to live.","آدم ها دو بار به دنیا میان.
+بار اول برای اینکه باشن، بار دوم برای اینکه زندگی کنن."
+"EVE_000_150","So dying once is no big deal, right?","پس یه بار مردن چیز خاصی نیست، نه؟"
+"EVE_010_000","Nngh... No... I can't...
+I'm...","ننغ... نه... نمیتونم...
+من..."
+"EVE_010_010","Uuurgh...","اوووغ..."
+"EVE_010_020","Hurk... Hurk... Bleeeurgh!","هوق... هوق... بغغغ!"
+"EVE_010_030","A demon like me, actually losing.
+That's my Darling. You're amazing... Urp!","یه دیو مثل من، واقعا باختن.
+این همون عزیزم منه. فوق العاده ای... ارپ!"
+"EVE_010_040","But you don't seriously think
+it ends here, do you?","ولی واقعا فکر نمیکنی
+همینجا تموم میشه، نه؟"
+"EVE_010_050","This will go on and on, Darling...
+Forever... until you die...","این باز و باز ادامه پیدا میکنه، عزیزم...
+تا ابد... تا وقتی بمیری..."
+"EVE_010_060","So next time, let's make it a thrilling round, okay?","پس دفعه بعد، بیا یه راند هیجان انگیز بسازیم، باشه؟"
+"EVE_010_070","When you want more, come talk to me.","وقتی بیشتر خواستی، بیا با من حرف بزن."
+"EVE_END01_000","Heehee... Hahaha!
+Let go! Go on, let go!","هیهی... ههههه!
+رها کن! بیا دیگه، رها کن!"
+"EVE_END01_010","Ahh, Darling. Darling, Darling.
+Now you're mine.","آه، عزیزم. عزیزم، عزیزم.
+حالا مال منی."
+"EVE_END01_020","You don't have to wish you were dead anymore.
+You already are.","دیگه لازم نیست آرزو کنی کاش مرده بودی.
+تو که مرده ای."
+"EVE_END01_030","You don't have to wish you could disappear anymore.
+I won't let you.","دیگه لازم نیست آرزو کنی کاش ناپدید میشدی.
+اجازه نمیدم."
+"EVE_END01_040","Hell is filled with eternal pain.","جهنم پر از درد ابدیه."
+"EVE_END01_050","But whether it's a sweet caress or a deep thrashing... these are just extensions of that same pain.","ولی چه یه نوازش شیرین باشه چه یه کتک کاری سخت... همه ش ادامه همون درده."
+"EVE_END01_060","If it's you and me,
+we can share that sweet, sweet pain together, right?","اگه تو و من باشیم،
+میتونیم اون درد شیرین شیرین رو با هم شریک شیم، نه؟"
+"EVE_021_000","What's this...? Did I just win?","این چیه...؟ من الان بردم؟"
+"EVE_021_010","At your limit? Want to finish? Can't take it any longer?
+That's fine. You can let it all out, every last drop, okay?","رسیدی به حدت؟ میخوای تموم کنی؟ دیگه طاقت نداری؟
+اشکالی نداره. میتونی همه ش رو خالی کنی، تا آخرین قطره، باشه؟"
+"EVE_021_020","Still haven't gotten it all out yet?
+That's my Darling, all right.","هنوز همه ش رو بیرون نریختی؟
+این همون عزیزم منه، آفرین."
+"EVE_021_030","But don't worry. I'll go as many rounds
+as it takes to satisfy you.","ولی نگران نباش. هر چند راند هم که لازم باشه
+میرم تا راضیت کنم."
+"EVE_021_040","Right down to the last glass,
+let's enjoy the thrill of the game.","تا آخرین لیوان،
+بیا از هیجان بازی لذت ببریم."
+"EVE_022_000","What? You're about to finish already?","چی؟ همین الان میخوای تموم کنی؟"
+"EVE_022_010","But...
+you're nowhere near satisfied yet, are you?","ولی...
+هنوز اصلا راضی نشدی، نه؟"
+"EVE_022_020","Welcome back, Darling.
+In the mood to do it with me again already?","خوش برگشتی، عزیزم.
+همین الان دوباره دلت میخواد با من انجامش بدی؟"
+"EVE_022_030","Don't worry, Darling. Tonight, I'll keep you company
+until I've squeezed every bit of you dry.","نگران نباش عزیزم. امشب همراهتم
+تا آخرین قطره خشکت کنم."
+"EVE_023_000","Ahahaha! I win!","آهههه! من بردم!"
+"EVE_023_010","What's this...? At your limit already?
+Does it hurt? Want to let it all out and feel better?","این چیه...؟ همین الان رسیدی به حدت؟
+درد داره؟ میخوای همه ش رو خالی کنی راحت شی؟"
+"EVE_023_020","Hehe, okay. I'll let you finish.","ههه، باشه. میذارم تمومش کنی."
+"EVE_023_030","Heehee. Welcome back.","هیهی. خوش برگشتی."
+"EVE_023_040","That's my Darling.
+You're looking ready to go again.","این همون عزیزم منه.
+انگار آماده ای دوباره بری."
+"EVE_023_050","You can still keep going, can't you?
+Darling, I'm not letting you go tonight until you finish.","هنوز میتونی ادامه بدی، نه؟
+عزیزم، امشب نمیذارم بری تا تمومش کنی."
+"EVE_030_000","Oh? Well, well, well...
+So you went and found a key...","اوه؟ خب، خب، خب...
+پس رفتی یه کلید پیدا کردی..."
+"EVE_030_010","Not that one shabby little key
+can do anything to me...","ولی یه کلید کوچولوی دموده
+نمیتونه کاری با من بکنه..."
+"EVE_030_020","But... but still,
+you're my Darling. You're mine, right?","ولی... ولی با این حال،
+تو عزیزم منی. مال منی، نه؟"
+"EVE_030_030","You're drinking in Hell because you hate reality,
+because you're miserable, because you want to escape.","توی جهنم مشروب میخوری چون از واقعیت متنفری،
+چون بدبختی، چون میخوای فرار کنی."
+"EVE_030_040","So we haven't said cheers nearly enough times yet.
+You want to taste more of Hell with me, don't you?","پس هنوز به اندازه کافی به سلامتی نگفتیم.
+میخوای جهنم بیشتر با من مزه مزه کنی، نه؟"
+"EVE_030_045","Let's say cheers again!","بیا بازم به سلامتی بگیم!"
+"EVE_030_050","Ahh, Darling. I'm so happy!
+I've got a special taste of Hell in store for you!","آه، عزیزم. چقدر خوشحالم!
+یه مزه ویژه از جهنم برات آماده کردم!"
+"EVE_030_055","I've had enough.","دیگه بس است."
+"EVE_030_060","Liar. You know you're happier
+in Hell with me than back in reality.","دروغگو. خودت میدونی جهنم با من
+از برگشتن به واقعیت خوشحال تری."
+"EVE_040_000","I've noticed, Darling.
+Your soul is getting stronger. Sturdier.","متوجه شدم، عزیزم.
+روحت داره قوی تر میشه. محکم تر."
+"EVE_040_010","So, you see...","پس، میبینی..."
+"EVE_040_020","I can let myself go a bit wild, right, Darling?
+Anything to leave you completely satisfied.","میتونم یه کم خودم رو ول کنم، نه عزیزم؟
+هر کاری که کامل راضیت کنه."
+"EVE_040_030","After all, you only get one last night.
+So we'd better make it a thrilling one.","مگه نه، آدم فقط یه شب آخر داره.
+پس بهتره هیجان انگیزش کنیم."
+"EVE_050_000","So you found the Golden Key too...","پس کلید طلایی رو هم پیدا کردی..."
+"EVE_050_010","Darling, is a key something that unlocks your fate?
+Or perhaps something that seals it away?","عزیزم، کلید چیزی که سرنوشتت رو باز میکنه؟
+یا شاید چیزی که مهر و مومش میکنه؟"
+"EVE_050_013","Something that unlocks it","چیزی که بازش میکنه"
+"EVE_050_015","Something that seals it away","چیزی که مهرش میکنه"
+"EVE_050_020","No.
+Your fate can't be unlocked or sealed away, Darling.","نه.
+سرنوشتت نه باز میشه نه مهر میشه، عزیزم."
+"EVE_050_030","Because you're fated to stay here in Hell,
+with me, for all eternity.","چون سرنوشتت اینه که همینجا توی جهنم بمونی،
+کنار من، تا ابد."
+"EVE_060_000","Darling. Are you in the mood to keep going?
+Or perhaps something else is on your mind?","عزیزم. حوصله داری ادامه بدی؟
+یا شاید یه چیز دیگه توی سرت هست؟"
+"EVE_060_005","I want to play with Femme.","میخوام با فم بازی کنم."
+"EVE_060_010","Ahhh... That's my Darling.
+But... Then... Yes!","آه... این همون عزیزم منه.
+ولی... پس... آره!"
+"EVE_060_020","You don't need a key like this, do you?","به یه کلید اینجوری نیازی نداری، نه؟"
+"EVE_060_025","I want the key.","کلید رو میخوام."
+"EVE_060_030","Huh? That's wrong. Wrong, wrong, wrong.
+You're meant to be in Hell with me forever, Darling.","ها؟ این غلطه. غلط، غلط، غلط.
+تو باید تا ابد با من توی جهنم باشی، عزیزم."
+"EVE_060_040","I'm not letting you leave here alive.","نمیذارم از اینجا زنده بیرون بری."
+"EVE_060_050","Hehe. Haha. Ahahahaha.
+Your key... I went and swallowed it.","ههه. ههه. آههههه.
+کلیدت رو... رفتم قورتش دادم."
+"EVE_070_000","Darling. Darling. Darling. Darling. Darling!
+I'll make you happy. I'll save you. So...","عزیزم. عزیزم. عزیزم. عزیزم. عزیزم!
+خوشحالت میکنم. نجاتت میدم. پس..."
+"EVE_070_010","Let's be happy together in a Hell all our own.","بیا با هم توی یه جهنم مخصوص خودمون خوشحال باشیم."
+"EVE_080_000","Ugh... I think I had a little too much to drink this time.
+I'll be in the back room, so call for me when you're ready...","اوغ... فکر کنم این بار یه کم زیاد مشروب خوردم.
+میرم تو اتاق پشتی، وقتی آماده شدی صدام کن..."
+"EVE_090_000","Huuuh? You're in my room, Darling?","هوووی؟ تو اتاق منی، عزیزم؟"
+"EVE_090_010","Wait, could it be... Am I dreaming?","صبر کن، نکنه... دارم خواب میبینم؟"
+"EVE_090_020","But if this is a dream,
+I can do whatever I want, right?","ولی اگه این خواب باشه،
+میتونم هر کاری بخوام بکنم، نه؟"
+"EVE_090_030","...","..."
+"EVE_090_035","Hee hee!
+You've committed the Sin of Lust, dear...","هی هی!
+گناه شهوت رو مرتکب شدی، عزیزم..."
+"EVE_090_033","Go back to the bar","برگرد به بار"
+"EVE_090_036","Stay here a little longer","یه کم بیشتر اینجا بمون"
+"EVE_090_040","Darling, did you have sweet dreams?","عزیزم، خواب شیرین دیدی؟"
+"EVE_090_050","Just don't get too drunk on dreams and lose yourself in them, okay?
+You might never be able to wake up...","فقط زیاد از خواب مست نشو و توش گم نشو، باشه؟
+شاید هیچوقت نتونی بیدار شی..."
+"EVE_090_060","Be careful not to drown in your dreams, okay?","مراقب باش توی خواب هات غرق نشی، باشه؟"
+"EVE_100_000","Good morning.","صبح بخیر."
+"EVE_100_010","Hee hee. I warned you, didn't I, Darling?","هی هی. بهت هشدار ندادم، عزیزم؟"
+"EVE_100_020","You got too drunk on dreams and drowned in them.","زیادی از خواب مست شدی و توش غرق شدی."
+"EVE_100_030","You can never wake up from this dream now.
+Because we'll be together forever.","حالا هیچوقت نمیتونی از این خواب بیدار شی.
+چون تا ابد با همیم."
+"EVE_110_000","Nngh... No... I can't hold it back!","ننغ... نه... نمیتونم نگهش دارم!"
+"EVE_110_010","Urp... Bleeeurgh...","ارپ... بغغغ..."
+"EVE_110_020","I lost...","باختم..."
+"EVE_110_030","...Hey, Darling. You've already realized it, haven't you?
+That you can't be happy in reality...","...هی عزیزم. خودت تا حالا فهمیدی، نه؟
+که توی واقعیت نمیتونی خوشحال باشی..."
+"EVE_110_040","You need this Hell, don't you?
+The comfort of being here with me...","به این جهنم نیاز داری، نه؟
+به آرامش بودن اینجا با من..."
+"EVE_120_000","Want to keep going, Darling?
+Or do you want to leave this place?","میخوای ادامه بدی، عزیزم؟
+یا میخوای از اینجا بری؟"
+"EVE_120_010","It's okay, I won't get in your way anymore.","اشکالی نداره، دیگه جلوت رو نمیگیرم."
+"EVE_120_020","It's just that reality is more hellish than Hell. Rather than live and suffer,
+I think you'd be happier with me, y'know?","فقط این که واقعیت از خود جهنم جهنمی تره. تا زنده باشی و عذاب بکشی،
+فکر کنم با من خوشحال تر باشی، میدونی؟"
+"EVE_120_CHOICE_CONTINUE","I want to keep going.","میخوام ادامه بدم."
+"EVE_120_030","Hee hee. You really are my wonderful Darling.
+You won't regret it. This time, Hell's liquor will finish you off for sure.","هی هی. واقعا عزیز فوق العاده منی.
+پشیمون نمیشی. این بار مشروب جهنم حتما کارت رو تموم میکنه."
+"EVE_120_CHOICE_DOOR","I want to open the door.","میخوام در رو باز کنم."
+"EVE_120_040","Hmm? I see...
+Then go ahead and use this key...","هوم؟ متوجه شدم...
+پس بیا جلو و از این کلید استفاده کن..."
+"EVE_120_CHOICE_CLOSE","I want to close Hell.","میخوام جهنم رو ببندم."
+"EVE_120_050","Ahaha. Oh, Darling...","آههه. اوه، عزیزم..."
+"EVE_120_060","That is the one thing that will never be forgiven.","این تنها کاریه که هیچوقت بخشیده نمیشه."
+"EVE_END02_000","Hey...","هی..."
+"EVE_END02_010","It's no use, Darling.","فایده ای نداره، عزیزم."
+"EVE_END02_020","I'm the only one who can make you happy.
+So...","فقط من میتونم خوشحالت کنم.
+پس..."
+"EVE_END02_030","You'll come back here. I'm sure of it. Absolutely.","برمیگردی اینجا. مطمئنم. صد در صد."
+"EVE_END02_040","Because reality is crueler and more painful than Hell.","چون واقعیت از جهنم بی رحم تر و دردناک تره."
+"EVE_END02_045","I can't escape this Hell.
+Again and again, I'll find myself back here.","نمیتونم از این جهنم فرار کنم.
+باز و باز، خودم رو اینجا پیدا میکنم."
+"EVE_END02_050","Humans can die twice.","آدم ها میتونن دو بار بمیرن."
+"EVE_END02_060","The first is when they stop living,
+and the second is when they cease to exist.","بار اول وقتی که دست از زندگی میکشن،
+بار دوم وقتی که دیگه وجود ندارن."
+"EVE_END02_070","Darling, if you ever want to stop living,
+come see me anytime.","عزیزم، اگه یه وقت خواستی دست از زندگی بکشی،
+هر وقت خواستی بیا پیشم."
+"EVE_END03_000","Huh. Wait a second...
+Are you really my Darling?","ها. صبر کن یه لحظه...
+واقعا عزیزم منی؟"
+"EVE_END03_010","I can sense someone else's soul...","حس یه روح دیگه رو میکنم..."
+"EVE_END03_020","I'm in I'm in I'm in I'm in I'm in I'm in.
+I'm in I'm in I'm in I'm in I'm in I'm in.","پایم پایم پایم پایم پایم پایم.
+پایم پایم پایم پایم پایم پایم."
+"EVE_END03_030","Oh, great.
+You've been possessed by a soul beyond saving...","اوه، عالیه.
+یه روح نجات ناپذیر تسخیرت کرده..."
+"EVE_END03_040","Honestly. Darling,
+being too greedy is a real problem, you know...","راستش رو بخوای عزیزم،
+خیلی طمع کار بودن واقعا مشکله، میدونی..."
+"EVE_END03_050","Oh well, I guess it can't be helped.","خب، فکر کنم چاره ای نیست."
+"EVE_END03_060","I'll disinfect you nice and thoroughly with my love.
+So wake up, okay?","با عشقم قشنگ و کامل ضدعفونیت میکنم.
+پس بیدار شو، باشه؟"
+"EVE_END04_000","Bleeeeeeeurgh...","بغغغغغغغ..."
+"EVE_END04_010","Phew.","هوف."
+"EVE_END04_020","Darling! Every good morning starts with saying cheers, you know?","عزیزم! هر صبح بخیر خوبی با به سلامتی گفتن شروع میشه، میدونی؟"
+"EVE_END05_000","Huh?! You're kidding, right, Darling?!","ها؟! شوخی میکنی، نه عزیزم؟!"
+"EVE_END05_010","D-Did I make you drink too much...?","ن-نکنه زیادی بهت مشروب دادم...؟"
+"EVE_END06_000","Oh! Darling?!","اوه! عزیزم؟!"
+"EVE_END06_010","I'm glad you died for me, but
+going off all by yourself is kinda lame, you know?","خوشحالم که برای من مردی، ولی
+تنهایی کار خودت رو راه انداختن یه کم بی حاله، میدونی؟"
+"EVE_END07_000","No, no, Darling.
+You can't go digging through a maiden's secrets without asking.","نه، نه، عزیزم.
+نمیتونی بی اجازه بری تو رازهای یه دختر بگردی."
+"EVE_END07_010","I can't forgive that, Darling. Not even from you.
+I just can't. So...","این رو نمیبخشم، عزیزم. حتی از تو.
+نمیتونم. پس..."
+"EVE_END07_020","Why don't you die, just once?","چرا یه بار نمی میری؟"
+"EVE_200_000","You can't, Darling. If Hell disappears,
+there'll be no place left where you can be saved.","نمیتونی، عزیزم. اگه جهنم ناپدید شه،
+دیگه جایی نمیمونه که توش نجات پیدا کنی."
+"EVE_200_010","You want to escape from reality, don't you?
+Living is just too hard, isn't it?","میخوای از واقعیت فرار کنی، نه؟
+زندگی خیلی سخته، نه؟"
+"EVE_200_020","Humans are born twice.
+The first time is to exist, but the second time is to live.","آدم ها دو بار به دنیا میان.
+بار اول برای اینکه باشن، بار دوم برای اینکه زندگی کنن."
+"EVE_200_030","Then don't you think it's enough for your soul to simply exist?
+You wouldn't mind dying and falling into Hell, would you?","پس فکر نمیکنی همین که روحت وجود داشته باشه کافیه؟
+بدت نمیاد بمیری و بیفتی توی جهنم، نه؟"
+"EVE_200_040","Only this Hell can deny your life
+and affirm your existence alone.","فقط همین جهنم میتونه زندگیت رو انکار کنه
+و فقط وجودت رو تأیید کنه."
+"EVE_200_050","So even if you get drunk and wish for Hell to end,
+that choice won't save your soul.","پس حتی اگه مست شی و آرزو کنی جهنم تموم شه،
+این انتخاب روحت رو نجات نمیده."
+"EVE_200_060","I'm going to drag you down for real now, Darling.","حالا دیگه واقعا میکشمت پایین، عزیزم."
+"EVE_200_070","Bleeeeeurgh.","بغغغغغ."
+"EVE_200_080","This is your reality, the one I'd swallowed down.
+Everything in your soul that you'd forgotten thanks to the liquor.","این همون واقعیت توئه، همونی که قورتش داده بودم.
+هر چی توی روحت بود که به لطف مشروب فراموشش کرده بودی."
+"EVE_200_090","Memories of a reality that's waaay more painful than Hell.","خاطرات واقعیتی که خیلی خیلی دردناک تر از جهنمه."
+"EVE_200_100","Hee hee. Now you see why you need Hell, right?","هی هی. حالا میبینی چرا به جهنم نیاز داری، نه؟"
+"EVE_200_110","Your soul remembered the pain of reality.","روحت درد واقعیت رو یادش اومد."
+"EVE_END08_000","Ahh. My poor Darling.
+It's okay. It's going to be okay. I promise, it'll be okay.","آه. عزیزم بیچاره من.
+اشکالی نداره. درست میشه. قول میدم، درست میشه."
+"EVE_END08_010","Living, dying—none of that matters.
+I just want you to exist.","زندگی کردن، مردن، هیچ کدوم مهم نیست.
+من فقط میخوام وجود داشته باشی."
+"EVE_END08_020","Don't disappear. Stay here.
+Don't leave me all alone.","ناپدید نشو. اینجا بمون.
+تنهام نذار."
+"EVE_END08_030","I just... want you... to be here.
+I don't want your soul to fade away.","من فقط... میخوام... اینجا باشی.
+نمیخوام روحت محو شه."
+"EVE_END08_040","Darling. Because I love you.","عزیزم. چون دوستت دارم."
+"EVE_END08_050","Forget all about reality with Hell's liquor.
+Die and stay with me in this Hell forever.","واقعیت رو با مشروب جهنم کامل فراموش کن.
+بمیر و تا ابد پیش من توی این جهنم بمون."
+"EVE_220_000_00","But your soul has grown stronger in Hell.","ولی روحت توی جهنم قوی تر شده."
+"EVE_220_000_01","You overcame every hardship, and obtained every Key.","از هر سختی رد شدی، و هر کلیدی رو به دست آوردی."
+"EVE_220_000_02","What could a soul that found joy even in Hell have left to fear?","روحی که حتی توی جهنم هم شادی پیدا کرده، دیگه از چی میترسه؟"
+"EVE_220_CHOICE_CONTINUE","Swallow the pain of reality","درد واقعیت رو قورت بده"
+"EVE_220_CHOICE_END08","Fear the pain of reality","از درد واقعیت بترس"
+"EVE_220_000","Huh. No way. Why? Your soul, Darling,
+should never have been able to withstand the memories of reality.","ها. غیرممکنه. چرا؟ روح تو، عزیزم،
+اصلا نباید میتونست خاطرات واقعیت رو تحمل کنه."
+"EVE_220_010","Darling... Gritting your teeth and toughing it out like that...
+You've gotten a little too strong...","عزیزم... اینجوری دندون روی جیگر بذاری و بسازی...
+یه کم زیادی قوی شدی..."
+"EVE_220_020","But yeah, I understand your suffering and pain.
+Even now, just thinking about reality must make you sick enough to throw up.","ولی آره، رنج و درت رو میفهمم.
+حتی همین حالا، فقط فکر کردن به واقعیت باید حالت رو بهم بزنه."
+"EVE_220_025","I'm okay.","حالم خوبه."
+"EVE_220_030","Liar.
+It hurts so much you can't bear it without running to the bottle.","دروغگو.
+انقدر درد داره که بدون پناه بردن به بطری نمیتونی تحملش کنی."
+"EVE_220_035","I'm pushing myself.","دارم به خودم فشار میارم."
+"EVE_220_040","Yeah... I thought so.","آره... فکر میکردم همین باشه."
+"EVE_220_050","I like you when you're strong,
+but I hate seeing you push yourself so hard.","قوی بودنت رو دوست دارم،
+ولی از این که اینقدر به خودت فشار میاری بدم میاد."
+"EVE_220_060","So...","پس..."
+"EVE_220_070","Including that stuff I just made you drink,
+let's wash it aaall away with Hell's liquor.","با اون چیزهایی که همین الان مجبورت کردم بخوری،
+بیا همممه ش رو با مشروب جهنم بشوریم و ببریم."
+"EVE_220_080","Come on, Darling. Let Hell's liquor save you, okay?","بیا دیگه عزیزم. بذار مشروب جهنم نجاتت بده، باشه؟"
+"EVE_230_000","Gh... Ngh...","غ... نغ..."
+"EVE_230_010","Bleurgh... urgh...","بغ... اوغ..."
+"EVE_230_020","Urgh...","اوغ..."
+"EVE_230_030","No good. Looks like there's nothing left to throw up.","فایده نداره. انگار دیگه چیزی نمونده که بالا بیارم."
+"EVE_230_040","I can't... beat you...","نمیتونم... شکستت بدم..."
+"EVE_230_050","It seems a demon's power—Hell's liquor—
+can no longer kill your soul, or save it.","انگار قدرت یه دیو، یعنی مشروب جهنم،
+دیگه نه میتونه روحت رو بکشه نه نجاتش بده."
+"EVE_240_000","Darling, your soul has grown strong.","عزیزم، روحت قوی شده."
+"EVE_240_010","Strong enough to resist the pain of reality.
+So strong that Hell's liquor can't get you drunk enough to die.","انقدر قوی که درد واقعیت رو تحمل میکنه.
+انقدر قوی که مشروب جهنم نمیتونه انقدر مستت کنه که بمیری."
+"EVE_240_020","You can go on living now,
+even without someone like me.","الان میتونی به زندگی ادامه بدی،
+حتی بدون کسی مثل من."
+"EVE_240_030","No. Without someone like me around,
+you can live a healthier life.","نه. بدون کسی مثل من دور و برت،
+میتونی زندگی سالم تری داشته باشی."
+"EVE_240_040","...","..."
+"EVE_240_050","Your fate belongs to you.
+Demons respect the free will of humans.","سرنوشتت مال خودته.
+دیوها به اختیار آدم ها احترام میذارن."
+"EVE_240_060","Pandemonium. Our Hell.","پاندیمونیوم. جهنم ما."
+"EVE_240_070","The end of our story—our fate—
+why not decide it by choosing a glass?","پایان داستانمون، یعنی سرنوشتمون،
+چرا با انتخاب یه لیوان تصمیمش نگیریم؟"
+"EVE_240_CHOICE_CLOSE","Close Hell","بستن جهنم"
+"EVE_240_CHOICE_CONTINUE","Keep Toasting","ادامه به سلامتی"
+"EVE_240_080","Are you really sure about that choice?","واقعا از این انتخاب مطمئنی؟"
+"EVE_240_CHOICE_YES","I'm sure.","مطمئنم."
+"EVE_240_CHOICE_NO","Let me think it over.","بذار روش فکر کنم."
+"EVE_END09_000","Darling, you know, I...","عزیزم، میدونی، من..."
+"EVE_END09_010","I wanted to believe that I was the only one
+who could save you.","میخواستم باور کنم فقط منم
+که میتونه نجاتت بده."
+"EVE_END10_000","Why?","چرا؟"
+"EVE_END10_001","You already know.","خودت میدونی."
+"EVE_END10_002","That while you share a toast, your soul is surely here.","که تا وقتی به سلامتی میگی، روحت حتما اینجاست."
+"EVE_END10_003","Even if this is Hell, and the one before you a demon.","حتی اگه این جهنم باشه، و اون که روبه روی توئه یه دیو."
+"EVE_END10_004","You exist in this world.","تو توی این دنیا وجود داری."
+"EVE_END10_010","Well then, shall we say cheers?","خب پس، به سلامتی بگیم؟"
+"EVE_CHALLENGE_000_000","Hey, Darling.
+Let's enjoy every last bit of pleasure in our Hell for two, shall we?","هی عزیزم.
+بیا آخرین ذره لذت رو توی جهنم دو نفره مون بچشیم، باشه؟"
+"EVE_CHALLENGE_000_010","We are eternal.
+I'll go as many rounds as it takes to satisfy you, Darling.","ما ابدی هستیم.
+هر چند راند هم که لازم باشه میرم تا راضیت کنم، عزیزم."
+"EVE_CHALLENGE_100_000","Ahaha. Congratulations, Darling.
+Looks like we had a little too much fun.","آههه. تبریک عزیزم.
+انگار یه کم زیادی خوش گذروندیم."
+"EVE_CHALLENGE_100_010","Even Hell's liquor has finally run dry.","حتی مشروب جهنم هم بالاخره تموم شد."
+"EVE_CHALLENGE_100_020","Did you enjoy our Hell?","از جهنممون خوشت اومد؟"
+"EVE_DEMO_END_000","Love me down to the last drop.","تا آخرین قطره دوستم داشته باش."

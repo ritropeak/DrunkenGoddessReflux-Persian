@@ -9,7 +9,7 @@
 | Femme Soule | فم سول |
 | Femme (کوتاه در UI) | فم |
 | Darling | عزیزم |
-| Pandemonium | پاندمونیوم |
+| Pandemonium | پاندیمونیوم |
 | Hell | جهنم |
 | Hell's liquor / Hell's Bar | مشروب جهنم / بار جهنم |
 | Goddess | الهه |
@@ -50,6 +50,31 @@
 | Beelzebourbon | بعلزبولبوربن |
 | Astaquila | آستاتکیلا |
 
+## روح‌ها (Bar_Souls)
+
+| انگلیسی | فارسی |
+|---|---|
+| Silver Soul / Golden Soul | روح نقره ای / روح طلایی |
+| Prideful Soul | روح غرور |
+| Slothful Soul | روح تنبلی |
+| Wrathful Soul | روح خشم |
+| Greedy Soul | روح طمع |
+| Envious Soul | روح حسادت |
+| Gluttonous Soul | روح پرخوری |
+| Lost Soul | روح گمشده |
+| Miser's Soul | روح خسیس |
+| Intolerant Soul | روح بی تحمل |
+| Drunkard's Soul | روح مست |
+| Blessed Soul | روح متبرک |
+| Benevolent Soul | روح خیرخواه |
+| Hopeful Soul | روح امیدوار |
+| Faithful Soul | روح با ایمان |
+| Prudent Soul | روح محتاط |
+| Just Soul | روح عادل |
+| Courageous Soul | روح شجاع |
+| Disciplined Soul | روح منظم |
+| Sin of Pride / Sloth / Lust / Wrath / Greed / Envy / Gluttony | گناه غرور / تنبلی / شهوت / خشم / طمع / حسادت / پرخوری |
+
 ## قواعد ترجمه
 
 - فارسی محاوره‌ای، خودمونی؛ نه کتابی نه رسمی.
@@ -59,3 +84,4 @@
 - نشانه‌های مخصوص مثل `█` (سانسور در متن اصلی) در ترجمه هم سر جاش بمونن.
 - اسم زبان‌های منو (English، 日本語، Українська و…) ترجمه نمی‌شن؛ خود زبان‌ها این‌طور می‌خوان.
 - اصطلاح‌های تخصصی UI (FPS، V-Sync، QWERTY) هم دست نخورده می‌مونن.
+- ارقام رومی اسم روح‌ها (Ⅰ تا Ⅴ) دست نخورده می‌مونن.
