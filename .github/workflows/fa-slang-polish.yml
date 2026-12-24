@@ -1,0 +1,48 @@
+name: fa-slang-polish
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'translations/_fa_payload_1.b64'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply
+        run: |
+          python3 - <<'PY'
+          import base64,lzma,json,pathlib,hashlib,csv,io
+          p=pathlib.Path('translations/_fa_payload_1.b64').read_text().strip()
+          assert hashlib.sha256(p.encode()).hexdigest()=='7aa1fda2e1708b7120ed71614593ffc5a0c84ea8be3e7aa02ecb2b5bb358fe1d'
+          data=json.loads(lzma.decompress(base64.b64decode(p)).decode('utf-8'))
+          cur=pathlib.Path('translations/fa.csv').read_text(encoding='utf-8')
+          assert hashlib.sha256(cur.encode()).hexdigest()=='0639f7f2462756cfb8c2cabf43f6ceb986769418fc62d504e9817f8c945b1967'
+          new=data['fa_csv']
+          assert hashlib.sha256(new.encode()).hexdigest()=='15613239e145fb77b9d08f9663b65a1b0f0232b1cf19eb20bea8d445867a8cc5'
+          rows=list(csv.reader(io.StringIO(new)))
+          currows=list(csv.reader(io.StringIO(cur)))
+          assert len(rows)==1449 and len(currows)==1449, (len(rows),len(currows))
+          assert rows[0]==['key','en','fa']
+          assert [r[0] for r in rows[1:]]==[r[0] for r in currows[1:]]
+          assert [r[1] for r in rows[1:]]==[r[1] for r in currows[1:]]
+          assert len(set(r[0] for r in rows[1:]))==1448
+          assert all(len(r)==3 for r in rows[1:])
+          fa=''.join(r[2] for r in rows[1:])
+          assert '\u200c' not in fa
+          assert new.endswith('\n')
+          pathlib.Path('translations/fa.csv').write_text(new,encoding='utf-8')
+          pathlib.Path('docs/GLOSSARY-FA.md').write_text(data['docs/GLOSSARY-FA.md'],encoding='utf-8')
+          pathlib.Path('docs/STATUS-FA.md').write_text(data['docs/STATUS-FA.md'],encoding='utf-8')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "ritropeak"
+          git config user.email "ritropeak@users.noreply.github.com"
+          git add translations/fa.csv docs/GLOSSARY-FA.md docs/STATUS-FA.md
+          git rm -q translations/_fa_payload_1.b64 .github/workflows/fa-slang-polish.yml
+          git commit -m "Drink-slang polish: 148 rows rewritten (بزن / سر بکش / داغون / بالا آوردن), glossary updated; lang slot fa"
+          git push
