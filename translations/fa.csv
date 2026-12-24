@@ -411,7 +411,7 @@ If you are her Darling...
 
 You might find a chance to enter that room.","به نظر میاد راز فم سول توی اتاق پشت بار پنهونه.
 
-اگه بتونی انقدر مستش کنی که لِه شه و از حدش خیلی بگذره...
+اگه بتونی انقدر مستش کنی که خیلی از حد مستی بگذره...
 اگه عزیز دلش باشی...
 
 شاید یه فرصت پیدا کنی بری تو اون اتاق."
@@ -446,7 +446,7 @@ Darling, this one's a dud!","روش هیچی ننوشته!
 "TROPHY_05_NAME","PERDITION","هلاک ابدی"
 "TROPHY_05_TEXT","Now we're together forever, aren't we?","حالا برای همیشه با همیم، مگه نه؟"
 "TROPHY_06_NAME","LUSSURIA","لوسوریا"
-"TROPHY_06_TEXT","You got a little too drunk on me, didn't you?","زیادی از من داغون شدی، نه؟"
+"TROPHY_06_TEXT","You got a little too drunk on me, didn't you?","زیادی از من مست شدی، نه؟"
 "TROPHY_07_NAME","RIVEDER LE STELLE","دیدن دوباره ستاره ها"
 "TROPHY_07_TEXT","Hell is waiting for you.","جهنم منتظرته."
 "TROPHY_08_NAME","I'm In","من پایه ام"
@@ -814,9 +814,9 @@ Drink it down in one breath.","ای که دیگران رو رد میکنی. با
 "SOULS_COMMON_DRUNKARD01_000","Drunkard's Soul","روح مست"
 "SOULS_COMMON_DRUNKARD01_010","If you... want power,
 admit the sin of drowning in drink and confess...","اگه... قدرت میخوای،
-گناه پاتیل کردن رو قبول کن و اعتراف کن..."
+گناه غرق شدن توی مشروب رو قبول کن و اعتراف کن..."
 "SOULS_COMMON_DRUNKARD01_020","You who drown in drink. In light of that weakness... I'll entrust my soul to you.
-Drink it down in one breath... Bleeeurgh.","ای که توی مشروب پاتیل شدی. با توجه به اون ضعف... روحم رو به تو میسپارم.
+Drink it down in one breath... Bleeeurgh.","ای که توی مشروب غرق شدی. با توجه به اون ضعف... روحم رو به تو میسپارم.
 توی یه نفس سر بکشش... بغغغ."
 "SOULS_COMMON_BLESSED01_000","Blessed Soul","روح متبرک"
 "SOULS_COMMON_BLESSED01_010","If you desire the power of blessing,
@@ -923,7 +923,7 @@ But there's nothing wrong with taking it easy or going crazy, either.","کار �
 "BAR_TALK_PHASE000_070_010","There's nothing wrong with you, just the way you are.","تو همین جوری که هستی هیچ عیبی نداری."
 "BAR_TALK_PHASE000_080_000","I'd rather you didn't go into that back room.","ترجیح میدم نری تو اون اتاق پشتی."
 "BAR_TALK_PHASE000_080_010","There are things I don't want you to see. Things that don't suit who I am anymore.","چیزهایی هست که نمیخوام ببینی. چیزهایی که دیگه به من نمیخوره."
-"BAR_TALK_PHASE000_090_000","They say you should drink the liquor, not let the liquor drink you...","میگن باید تو مشروب رو بخوری، نه اینکه بذاری مشروب بخورت..."
+"BAR_TALK_PHASE000_090_000","They say you should drink the liquor, not let the liquor drink you...","میگن باید تو مشروب رو بزنی، نه اینکه بذاری مشروب تو رو بخوره..."
 "BAR_TALK_PHASE000_090_010","But you wouldn't mind letting me drink you up, would you, Darling?","ولی بدت نمیاد بذاری من یه لوت ازت سر بکشم، نه عشقم؟"
 "BAR_TALK_PHASE000_100_000","Humans keep their own little Hells inside their heads.
 And each Hell has a demon to match.","آدم ها جهنم کوچولوی خودشون رو توی سرشون دارن.
@@ -933,7 +933,7 @@ radio waves... all sorts, you know?","مشروب، عشق،
 امواج رادیویی... هر جور چیزی، میدونی؟"
 "BAR_TALK_PHASE000_110_000","Hey, Darling, I've just realized something.","هی جیگرم، یه چیزی تازه فهمیدم."
 "BAR_TALK_PHASE000_110_010","Pouring a drink makes your glass heavier, but drinking it makes your heart lighter.
-One of life's great mysteries.","ریختن مشروب لیوانت رو سنگین تر میکنه، ولی خوردنش قلبت رو سبک تر.
+One of life's great mysteries.","ریختن مشروب لیوانت رو سنگین تر میکنه، ولی سر کشیدنش قلبت رو سبک تر.
 یکی از رازهای بزرگ زندگی."
 "BAR_TALK_PHASE000_120_000","Have you heard of happy hour, Darling?","اسم ساعت خوش رو شنیدی، عسلم؟"
 "BAR_TALK_PHASE000_120_010","That's one happy hour, right? Repeat it twenty-four times, and every day's a happy day!","این میشه یه ساعت خوش، نه؟ بیست و چهار بار تکرارش کنی، هر روز یه روز خوشه!"
@@ -947,7 +947,7 @@ One of life's great mysteries.","ریختن مشروب لیوانت رو سنگ�
 "BAR_TALK_PHASE000_160_010","Then I'll tell it to you straight, too! I looove you!","پس منم رک و راست میگم! خیلی خیلی دوستت دارم!"
 "BAR_TALK_PHASE000_170_000","A quick drink means you only have a little, right?","یه زدن سریع یعنی فقط یه کم میزنی، نه؟"
 "BAR_TALK_PHASE000_170_010","So if I have lots of quick drinks... that adds up to a lot! Math!","پس اگه کلی سریع بزنم... جمعش کلی میشه! ریاضی!"
-"BAR_TALK_PHASE000_180_000","A hangover only happens the morning after, right, Darling?","خماری فقط صبح بعدش پیش میاد، نه جیگرم؟"
+"BAR_TALK_PHASE000_180_000","A hangover only happens the morning after, right, Darling?","مستی فقط صبح بعدش خودش رو نشون میده، نه جیگرم؟"
 "BAR_TALK_PHASE000_180_010","So we just have to keep today from ending. Hee hee! Now we can toast forever!","پس فقط باید نذاریم امروز تموم شه. هی هی! حالا میتونیم تا ابد به سلامتی بگیم!"
 "BAR_TALK_PHASE000_190_000","Here's a multiple-choice question, Darling.
 Do you like me? Really like me? Or love me?","یه سوال چهار گزینه ای، عشقم.
@@ -955,10 +955,10 @@ Do you like me? Really like me? Or love me?","یه سوال چهار گزینه 
 "BAR_TALK_PHASE000_190_010","Oh? Were all the answers right?","اوه؟ یعنی همه جواب ها درست بود؟"
 "BAR_TALK_PHASE000_200_000","There's always an angel and a demon fighting inside every human's head, right?","همیشه یه فرشته و یه دیو توی سر هر آدم با هم میجنگن، نه؟"
 "BAR_TALK_PHASE000_200_010","The angel says, ""One more drink!"" And the demon says, ""Two more drinks!""","فرشته میگه «یه مشروب دیگه!» و دیو میگه «دو مشروب دیگه!»"
-"BAR_TALK_PHASE000_210_000","They say to drink in moderation...","میگن در حد اعتدال مشروب بخور..."
+"BAR_TALK_PHASE000_210_000","They say to drink in moderation...","میگن در حد اعتدال مشروب بزن..."
 "BAR_TALK_PHASE000_210_010","Hey, Darling, where can I buy some moderation?","هی جیگرم، اعتدال رو از کجا میشه خرید؟"
 "BAR_TALK_PHASE000_220_000","Do you know liquor's one weakness, Darling?","نقطه ضعف مشروب رو میدونی، عسلم؟"
-"BAR_TALK_PHASE000_220_010","Drink it, and it's gone! That means I'm stronger than liquor!","میخوریش و تمومه! یعنی من از مشروب قوی ترم!"
+"BAR_TALK_PHASE000_220_010","Drink it, and it's gone! That means I'm stronger than liquor!","سرش میکشی و تمومه! یعنی من از مشروب قوی ترم!"
 "BAR_TALK_PHASE000_230_000","I've said ""Cheers!"" so much the word's starting to lose all meaning.
 If only I could come up with something else to say...","انقدر «به سلامتی» گفتم که دیگه داره معنی ش رو از دست میده.
 ای کاش یه چیز دیگه به ذهنم میرسید بگم..."
@@ -1019,7 +1019,7 @@ but maybe the day we first toasted together could be one?","من هیچ سالگ
 No, Darling, I LOVE TOASTS!","عسلم، به سلامتی گفتن رو دوست دارم.
 نه عشقم، عاشق به سلامتی گفتنم!"
 "BAR_TALK_PHASE010_110_010","Celebrating! Drowning our sorrows! Hair of the dog! All of it, aaall of it!
-Huh? You too, Darling? Very well. Then a ""toast"" is what you shall have!","جشن گرفتن! غرق کردن غم ها! یه زدن برای رفع خماری! همه ش، همممه ش!
+Huh? You too, Darling? Very well. Then a ""toast"" is what you shall have!","جشن گرفتن! غرق کردن غم ها! یه زدن برای رفع مستی! همه ش، همممه ش!
 ها؟ تو هم همین رو میخوای، جیگرم؟ خیلی خب. پس یه «به سلامتی» میگیری!"
 "BAR_TALK_PHASE010_120_000","Do humans who are suffering want someone to make tomorrow happier?","آدم هایی که در عذابَن میخوان یکی فردا رو خوشحال تر کنه؟"
 "BAR_TALK_PHASE010_120_010","Or do they just want to forget the pain, even if it's only for tonight?","یا فقط میخوان درد رو فراموش کنن، حتی اگه فقط برای امشب باشه؟"
@@ -1027,7 +1027,7 @@ Huh? You too, Darling? Very well. Then a ""toast"" is what you shall have!","ج�
 "BAR_TALK_PHASE010_130_010","No matter how many drinks I give them, they still can't forgive themselves.","هر چقدر هم مشروب بهشون بدم، بازم نمیتونن خودشون رو ببخشن."
 "BAR_TALK_PHASE010_140_000","I like to think I know a lot about humans, Darling.","دوست دارم فکر کنم درباره آدم ها خیلی میدونم، عشقم."
 "BAR_TALK_PHASE010_140_010","But the one thing I still can't figure out is how they can be happy.","ولی تنها چیزی که هنوز نفهمیدم اینه که چطور میتونن خوشحال باشن."
-"BAR_TALK_PHASE010_150_000","Some humans go red in the face when they drink, right, Darling?","بعضی آدم ها وقتی مشروب میخورن صورتشون سرخ میشه، نه جیگرم؟"
+"BAR_TALK_PHASE010_150_000","Some humans go red in the face when they drink, right, Darling?","بعضی آدم ها وقتی مشروب میزنن صورتشون سرخ میشه، نه جیگرم؟"
 "BAR_TALK_PHASE010_150_010","Is that their body announcing, ""I'm having fuuun!"" all on its own? How cute!","یعنی بدنشون خودش اعلام میکنه «دارم خوش میگذرووونم!»؟ چقدر بامزه!"
 "BAR_TALK_PHASE010_160_000","When I'm with you, Darling, I'm happy even when neither of us says a word.","وقتی با توام عشقم، حتی وقتی هیچ کدوم حرفی نمیزنیم خوشحالم."
 "BAR_TALK_PHASE010_160_010","Huh? I've been talking this whole time? Have I really?","ها؟ من این مدت داشتم حرف میزدم؟ واقعا؟"
@@ -1133,15 +1133,15 @@ I bet every little thing I learn will just make me want to know more.","میخو
 "BAR_TALK_CHALLENGE_080_010","So if we mix a hundred kinds of liquor, wouldn't that make the strongest medicine of all?","پس اگه صد نوع مشروب رو با هم قاطی کنیم، قوی ترین داروی عالم نمیشه؟"
 "BAR_TALK_CHALLENGE_081_000","I'm really good at holding my liquor.","من توی تحمل مشروب خیلی خوبم."
 "BAR_TALK_CHALLENGE_081_010","I can hold any number of bottles in a single night. Every last drop, right here inside me.","میتونم هر تعداد بطری رو توی یه شب سر بکشم. تا آخرین قطره، همین تو وجودم."
-"BAR_TALK_CHALLENGE_082_000","Did you know it's bad to drink on an empty stomach?","میدونستی با شکم خالی مشروب خوردن بده؟"
-"BAR_TALK_CHALLENGE_082_010","Let's fill up on liquor before we drink, Darling.","بیا قبل از خوردن مشروب، با مشروب سیر شیم، جیگرم."
+"BAR_TALK_CHALLENGE_082_000","Did you know it's bad to drink on an empty stomach?","میدونستی با شکم خالی مشروب زدن بده؟"
+"BAR_TALK_CHALLENGE_082_010","Let's fill up on liquor before we drink, Darling.","بیا قبل از مشروب زدن، با مشروب سیر شیم، جیگرم."
 "BAR_TALK_CHALLENGE_083_000","They say a drink can make your head spin, right?","میگن مشروب میتونه سرت رو بچرخونه، نه؟"
 "BAR_TALK_CHALLENGE_083_010","So if you spin round and round the other way, wouldn't that undo it?","پس اگه برعکسش بچرخی، خنثی نمیشه؟"
 "BAR_TALK_CHALLENGE_084_000","Ever heard of ""booze bonding,"" Darling?","اسم «همبستگی مشروبی» رو شنیدی، عشقم؟"
 "BAR_TALK_CHALLENGE_084_010","The more we drink, the closer we get!
 So how many drinks till we get married?","هر چی بیشتر بزنیم به هم نزدیک تر میشیم!
 پس چند تا مشروب تا ازدواج کنیم؟"
-"BAR_TALK_CHALLENGE_085_000","A hangover is a gift from yesterday's you...","خماری یه هدیه از خود دیروزته..."
+"BAR_TALK_CHALLENGE_085_000","A hangover is a gift from yesterday's you...","مستی یه هدیه از خود دیروزته..."
 "BAR_TALK_CHALLENGE_085_010","Return to sender! I want a refund!","برگرد به فرستنده! پولش رو پس میخوام!"
 "BAR_TALK_CHALLENGE_086_000","I absorb new things like a sponge.","من مثل اسفنج چیزهای جدید رو جذب میکنم."
 "BAR_TALK_CHALLENGE_086_010","Only when it's liquor, though!","فقط وقتی مشروبه، دیگه!"
@@ -1151,12 +1151,12 @@ So how many drinks till we get married?","هر چی بیشتر بزنیم به �
 "BAR_TALK_CHALLENGE_088_010","Ehehe! Doesn't it have that Hell festival feel?","هه هه! حس جشنواره جهنم رو نمیده؟"
 "BAR_TALK_CHALLENGE_089_000","I never, ever black out when I'm drunk!","هیچوقت، هیچوقت وقتی مستم بیهوش نمیشم!"
 "BAR_TALK_CHALLENGE_089_010","Because I don't remember ever blacking out!","چون یادم نمیاد هیچوقت بیهوش شده باشم!"
-"BAR_TALK_CHALLENGE_090_000","Some people tell the same story over and over when they drink.","بعضی ها وقتی مشروب میخورن یه داستان رو باز و باز تعریف میکنن."
+"BAR_TALK_CHALLENGE_090_000","Some people tell the same story over and over when they drink.","بعضی ها وقتی مشروب میزنن یه داستان رو باز و باز تعریف میکنن."
 "BAR_TALK_CHALLENGE_090_010","By the way, Darling, how many times have I told you this one?","راستی عسلم، این یکی رو چند بار برات تعریف کردم؟"
 "BAR_TALK_CHALLENGE_091_000","I'm the sort who can walk in a straight line, even when I'm drunk.","من از اون هاییم که حتی مستِ لایعقل هم باشه صاف راه میره."
 "BAR_TALK_CHALLENGE_091_010","Direction of travel cannot be selected, however. Thank you for your understanding.","ولی مسیر حرکت قابل انتخاب نیست. ممنون از حسن تفهیمتون."
 "BAR_TALK_CHALLENGE_092_000","We're a perfect match, aren't we, Darling?","ما یه جفت عالی هستیم، نه جیگرم؟"
-"BAR_TALK_CHALLENGE_092_010","You're in charge of drinking, and I'm in charge of drinking. A perfect division of labor.","تو مسئول مشروب خوردنی و من مسئول مشروب خوردن. یه تقسیم کار عالی."
+"BAR_TALK_CHALLENGE_092_010","You're in charge of drinking, and I'm in charge of drinking. A perfect division of labor.","تو مسئول مشروب زدنی و من مسئول مشروب زدن. یه تقسیم کار عالی."
 "BAR_TALK_CHALLENGE_093_000","Darling! I think I might be done for tonight...","جیگرم! فکر کنم امشب دیگه کارم تمومده..."
 "BAR_TALK_CHALLENGE_093_010","The liquor... it tastes too good... This could be serious.","مشروب... خیلی خوشمزه ست... این میتونه جدی باشه."
 "BAR_TALK_CHALLENGE_094_000","My love for you has zero calories, Darling.","عشق من به تو صفر کالریه، عشقم."
@@ -1201,7 +1201,7 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_BOTTLE_PHASE000_460","Be brave! Let's go out with a bang!","شجاع باش! با یه انفجار بریم بیرون!"
 "BATTLE_BOTTLE_PHASE000_470","Go on, drink up.","بیا دیگه، سر بکش."
 "BATTLE_BOTTLE_PHASE000_480","Ta-daaa!","تا-دااا!"
-"BATTLE_BOTTLE_PHASE000_490","Ready to get drunk?","آماده ای داغون شی؟"
+"BATTLE_BOTTLE_PHASE000_490","Ready to get drunk?","آماده ای که خراب شی؟"
 "BATTLE_BOTTLE_PHASE010_000","Let Hell's liquor make you feel good enough to die, okay?","بذار مشروب جهنم انقدر حالت رو خوب کنه که بمیری، باشه؟"
 "BATTLE_BOTTLE_PHASE010_010","You like a thrill, don't you?","هیجان رو دوست داری، نه؟"
 "BATTLE_BOTTLE_PHASE010_020","I want to do it with this one, Darling.","میخوام با این یکی انجامش بدم، عشقم."
@@ -1260,8 +1260,8 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_CHEERS_PHASE000_000","Cheers.","به سلامتی."
 "BATTLE_CHEERS_PHASE000_010","To love and fate.","به عشق و سرنوشت."
 "BATTLE_CHEERS_PHASE000_020","To you and me, Darling.","به تو و من، جیگرم."
-"BATTLE_CHEERS_PHASE000_030","Get me good and drunk, okay?","من رو حسابی داغون کن، باشه؟"
-"BATTLE_CHEERS_PHASE000_040","Drink, or die.","بزن، یا بمیر."
+"BATTLE_CHEERS_PHASE000_030","Get me good and drunk, okay?","من رو حسابی مست کن، باشه؟"
+"BATTLE_CHEERS_PHASE000_040","Drink, or die.","بده بالا یا بمیر"
 "BATTLE_CHEERS_PHASE020_000","Cheeers!","به سلامتییی!"
 "BATTLE_CHEERS_PHASE020_010","My heart's racing!","قلبم تند میزنه!"
 "BATTLE_CHEERS_PHASE020_020","To love and fate!","به عشق و سرنوشت!"
@@ -1292,7 +1292,7 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_D-HIGH_PHASE040_010","Ahaha!","آههه!"
 "BATTLE_D-HIGH_PHASE040_020","Hahaha!","ههههه!"
 "BATTLE_D-HIGH_PHASE040_030","Oh, I needed that!","اوه، چقدر لازمش داشتم!"
-"BATTLE_D-HIGH_PHASE040_040","It's kicking in!","داره به سر میزنه!"
+"BATTLE_D-HIGH_PHASE040_040","It's kicking in!","داره مستم میکنه!"
 "BATTLE_D-HIGH_PHASE040_050","My soul's quivering!","روحم داره میلرزه!"
 "BATTLE_D-TRICK_PHASE000_000","Hee hee. Did the drink give you an idea?","هی هی. مشروب یه فکری به سرت زد؟"
 "BATTLE_D-TRICK_PHASE000_010","I'll let you play any way you like.","میذارم هر جور دوست داری بازی کنی."
@@ -1335,7 +1335,7 @@ so you don't get bored?","هه هه. چرا بازی رو یه کم بامزه �
 "BATTLE_F-TRICK_LAST_010","Savor it as you drink!","موقع سر کشیدن، مزه ش رو بچش!"
 "BATTLE_F-TRICK_TRIPLE_000","You like it strong, don't you?!","قویش رو دوست داری، نه؟!"
 "BATTLE_F-TRICK_TRIPLE_010","Let's have three times the fun!","بیا سه برابر خوش بگذرونیم!"
-"BATTLE_F-TRICK_HANGOVER_000","A hangover is the spice of happiness!","خماری نمک زندگیه!"
+"BATTLE_F-TRICK_HANGOVER_000","A hangover is the spice of happiness!","مستی نمک زندگیمه"
 "BATTLE_F-TRICK_HANGOVER_010","There's no trial you can't overcome!","هیچ سختی ای نیست که نتونی ازش رد شی!"
 "BATTLE_F-TRICK_BLIND_000","Not being able to see makes it so much more thrilling.","ندیدن همه چیز رو خیلی هیجانی تر میکنه."
 "BATTLE_F-TRICK_BLIND_010","Have fun with the blindfold on.","با چشم بسته خوش بگذرون."
@@ -1451,8 +1451,8 @@ you must be a very depraved human. You're no stranger to pleasure, are you?","م
 and it'll feel sooo good!","ولی نگران نباش. کمکت میکنم برسی،
 و خیلی خیلی هم کیف میده!"
 "EVE_000_100","Get drunk on Hell's liquor, drown in it,
-and then puke it all out...","از مشروب جهنم داغون شو، توش غرق شو،
-و بعد همه ش رو بنداز بالا..."
+and then puke it all out...","از مشروب جهنم خراب شو، توش غرق شو،
+و بعد همشو بده بالا..."
 "EVE_000_110","Let's die, okay? Die for me. Come on, let's just die.
 Then you'll be with me forever, see?","بیا بمیریم، باشه؟ برای من بمیر. بیا دیگه، فقط بمیر.
 اونوقت تا ابد با من میمونی، ببین؟"
@@ -1546,7 +1546,7 @@ can do anything to me...","ولی یه کلید کوچولوی دموده
 you're my Darling. You're mine, right?","ولی... ولی با این حال،
 تو عشق منی. مال منی، نه؟"
 "EVE_030_030","You're drinking in Hell because you hate reality,
-because you're miserable, because you want to escape.","توی جهنم مشروب میخوری چون از واقعیت متنفری،
+because you're miserable, because you want to escape.","توی جهنم مشروب میزنی چون از واقعیت متنفری،
 چون بدبختی، چون میخوای فرار کنی."
 "EVE_030_040","So we haven't said cheers nearly enough times yet.
 You want to taste more of Hell with me, don't you?","پس هنوز به اندازه کافی به سلامتی نگفتیم.
@@ -1602,7 +1602,7 @@ I'll make you happy. I'll save you. So...","عشقم. عسلم. جیگرم. عز
 خوشحالت میکنم. نجاتت میدم. پس..."
 "EVE_070_010","Let's be happy together in a Hell all our own.","بیا با هم توی یه جهنم مخصوص خودمون خوشحال باشیم."
 "EVE_080_000","Ugh... I think I had a little too much to drink this time.
-I'll be in the back room, so call for me when you're ready...","اوغ... فکر کنم این بار یه کم زیادی زدم.
+I'll be in the back room, so call for me when you're ready...","اوغ... فکر کنم این بار یکم زیاد خوردم.
 میرم تو اتاق پشتی، وقتی آماده شدی صدام کن..."
 "EVE_090_000","Huuuh? You're in my room, Darling?","هوووی؟ تو اتاق منی، جیگرم؟"
 "EVE_090_010","Wait, could it be... Am I dreaming?","صبر کن، نکنه... دارم خواب میبینم؟"
@@ -1617,7 +1617,7 @@ You've committed the Sin of Lust, dear...","هی هی!
 "EVE_090_036","Stay here a little longer","یه کم بیشتر اینجا بمون"
 "EVE_090_040","Darling, did you have sweet dreams?","عشقم، خواب شیرین دیدی؟"
 "EVE_090_050","Just don't get too drunk on dreams and lose yourself in them, okay?
-You might never be able to wake up...","فقط نذار خواب زیاد به سرت بزنه و توش گم نشو، باشه؟
+You might never be able to wake up...","فقط نذار خواب زیاده مستت کنه و توش گم نشو، باشه؟
 شاید هیچوقت نتونی بیدار شی..."
 "EVE_090_060","Be careful not to drown in your dreams, okay?","مراقب باش توی خواب هات غرق نشی، باشه؟"
 "EVE_100_000","Good morning.","صبح بخیر."
@@ -2064,7 +2064,7 @@ The story ends here, but you can keep toasting with Femme Soule.","مرسی که
 "END_000","PERDITION","هلاک ابدی"
 "END_000_VOICE","Now we're together forever, aren't we?","حالا برای همیشه با همیم، مگه نه؟"
 "END_010","LUSSURIA","لوسوریا"
-"END_010_VOICE","You got a little too drunk on me, didn't you?","زیادی از من داغون شدی، نه؟"
+"END_010_VOICE","You got a little too drunk on me, didn't you?","زیادی از من مست شدی، نه؟"
 "END_020","RIVEDER LE STELLE","دیدن دوباره ستاره ها"
 "END_020_VOICE","Hell is waiting for you.","جهنم منتظرته."
 "END_030","COCYTUS","کوکیتوس"
@@ -2307,7 +2307,7 @@ Their default ABVs are -3 and 9.","گزینه های بطری فقط به «آب
 "SYS_01RUL_14_01","Femme can only be defeated by an Overkill (exceeding Max Intoxication by +10).
 If it's not an Overkill, exceeding Max Intoxication will instead reset her Intoxication to Max Intoxication -6.","فم رو فقط با یه زیاده روی حساب (۱۰ واحد بیشتر از حداکثر مستی) میشه شکست داد.
 اگه زیاده روی نباشه، وقتی از حداکثر مستی پرید، مستیش برمیگرده به حداکثر مستی منهای ۶."
-"SYS_01RUL_15_00","Hangover","خماری"
+"SYS_01RUL_15_00","Hangover","مستی"
 "SYS_01RUL_15_01","A random card in your hand will turn into a ""Bad Buzz.""
 ""Bad Buzz"" increases intoxication gain.","یه کارت تصادفی توی دستت تبدیل به «حال بد» میشه.
 «حال بد» مستی ای که میگیری رو بیشتر میکنه."
@@ -2348,7 +2348,7 @@ It'll be such a relief... everything, soul and all...","جیگرم، تو هم �
 خیلی حالت سبک میشه... همه چی، با روح و همه..."
 "BAR_F_START000_PHASE000_090","Hee hee. Just the warm-up. It gets good after puking.
 We're drinking until you die, Darling...","هی هی. فقط گرم کردیم. بعد از بالا آوردن تازه خوب میشه.
-تا مرگت مشروب میخوریم، عشقم..."
+تا مرگت مشروب میزنیم، عشقم..."
 "BAR_F_START000_PHASE000_100","More... more... mo-o-ore.
 I want to keep toasting with you till death, Darling...","بیشتر... بیشتر... بیشششتر.
 میخوام تا مرگ با تو به سلامتی بگم، جیگرم..."
@@ -2377,8 +2377,8 @@ So let's toast again and again in Hell.","لازم نیست زندگی کنی. �
 "BAR_F_NEXTBATTLE_PHASE000_050","To be, or not to be? Oh, to drink, obviously.","بودن یا نبودن؟ اوه، معلومه که باید بزنیم."
 "BAR_F_NEXTBATTLE_PHASE000_060","Hee hee. In the mood to do it with me?","هی هی. هوس کردی با من انجامش بدی؟"
 "BAR_F_NEXTBATTLE_PHASE000_070","Darling, I'll get you drunk on Hell's liquor.
-Drunk enough to die.","عشقم، با مشروب جهنم داغونت میکنم.
-انقدر داغون که بمیری."
+Drunk enough to die.","عشقم، با مشروب جهنم مستت میکنم.
+انقدر مست که بمیری."
 "BAR_F_NEXTBATTLE_PHASE000_080","Hurry, let's do it. Hearts racing, heads floating,
 I'll let you finish happy.","زود باش، انجامش بدیم. دل هامون تند میزنه، سرامون شناوره،
 میذارم خوش و خرم تمومش کنی."
