@@ -1,7 +1,7 @@
 "key","en","fa"
 "SYS_05BTN_ING_000","Change","عوض کن"
 "SYS_05BTN_ING_001","Lock In","قفلش کن"
-"SYS_05BTN_ING_030","Pick a Shot","یه شات انتخاب کن"
+"SYS_05BTN_ING_030","Pick a Shot","شاتت رو انتخاب کن"
 "SYS_05BTN_ING_010","Challenge Bonus","جایزه چالش"
 "SYS_05BTN_ING_011","Base Score","امتیاز پایه"
 "SYS_05BTN_ING_012","Type Bonus","جایزه نوع"
@@ -14,7 +14,7 @@
 "SYS_05BTN_ING_051","Accept","قبول"
 "SYS_05BTN_ING_060","Femme's Deception","فریب فم"
 "SYS_05BTN_ING_070","Overkill Bonus","جایزه زیاده روی"
-"SYS_05BTN_ING_080","Hand Size Limit Exceeded","تعداد کارت از حد مجاز بیشتر شد"
+"SYS_05BTN_ING_080","Hand Size Limit Exceeded","دستت از حد پر شد"
 "SYS_05BTN_ING_081","Discard","دور بریز"
 "SYS_05BTN_ING_090","View Status","دیدن وضعیت"
 "SYS_05BTN_ING_091","View Hand","دیدن دست"
@@ -44,7 +44,7 @@
 "SYS_05BTN_SET_050","Default","پیش فرض"
 "SYS_05BTN_SET_051","Confirm","تایید"
 "SYS_05BTN_SET_052","Back","برگشت"
-"SYS_05BTN_SET_060","Apply settings?","تنظیمات اعمال بشه؟"
+"SYS_05BTN_SET_060","Apply settings?","اوکیه؟ اعمال کنم"
 "SYS_05BTN_MNU_060","OK","باشه"
 "SYS_05BTN_SET_061","YES","آره"
 "SYS_05BTN_SET_062","NO","نه"
@@ -60,12 +60,12 @@
 "SYS_05BTN_TTL_062","Merch","محصولات"
 "SYS_05BTN_TTL_063","streaming guidelines","قواعد استریم"
 "SYS_05BTN_TTL_070","Delete Save Data","پاک کردن سیو"
-"SYS_05BTN_TTL_071","Delete your save data?","سیوت پاک بشه؟"
+"SYS_05BTN_TTL_071","Delete your save data?","سیوت پاک بشه؟ همه خاطراتمون بره؟"
 "SYS_05BTN_TTL_080","Overwrite your save data?
 (Your LEVEL and coins will carry over.)","سیوت بازنویسی بشه؟
 (لِوِل و سکه هات میمونن.)"
 "SYS_05BTN_TTL_081","Overwrite your save data?","سیوت بازنویسی بشه؟"
-"SYS_05BTN_TTL_090","Quit the game?","از بازی بیای بیرون؟"
+"SYS_05BTN_TTL_090","Quit the game?","میخوای بری بیرون؟"
 "SYS_05BTN_MNU_000","MENU","منو"
 "SYS_05BTN_MNU_010","Drunken Deception","فریب مستی"
 "SYS_05BTN_MNU_011","Settings","تنظیمات"
@@ -81,14 +81,13 @@
 "SYS_05BTN_MNU_030","NEW","جدید"
 "SYS_05BTN_MNU_040","Return to the title screen?
 The current round will not be saved.","برگردیم به صفحه اصلی؟
-این راند ذخیره نمیشه."
+این راند ذخیره نمیشه، حیف"
 "SYS_05BTN_MNU_041","Quit the game?
-The current round will not be saved.","از بازی بیای بیرون؟
-این راند ذخیره نمیشه."
+The current round will not be saved.","میخوای بری بیرون؟ یعنی من برات کامل نبودم؟"
 "SYS_05BTN_MNU_050","???","???"
 "SYS_05BTN_MNU_051","Required Intoxication: {0}","مستی لازم: {0}"
 "SYS_05BTN_CHO_000","Challenge Femme","فم رو به چالش بکش"
-"SYS_05BTN_CHO_010","Continue Exploring","ادامه گشتن"
+"SYS_05BTN_CHO_010","Continue Exploring","بازم بگرد"
 "SYS_05BTN_CHO_020","One Drink, One Chat","یه مشروب، یه گپ"
 "SYS_05BTN_DRK_SOUL_000","Swallow","قورت بده"
 "SYS_05BTN_DRK_SOUL_010","Don't swallow","قورت نده"
@@ -108,10 +107,10 @@ The current round will not be saved.","از بازی بیای بیرون؟
 "SYS_BATTLE_GRASSCHOSEN","Choose","انتخاب کن"
 "SYS_BAR_FEMME","Talk","حرف بزن"
 "SYS_BAR_NOFEMME","Where's Femme?","فم کجاست؟"
-"SYS_BAR_DOOR","It's locked. There's no leaving now.","قفله. دیگه راه خروج نیست."
-"SYS_BAR_TOILET_DOOR","The door to the restroom. It won't open right now.","در دستشویی. فعلا باز نمیشه."
-"SYS_BAR_SEARCHSTART","You sense the presence of souls Femme puked up.","حس میکنی روح هایی که فم بالا آورده یه جایی همین طرفه."
-"SYS_BAR_FAMROOM_DOOR","It's locked.","قفله."
+"SYS_BAR_DOOR","It's locked. There's no leaving now.","قفله. از اینجا بیرون نمیریم."
+"SYS_BAR_TOILET_DOOR","The door to the restroom. It won't open right now.","در دستشویی. الان باز نمیشه، عجله نکن."
+"SYS_BAR_SEARCHSTART","You sense the presence of souls Femme puked up.","حس میکنی روح هایی که فم بالا آورده همین طرفن."
+"SYS_BAR_FAMROOM_DOOR","It's locked.","قفله. بی اجازه که نمیشه."
 "SYS_BAR_FAMROOM_STOOL","Femme is resting in the back room.","فم توی اتاق پشتی داره استراحت میکنه."
 "SYS_BAR_FAMROOM_DOCUMENTS","There are documents about Femme's past.","مدارکی درباره گذشته فم اینجاست."
 "SYS_BAR_FAMROOM_DOCUMENTS_READ","Read","بخون"
@@ -166,12 +165,12 @@ And now, cheers to Hell.","این بازی صحنه هایی از الکل و م
 "SYS_05BTN_SET_085","Normal","عادی"
 "SYS_05BTN_SET_086","Fast","تند"
 "SYS_05BTN_SET_087","MAX","حداکثر"
-"SYS_AUTOSAVE_000","Autosave Complete","سیو خودکار انجام شد"
+"SYS_AUTOSAVE_000","Autosave Complete","سیو شد، خیالت راحت"
 "SYS_SELECT_DIFFICULTY","Difficulty","سختی"
 "SYS_SELECT_DIFFICULTY_01_TITLE","[Straight]","[معمولی]"
 "SYS_SELECT_DIFFICULTY_01_TEXT","Straightforward difficulty.
-Recommended for humans who want to savor Hell's liquor.","درجه سختی سرراست.
-برای آدم هایی که میخوان مزه مشروب جهنم رو بچشن."
+Recommended for humans who want to savor Hell's liquor.","سختی سرراست.
+برای آدم هایی که میخوان مزه مشروب جهنم زیر زبونشون بمونه."
 "SYS_SELECT_DIFFICULTY_02_TITLE","[Strong]","[سخت]"
 "SYS_SELECT_DIFFICULTY_02_TEXT","A stronger dose of difficulty.
 Recommended for humans who want to puke their guts out on Hell's liquor.","یه دوز سفت تر از سختی.
@@ -182,7 +181,7 @@ Each win takes you to the next round. Pay a tip in coins to jump ahead to later 
 
 ● +5 rounds: 400 coins
 ● +10 rounds: 800 coins","۹۹ راند با فم سول بجنگ و جام جهنم رو تا آخرین قطره سر بکش!
-با هر برد میری راند بعدی. با سکه انعام بده تا بپری جلو به راندهای بعدی.
+هر برد یه راند جلوترت میبره. با سکه انعام بده تا بپری جلو به راندهای بعد.
 
 ● +۵ راند: ۴۰۰ سکه
 ● +۱۰ راند: ۸۰۰ سکه"
@@ -234,14 +233,14 @@ until the first match?","صحنه های داستانی تا اولین مساب
 "SYS_05BTN_LNG_150","Українська","فارسی"
 "HELP_000_TITLE","Russian Roulette: Drink to Survive","رولت روسی: بزن تا زنده بمونی"
 "HELP_000_TEXT","Choose your fate from 3 glasses. Get the demon drunk enough to puke up a soul and you win. If you puke, you lose.
-Stake your soul with a toast!","از بین ۳ لیوان سرنوشتت رو انتخاب کن. دیو رو انقدر مست کن که یه روح بالا بیاره تا ببری. اگه خودت بالا بیاری، میبازی.
+Stake your soul with a toast!","از بین ۳ لیوان سرنوشتت رو انتخاب کن. دیو رو انقدر مست کن که یه روح بالا بیاره تا ببری؛ خودت بالا بیاری، باختی.
 روحت رو با یه به سلامتی شرط بذار!"
 "HELP_010_TITLE","Hell's Liquor Combinations","ترکیب های مشروب جهنم"
 "HELP_010_TEXT","Hell's liquor for Russian roulette. The combination also determines your coin reward. Select ""Lock In"" to play with this selection.
 If it's not to your taste, select ""Change.""","مشروب جهنم برای رولت روسی. ترکیبش جایزه سکه هات رو هم تعیین میکنه. «قفلش کن» رو بزن تا با همین انتخاب بازی کنی.
-اگه به ذایقهت نمیخوره، «عوض کن» رو بزن."
+اگه به ذایقهت نخورد، «عوض کن» رو بزن."
 "HELP_020_TITLE","Drunken Deception Cards","کارت های فریب مستی"
-"HELP_020_TEXT","You must meet the Required Intoxication shown on a card to use it. Check its effect and requirement, then use it before choosing a glass. Turn the tables with a little drunken cunning!","برای استفاده از هر کارت باید به مستی لازم نوشته شده روش برسی. اثر و شرطش رو ببین و قبل از انتخاب لیوان استفاده کن. با یه کم زرنگی توی مستی ورق رو برگردون!"
+"HELP_020_TEXT","You must meet the Required Intoxication shown on a card to use it. Check its effect and requirement, then use it before choosing a glass. Turn the tables with a little drunken cunning!","برای استفاده از هر کارت باید به مستی لازم نوشته شده روش برسی. اثر و شرطش رو ببین و قبل از انتخاب لیوان استفاده کن. با یه کم زرنگی و مستی ورق رو برگردون!"
 "HELP_030_TITLE","Coins","سکه ها"
 "HELP_030_TEXT","How many coins you get depends on whether you win or lose and on the liquor combination. Use them to change the liquor or Femme's rule, or to strengthen your soul. Even in Hell, money talks!","تعداد سکه هات به برد یا باختت و ترکیب مشروب بستگی داره. باهاشون میتونی مشروب یا قانون فم رو عوض کنی یا روحت رو قوی تر کنی. حتی توی جهنم هم پول حرف اول رو میزنه!"
 "HELP_040_TITLE","Femme's Deception","فریب فم"
@@ -251,32 +250,32 @@ If it's not to your taste, select ""Change.""","مشروب جهنم برای ر�
 You'll both start your next showdown with +1 intoxication.
 Enjoy a little liquid courage!","با فم یکی بزن و گپ بزن.
 هر دوتون رویارویی بعدی رو با +۱ مستی شروع میکنید.
-از ته لیوان یه کم جرات بزن، حالش رو ببر!"
+یه کم جرات توی لیوانت بگیر، حالش رو ببر!"
 "HELP_060_TITLE","LEVEL","لِوِل"
 "HELP_060_TEXT","The ""Intoxication"" you build up from drinking is your experience! The more you drink, the higher your LEVEL climbs!
 Your liver evolves!!!","«مستی»ای که از مشروب زدن جمع میکنی، همون تجربه ته! هرچی بیشتر بزنی، لِوِلت بالاتر میره!
 کبدت تکامل پیدا میکنه!!!"
-"SYS_STARTUP_000","Pact sealed.","قرار بسته شد."
-"SYS_STARTUP_010","Welcome to Hell.","به جهنم خوش اومدی."
-"SYS_NEWGAME_000","Abandon all despair, ye who enter here.","ای که وارد میشی، هر ناامیدی رو بذار کنار."
-"SYS_CONTINUE_000","I've been waiting for so, so long.","خیلی خیلی وقته منتظرتم."
-"SYS_CONTINUE_010","Who have you been with all this time?","این همه مدت پیش کی بودی؟"
-"SYS_CONTINUE_020","Hell with me beats reality, doesn't it?","جهنم با من از واقعیت بهتره، مگه نه؟"
+"SYS_STARTUP_000","Pact sealed.","پیمان مهر شد."
+"SYS_STARTUP_010","Welcome to Hell.","خوش اومدی به جهنم، عشقم."
+"SYS_NEWGAME_000","Abandon all despair, ye who enter here.","ای که وارد میشی، ناامیدی رو همون دم در جا بذار."
+"SYS_CONTINUE_000","I've been waiting for so, so long.","خیلییی، خیلی وقته منتظرتم."
+"SYS_CONTINUE_010","Who have you been with all this time?","این همه مدت پیش کی بودی؟ راستش رو بگو."
+"SYS_CONTINUE_020","Hell with me beats reality, doesn't it?","جهنم با من از واقعیت بهتره، نه؟"
 "SYS_SETTINGS_000","Settings.","تنظیمات."
 "SYS_SETTINGS_010","You can do whatever you want, okay?","هر کاری دلت میخواد بکن، باشه؟"
-"SYS_SETTINGS_020","Just the way you like it.","دقیقا همون طور که دوست داری."
-"SYS_SETTINGS_030","So, what do you want to fiddle with?","خب، دلت میخواد چیو دستکاری کنی؟"
+"SYS_SETTINGS_020","Just the way you like it.","دقیقا همون جور که دلت میخواد."
+"SYS_SETTINGS_030","So, what do you want to fiddle with?","خب، دلت میخواد چیو ور بزنی؟"
 "SYS_SETTINGS_000_TEXT","Settings.","تنظیمات."
 "SYS_SETTINGS_010_TEXT","You can do whatever you want, okay?","هر کاری دلت میخواد بکن، باشه؟"
-"SYS_SETTINGS_020_TEXT","Just the way you like it.","دقیقا همون طور که دوست داری."
-"SYS_SETTINGS_030_TEXT","So, what do you want to fiddle with?","خب، دلت میخواد چیو دستکاری کنی؟"
+"SYS_SETTINGS_020_TEXT","Just the way you like it.","دقیقا همون جور که دلت میخواد."
+"SYS_SETTINGS_030_TEXT","So, what do you want to fiddle with?","خب، دلت میخواد چیو ور بزنی؟"
 "SYS_EXIT_000","Am I not enough for you...?","من برات کافی نیستم...؟"
 "SYS_EXIT_010","You'll come out and play with me again some night, won't you...?","یه شب دوباره میای با من بازی کنی، نه...؟"
 "SYS_EXIT_020","I'll be waiting for you in Hell...","توی جهنم منتظرتم..."
 "SYS_POSE_000","Hm? What is it?","هوم؟ چی شده؟"
 "SYS_POSE_010","What's wrong?","چیشده؟"
 "SYS_POSE_020","Okay. I'll wait for you.","باشه. منتظرت میمونم."
-"SYS_POSE_030","A little break, then.","پس یه کم استراحت."
+"SYS_POSE_030","A little break, then.","باشه، یه کم استراحت."
 "SYS_POSE_040","Lost in thought?","توی فکری؟"
 "SYS_COPYRIGHT","©Alliance Arts Inc.","©Alliance Arts Inc."
 "SYS_WINDOW_TITLE_010","Drunken Goddess Reflux","الهه مست"
@@ -291,7 +290,7 @@ The first time is to exist, but the second time is to live.","آدم ها دو �
 Hee hee. Then the second time can wait, right?","واقعیت خیلی دردناکه؟ زندگی خیلی سخته؟
 هی هی. پس بار دوم میتونه صبر کنه، نه؟"
 "EPILOGUE_000_020","Cheers, Darling!","به سلامتی، عشقم!"
-"EPILOGUE_010_000","Getting to say cheers with you makes me so happy, Darling.","اینکه با تو میتونم به سلامتی بگم خیلی خوشحالم میکنه، عسلم."
+"EPILOGUE_010_000","Getting to say cheers with you makes me so happy, Darling.","اینکه با تو به سلامتی بگم خیلی خوشحالم میکنه، عسلم."
 "EPILOGUE_010_010","Thank you for existing.","مرسی که هستی."
 "SYS_00KEY_01_00","Silver Key","کلید نقره ای"
 "SYS_00KEY_01_01","Key of Sin. Opens and closes Hell.","کلید گناه. جهنم رو باز و بسته میکنه."
@@ -368,7 +367,7 @@ That is the pain they carry.
 You should understand. You are one of them.","روح هایی که به این بار میان دنبال رهایی از واقعیتن.
 درد، گرسنگی، فقر، حسادت، کشمکش، بی حوصلگی.
 یه پوچی که پر نمیشه. فقط با مشروب بی حس میشه.
-این همون دردیست که با خودشون دارن.
+این همون دردی که با خودشون میکشن.
 
 باید بفهمی. تو هم یکیشونی."
 "SYS_MEMO_080_TITLE","Hell","جهنم"
@@ -435,14 +434,14 @@ From now on, the Lustful Soul will appear during exploration unless you reset yo
 از این به بعد، تا وقتی سیوت رو ریست نکردی، روح شهوت موقع گشتن ظاهر میشه."
 "TROPHY_01_NAME","First Toast","اولین به سلامتی"
 "TROPHY_01_TEXT","I took your first time, Darling.","عشقم، اولین بارت رو من گرفتم."
-"TROPHY_02_NAME","Pukey","بالا آوردم"
+"TROPHY_02_NAME","Pukey","بده بالا"
 "TROPHY_02_TEXT","Bleeeurgh...","بغغغ..."
 "TROPHY_03_NAME","Drunken Deception","فریب مستی"
-"TROPHY_03_TEXT","I'll allow any kind of play.","هر نوع بازی رو قبول دارم."
+"TROPHY_03_TEXT","I'll allow any kind of play.","هر مدل بازی ای رو قبول دارم."
 "TROPHY_04_NAME","Water","آب"
 "TROPHY_04_TEXT","There's nothing written on it!
 Darling, this one's a dud!","روش هیچی ننوشته!
-جیگرم، این یکی بیخوده!"
+جیگرم، این یکی پوکه!"
 "TROPHY_05_NAME","PERDITION","هلاک ابدی"
 "TROPHY_05_TEXT","Now we're together forever, aren't we?","حالا برای همیشه با همیم، مگه نه؟"
 "TROPHY_06_NAME","LUSSURIA","لوسوریا"
@@ -454,7 +453,7 @@ Darling, this one's a dud!","روش هیچی ننوشته!
 "TROPHY_09_NAME","DARLING DIED","عزیزم مرد"
 "TROPHY_09_TEXT","...D-did I make you drink too much...?","...ن-نکنه زیادی بهت مشروب دادم...؟"
 "TROPHY_10_NAME","SELF-POLLUTION","خودآلودگی"
-"TROPHY_10_TEXT","Going off all by yourself is kinda lame, you know?","تنهایی کار خودت رو راه انداختن یه کم بی حاله، میدونی؟"
+"TROPHY_10_TEXT","Going off all by yourself is kinda lame, you know?","تنهایی تمومش کردن یه کم بی مزه ست، میدونی؟"
 "TROPHY_11_NAME","PANDORA'S BOX","جعبه پاندورا"
 "TROPHY_11_TEXT","Just die and forget all about it.","فقط بمیر و همه چیو فراموش کن."
 "TROPHY_12_NAME","BEHOLD, HELL IS WITHIN YOU","ببین، جهنم توی خودته"
@@ -514,12 +513,12 @@ Seals the demon and opens the Goddess.","کلید مادر.
 Was this thing always here?","ها؟
 این از اول اینجا بود؟"
 "TROPHY_33_NAME","COCYTUS","کوکیتوس"
-"TROPHY_33_TEXT","Puke it all out.","همه شو بالا بیار."
+"TROPHY_33_TEXT","Puke it all out.","همشو بده بالا."
 "TROPHY_34_NAME","DELIRIUM","هذیان"
 "TROPHY_34_TEXT","This is where the real Hell begins, you know?","اینجا دیگه جهنم واقعی شروع میشه، میدونی؟"
 "TROPHY_35_NAME","Flat Broke","بی پول"
 "TROPHY_35_TEXT","It's sad, but...
-even in Hell, money talks.","غمگین کننده ست، ولی...
+even in Hell, money talks.","غم انگیزه، ولی...
 حتی توی جهنم هم پول حرف اول رو میزنه."
 "SOULS_SPECIAL_SILVER01_000","Silver Soul","روح نقره ای"
 "SOULS_SPECIAL_SILVER01_010","I am a part of you. A fragment of a sin you forgot.
@@ -899,14 +898,14 @@ Let my soul swallow you whole...","روح احمق، که خودت رو انکا
 That bunny...","عشقم، تا حالا توی پاندیمونیوم خرگوش دیدی؟
 همون خرگوشه..."
 "BAR_TALK_PHASE000_000_010","What on earth is it, anyway?","اصلا چیه آخه؟"
-"BAR_TALK_PHASE000_010_000","These moments, sharing a toast with you... they make me happy.","این لحظه ها، به سلامتی گفتن با تو... خوشحالم میکنه."
+"BAR_TALK_PHASE000_010_000","These moments, sharing a toast with you... they make me happy.","این لحظه ها، با تو به سلامتی گفتن... خوشحالم میکنه."
 "BAR_TALK_PHASE000_010_010","I don't say that to just anyone, you know.
 I'm not some cheap demon.","این حرف رو به هر کسی نمیزنم، میدونی.
 من یه دیو ارزون قیمت نیستم."
 "BAR_TALK_PHASE000_020_000","Darling. Darling. Darling.","عشقم. عسلم. جیگرم."
 "BAR_TALK_PHASE000_020_010","Ehehe! I just felt like saying your name.
 I looove you.","هه هه! فقط دلم خواست اسمت رو بگم.
-خیلی خیلی دوستت دارم."
+خیلیی دوستت دارم."
 "BAR_TALK_PHASE000_030_000","Toasting is funny, isn't it? You can drink perfectly well on your own.","به سلامتی گفتن عجیبه، نه؟ آدم میتونه تنهایی هم خیلی راحت مشروب بزنه."
 "BAR_TALK_PHASE000_030_010","But just clinking our glasses together makes the moment taste even sweeter.","ولی همین به هم زدن لیوان ها لحظه رو شیرین تر میکنه."
 "BAR_TALK_PHASE000_040_000","Are there any drinks you don't like, Darling?","مشروبی هست که دوست نداشته باشی، عسلم؟"
@@ -975,7 +974,7 @@ You want to stay with me, right?","پس قبل از اینکه بخوای هم �
 is looking for relief from the pain of reality.","هر روحی که به پاندیمونیوم میاد
 دنبال رهایی از درد واقعیته."
 "BAR_TALK_PHASE010_000_010","Your soul is so beautiful, Darling.
-Reality really is an unfair place, isn't it?","روحت خیلی قشنگه، عزیزم.
+Reality really is an unfair place, isn't it?","روحت خیلی قشنگه، عشقم.
 واقعیت واقعا جای ناعادلانه ایه، نه؟"
 "BAR_TALK_PHASE010_010_000","They asked me to save them. I only reached out because they wanted me to.
 But everyone speaks so badly of liquor.","خودشون ازم خواستن نجاتشون بدم. فقط چون میخواستن دست دراز کردم.
@@ -1001,7 +1000,7 @@ Don't you think?","«توی جهنم عزیز من بودن بهتر از خدم
 "BAR_TALK_PHASE010_070_010","They'd be happier raising a glass
 than praying to a god.","خوشحال ترن لیوان بالا بگیرن
 تا به یه خدا دعا کنن."
-"BAR_TALK_PHASE010_080_000","You always look like you're really enjoying your drink, Darling.","همیشه انگار واقعا از مشروبت لذت میبری، جیگرم."
+"BAR_TALK_PHASE010_080_000","You always look like you're really enjoying your drink, Darling.","همیشه انگار از مشروبت کیف میکنی، جیگرم."
 "BAR_TALK_PHASE010_080_010","Hee hee! That makes me happy.
 I wanted to prove that even a demon could save someone.","هی هی! این خوشحالم میکنه.
 میخواستم ثابت کنم حتی یه دیو هم میتونه یکی رو نجات بده."
@@ -1178,36 +1177,36 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BAR_TALK_CHALLENGE_103_000","Why do people raise their glasses so high when they toast, Darling?","چرا آدم ها وقت به سلامتی گفتن لیوانشون رو انقدر بالا میبرن، جیگرم؟"
 "BAR_TALK_CHALLENGE_103_010","Oh, I know! They're showing off to Heaven! Higher, higher!","اوه، میدونم! دارن به بهشت پز میدن! بالاتر، بالاتر!"
 "BATTLE_BOTTLE_PHASE000_000","Russian roulette, with Hell's liquor.","رولت روسی، با مشروب جهنم."
-"BATTLE_BOTTLE_PHASE000_010","Darling, not a fan of this sort of thing?","جیگرم، اهل این جور چیزها نیستی؟"
-"BATTLE_BOTTLE_PHASE000_020","So, which one do you want to finish you off?","خب، کدومش رو میخوای کارت رو تموم کنه؟"
+"BATTLE_BOTTLE_PHASE000_010","Darling, not a fan of this sort of thing?","جیگرم، اهل این جور بازیا نیستی؟"
+"BATTLE_BOTTLE_PHASE000_020","So, which one do you want to finish you off?","خب، کدومش رو میخوای تمومت کنه؟"
 "BATTLE_BOTTLE_PHASE000_030","Think you'll like it?","فکر میکنی خوشت میاد؟"
-"BATTLE_BOTTLE_PHASE000_040","How about a combo like this?","یه ترکیب این طوری چطوره؟"
+"BATTLE_BOTTLE_PHASE000_040","How about a combo like this?","یه ترکیبی این شکلی چطوره؟"
 "BATTLE_BOTTLE_PHASE000_100","Come on, let's play till we die!","بیا دیگه، تا مرگ بازی کنیم!"
 "BATTLE_BOTTLE_PHASE000_110","Which one's to your taste, Darling?","کدومش به ذایقهت میخوره، عسلم؟"
-"BATTLE_BOTTLE_PHASE000_120","I want you to savor even more of Hell.","دلم میخواد جهنم رو بیشتر مزه مزه کنی."
+"BATTLE_BOTTLE_PHASE000_120","I want you to savor even more of Hell.","دلم میخواد بیشتر مزه جهنم زیر زبونت بمونه."
 "BATTLE_BOTTLE_PHASE000_130","Are you getting enough of my love?","از عشقم سیر نمیشی؟"
-"BATTLE_BOTTLE_PHASE000_140","Hee hee. Let's get even wilder!","هی هی. بیا دیگه وحشی تر شیم!"
+"BATTLE_BOTTLE_PHASE000_140","Hee hee. Let's get even wilder!","هی هی. بیا وحشی تر شیم!"
 "BATTLE_BOTTLE_PHASE000_200","This time, you'll die for me, won't you?","این بار برای من میمیری، نه؟"
 "BATTLE_BOTTLE_PHASE000_210","Take all my love, okay?","همه عشقم رو بگیر، باشه؟"
 "BATTLE_BOTTLE_PHASE000_220","This time, I'll finish you off.","این بار خودم تمومت میکنم."
 "BATTLE_BOTTLE_PHASE000_230","Drink up all my love, okay?","همه عشقم رو سر بکش، باشه؟"
-"BATTLE_BOTTLE_PHASE000_240","Shall we keep toasting together forever?","تا ابد با هم به سلامتی بگیم؟"
+"BATTLE_BOTTLE_PHASE000_240","Shall we keep toasting together forever?","بیا تا ابد با هم به سلامتی بگیم؟"
 "BATTLE_BOTTLE_PHASE000_400","Rim de Lacent!","ریم دولاسنت!"
-"BATTLE_BOTTLE_PHASE000_410","Bleeeurgh! A toast to the death!","بغغغ! یه به سلامتی تا دم مرگ!"
+"BATTLE_BOTTLE_PHASE000_410","Bleeeurgh! A toast to the death!","بغغغ! یه به سلامتی تا مرگ!"
 "BATTLE_BOTTLE_PHASE000_420","They're all to die for!","همه شون حرف ندارن!"
 "BATTLE_BOTTLE_PHASE000_430","Which one's the winner?","کدومش برنده ست؟"
 "BATTLE_BOTTLE_PHASE000_440","Let's say cheers!","بیا به سلامتی بگیم!"
-"BATTLE_BOTTLE_PHASE000_450","Pick your favorite Hell!","جهنم مورد علاقهت رو انتخاب کن!"
-"BATTLE_BOTTLE_PHASE000_460","Be brave! Let's go out with a bang!","شجاع باش! با یه انفجار بریم بیرون!"
+"BATTLE_BOTTLE_PHASE000_450","Pick your favorite Hell!","جهنم دلخواهت رو انتخاب کن!"
+"BATTLE_BOTTLE_PHASE000_460","Be brave! Let's go out with a bang!","جسور باش! با یه ترکوندن تمومش کنیم!"
 "BATTLE_BOTTLE_PHASE000_470","Go on, drink up.","بیا دیگه، سر بکش."
 "BATTLE_BOTTLE_PHASE000_480","Ta-daaa!","تا-دااا!"
 "BATTLE_BOTTLE_PHASE000_490","Ready to get drunk?","آماده ای که خراب شی؟"
 "BATTLE_BOTTLE_PHASE010_000","Let Hell's liquor make you feel good enough to die, okay?","بذار مشروب جهنم انقدر حالت رو خوب کنه که بمیری، باشه؟"
 "BATTLE_BOTTLE_PHASE010_010","You like a thrill, don't you?","هیجان رو دوست داری، نه؟"
-"BATTLE_BOTTLE_PHASE010_020","I want to do it with this one, Darling.","میخوام با این یکی انجامش بدم، عشقم."
+"BATTLE_BOTTLE_PHASE010_020","I want to do it with this one, Darling.","دلم میخواد با این یکی انجامش بدم، عشقم."
 "BATTLE_BOTTLE_PHASE020_000","Hmm, which one shall I pick?","هوم، کدومش رو بردارم؟"
 "BATTLE_BOTTLE_PHASE020_010","Ooh, feeling tingly? Heart racing?","اوه، تنت مور مور شد؟ قلبت تند میزنه؟"
-"BATTLE_BOTTLE_PHASE020_020","Hee hee. I saved this one just for you.","هی هی. این یکی رو مخصوصا برات نگه داشتم."
+"BATTLE_BOTTLE_PHASE020_020","Hee hee. I saved this one just for you.","هی هی. این یکی رو مخصوص خودت نگه داشتم."
 "BATTLE_BOTTLE_PHASE020_030","Sometimes you just have to feel it!","بعضی وقتا باید فقط حسش کنی!"
 "BATTLE_BOTTLE_PHASE030_000","Samba, rumba, Rio de Janeiro!","سامبا، رومبا، ریو دو ژانیرو!"
 "BATTLE_BOTTLE_PHASE030_010","Drink, drink, drink, driiink!","بزن، بزن، بزن، بزززن!"
@@ -1219,19 +1218,19 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_BOTTLE_PHASE040_030","Russian roulette.","رولت روسی."
 "BATTLE_BOTTLE_PHASE040_040","Hurry, hurry, hurry.","زود، زود، زود."
 "BATTLE_BOTTLE_PHASE040_100","More! More! More Hell for you!","بیشتر! بیشتر! جهنم بیشتر برات!"
-"BATTLE_BOTTLE_PHASE040_110","What you need is Hell, Darling.","چیزی که لازم داری جهنمه، عزیزم."
+"BATTLE_BOTTLE_PHASE040_110","What you need is Hell, Darling.","چیزی که لازم داری جهنمه، عشقم."
 "BATTLE_BOTTLE_PHASE040_120","It'll be okay. I promise, it'll be okay.","درست میشه. قول میدم، درست میشه."
 "BATTLE_BOTTLE_PHASE040_130","I'll make you forget reality.","واقعیت رو از یادت میبرم."
 "BATTLE_BOTTLE_PHASE040_140","Let's be happy, okay?","بیا خوشحال باشیم، باشه؟"
 "BATTLE_B-CANCEL_PHASE000_000","Hee hee.","هی هی."
-"BATTLE_B-CANCEL_PHASE000_010","Fine by me.","برای من اشکالی نداره."
+"BATTLE_B-CANCEL_PHASE000_010","Fine by me.","من که مشکلی ندارم."
 "BATTLE_B-CANCEL_PHASE000_020","This one?","این یکی؟"
 "BATTLE_B-CANCEL_PHASE000_030","Well?","خب؟"
-"BATTLE_B-CANCEL_PHASE020_000","Okie-dokie.","باشه."
+"BATTLE_B-CANCEL_PHASE020_000","Okie-dokie.","اوکی اوکی."
 "BATTLE_B-CANCEL_PHASE020_010","Oh?","اوه؟"
 "BATTLE_B-CANCEL_PHASE020_020","Running away?","فرار میکنی؟"
 "BATTLE_B-CANCEL_PHASE020_030","Come on, let's drink already!","بیا دیگه، یکی بزنیم!"
-"BATTLE_B-CANCEL_PHASE040_000","You little wimp.","تو ترسوی کوچولو."
+"BATTLE_B-CANCEL_PHASE040_000","You little wimp.","ترسوی کوچولو."
 "BATTLE_B-CANCEL_PHASE040_010","You can't change fate.","سرنوشت رو نمیتونی عوض کنی."
 "BATTLE_B-CANCEL_PHASE040_020","You're mine, Darling.","تو مال منی، عشقم."
 "BATTLE_B-CANCEL_PHASE040_030","Heh heh heh heh.","هه هه هه هه."
@@ -1239,29 +1238,29 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_B-CANCEL_PHASE040_050","Whatever you pick, you're still in Hell.","هر چی انتخاب کنی، بازم توی جهنمی."
 "BATTLE_B-CONFIRM_PHASE000_000","Hee hee.","هی هی."
 "BATTLE_B-CONFIRM_PHASE000_010","Let's have some fun.","بیا یه کم خوش بگذرونیم."
-"BATTLE_B-CONFIRM_PHASE000_020","Nice!","خوب شد!"
+"BATTLE_B-CONFIRM_PHASE000_020","Nice!","ایول!"
 "BATTLE_B-CONFIRM_PHASE000_030","Okay!","باشه!"
-"BATTLE_B-CONFIRM_PHASE020_000","All right!","خب دیگه!"
+"BATTLE_B-CONFIRM_PHASE020_000","All right!","حله!"
 "BATTLE_B-CONFIRM_PHASE020_010","Here we go!","بریم که!"
 "BATTLE_B-CONFIRM_PHASE020_020","Let's drink!","بیا یکی بزنیم!"
 "BATTLE_B-CONFIRM_PHASE020_030","Yay!","هوورا!"
 "BATTLE_B-CONFIRM_PHASE040_000","Let's drown together.","بیا با هم غرق شیم."
 "BATTLE_B-CONFIRM_PHASE040_010","Got it.","فهمیدم."
-"BATTLE_B-CONFIRM_PHASE040_020","It's your choice, Darling.","انتخاب با خودته، عزیزم."
+"BATTLE_B-CONFIRM_PHASE040_020","It's your choice, Darling.","انتخاب با خودته، عشقم."
 "BATTLE_B-CONFIRM_PHASE040_030","Done deal.","قرارمون شد."
 "BATTLE_B-CONFIRM_PHASE040_040","No regrets?","پشیمونی نداری؟"
 "BATTLE_B-CONFIRM_PHASE040_050","Here's to a tasty Hell.","به سلامتی یه جهنم خوشمزه."
 "BATTLE_B-CHOICE_PHASE000_000","Hee hee, the first drink of the round.","هی هی، اولین مشروب راند."
 "BATTLE_B-CHOICE_PHASE000_010","Go on, Darling, you can pick first.","بیا جیگرم، اول تو انتخاب کن."
 "BATTLE_B-CHOICE_PHASE000_020","Choose, Darling.","انتخاب کن، عشقم."
-"BATTLE_B-CHOICE_PHASE000_030","Let's make it an exciting night.","بیا یه شب هیجان انگیز بسازیم."
+"BATTLE_B-CHOICE_PHASE000_030","Let's make it an exciting night.","بیا امشب رو یه شب هیجانی کنیم."
 "BATTLE_B-CHOICE_PHASE000_040","Let's make each other feel good, okay?","بیا حال همدیگه رو خوب کنیم، باشه؟"
 "BATTLE_B-CHOICE_PHASE000_050","Demons respect free will, you know.","دیوها به اختیار آدم ها احترام میذارن، میدونی."
 "BATTLE_CHEERS_PHASE000_000","Cheers.","به سلامتی."
 "BATTLE_CHEERS_PHASE000_010","To love and fate.","به عشق و سرنوشت."
 "BATTLE_CHEERS_PHASE000_020","To you and me, Darling.","به تو و من، جیگرم."
 "BATTLE_CHEERS_PHASE000_030","Get me good and drunk, okay?","من رو حسابی مست کن، باشه؟"
-"BATTLE_CHEERS_PHASE000_040","Drink, or die.","بده بالا یا بمیر"
+"BATTLE_CHEERS_PHASE000_040","Drink, or die.","بزن یا بمیر"
 "BATTLE_CHEERS_PHASE020_000","Cheeers!","به سلامتییی!"
 "BATTLE_CHEERS_PHASE020_010","My heart's racing!","قلبم تند میزنه!"
 "BATTLE_CHEERS_PHASE020_020","To love and fate!","به عشق و سرنوشت!"
@@ -1271,13 +1270,13 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_CHEERS_PHASE040_000","Let's driiink!","بیا بزززنیم!"
 "BATTLE_CHEERS_PHASE040_010","My heart's racing!","قلبم تند میزنه!"
 "BATTLE_CHEERS_PHASE040_020","To love and fate!","به عشق و سرنوشت!"
-"BATTLE_CHEERS_PHASE040_030","To your death, Darling!","به مرگت، عزیزم!"
+"BATTLE_CHEERS_PHASE040_030","To your death, Darling!","به مرگت، جیگرم!"
 "BATTLE_CHEERS_PHASE040_040","Ahahaha!","آهههه!"
 "BATTLE_CHEERS_PHASE040_050","To our eternity!","به ابدیت ما!"
 "BATTLE_CHEERS_PHASE999_000","To your happiness, Darling.","به خوشبختی تو، عشقم."
 "BATTLE_D-LOW_PHASE000_000","Hmm?","هوم؟"
 "BATTLE_D-LOW_PHASE000_010","Hmm.","هوم."
-"BATTLE_D-LOW_PHASE000_020","Meh.","بیخود."
+"BATTLE_D-LOW_PHASE000_020","Meh.","مفت نمیارزه."
 "BATTLE_D-LOW_PHASE000_030","Aww.","اوه."
 "BATTLE_D-LOW_PHASE040_000","Huh?","ها؟"
 "BATTLE_D-LOW_PHASE040_010","Mm?","مم؟"
@@ -1286,7 +1285,7 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_D-HIGH_PHASE000_000","Mmm!","ممم!"
 "BATTLE_D-HIGH_PHASE000_010","That hits the spot!","این چسبید!"
 "BATTLE_D-HIGH_PHASE000_020","Ooh, that burns so good!","اوه، قشنگ میسوزه!"
-"BATTLE_D-HIGH_PHASE000_030","That's the stuff!","این همون چیزیه که میخواستم!"
+"BATTLE_D-HIGH_PHASE000_030","That's the stuff!","دقیقا همین رو میخواستم!"
 "BATTLE_D-HIGH_PHASE000_040","I'm getting all worked up!","دارم داغ میکنم!"
 "BATTLE_D-HIGH_PHASE040_000","Viva liquor!","زنده باد مشروب!"
 "BATTLE_D-HIGH_PHASE040_010","Ahaha!","آههه!"
@@ -1295,19 +1294,19 @@ I only know where to find your liver.","ولی قلبت اصلا کجاست؟
 "BATTLE_D-HIGH_PHASE040_040","It's kicking in!","داره مستم میکنه!"
 "BATTLE_D-HIGH_PHASE040_050","My soul's quivering!","روحم داره میلرزه!"
 "BATTLE_D-TRICK_PHASE000_000","Hee hee. Did the drink give you an idea?","هی هی. مشروب یه فکری به سرت زد؟"
-"BATTLE_D-TRICK_PHASE000_010","I'll let you play any way you like.","میذارم هر جور دوست داری بازی کنی."
+"BATTLE_D-TRICK_PHASE000_010","I'll let you play any way you like.","میذارم هر جور دلت خواست بازی کنی."
 "BATTLE_D-TRICK_PHASE000_020","Feel free to blame it on the drink.","راحت بندازش گردن مشروب."
 "BATTLE_D-TRICK_PHASE000_030","I'll take it all. Every last bit.","همه ش رو قبول میکنم. تا آخرین ذره."
 "BATTLE_D-TRICK_PHASE020_000","Do whatever you like, Darling!","هر کاری دلت میخواد بکن، عسلم!"
 "BATTLE_D-TRICK_PHASE020_010","Hit me with all you got, Darling!","با هر چی داری بزن بهم، جیگرم!"
 "BATTLE_D-TRICK_PHASE020_020","Go, go, let's go!","برو، برو، بریم!"
-"BATTLE_D-TRICK_PHASE020_030","I just looove being bad.","من عاشق بد بودنم!"
+"BATTLE_D-TRICK_PHASE020_030","I just looove being bad.","من عاااشق بد بودنام!"
 "BATTLE_D-TRICK_PHASE040_000","Hee hee. Ahahaha.","هی هی. آهههه."
 "BATTLE_D-TRICK_PHASE040_010","You can't fight fate.","با سرنوشت نمیتونی بجنگی."
 "BATTLE_D-TRICK_PHASE040_020","I'll forgive any sin.","هر گناهی رو میبخشم."
 "BATTLE_D-TRICK_PHASE040_030","Demons accept every soul, you know.","دیوها هر روحی رو قبول میکنن، میدونی."
 "BATTLE_F-TRICK_FIRST_000","Ehehe. Why don't we make the game a bit more fun,
-so you don't get bored?","هه هه. چرا بازی رو یه کم بامزه تر نکنیم
+so you don't get bored?","هه هه. چرا بازی رو یه کم باحال تر نکنیم
 که حوصلهت سر نره؟"
 "BATTLE_F-TRICK_DOUBLE_000","You like it strong, don't you?","قویش رو دوست داری، نه؟"
 "BATTLE_F-TRICK_DOUBLE_010","Let's have twice the fun!","بیا دو برابر خوش بگذرونیم!"
@@ -1332,17 +1331,17 @@ so you don't get bored?","هه هه. چرا بازی رو یه کم بامزه �
 "BATTLE_F-TRICK_DECREE_000","I make the rules here!","اینجا قانون رو من میذارم!"
 "BATTLE_F-TRICK_DECREE_010","You haven't had enough to drink, have you?","هنوز به اندازه کافی نزدی، نه؟"
 "BATTLE_F-TRICK_LAST_000","One last toast!","آخرین به سلامتی!"
-"BATTLE_F-TRICK_LAST_010","Savor it as you drink!","موقع سر کشیدن، مزه ش رو بچش!"
+"BATTLE_F-TRICK_LAST_010","Savor it as you drink!","سر بکش و مزه ش رو بچش!"
 "BATTLE_F-TRICK_TRIPLE_000","You like it strong, don't you?!","قویش رو دوست داری، نه؟!"
 "BATTLE_F-TRICK_TRIPLE_010","Let's have three times the fun!","بیا سه برابر خوش بگذرونیم!"
-"BATTLE_F-TRICK_HANGOVER_000","A hangover is the spice of happiness!","مستی نمک زندگیمه"
+"BATTLE_F-TRICK_HANGOVER_000","A hangover is the spice of happiness!","مستی نمک زندگیمه!"
 "BATTLE_F-TRICK_HANGOVER_010","There's no trial you can't overcome!","هیچ سختی ای نیست که نتونی ازش رد شی!"
 "BATTLE_F-TRICK_BLIND_000","Not being able to see makes it so much more thrilling.","ندیدن همه چیز رو خیلی هیجانی تر میکنه."
 "BATTLE_F-TRICK_BLIND_010","Have fun with the blindfold on.","با چشم بسته خوش بگذرون."
-"BATTLE_F-TRICK_BLESS_000","A healthy death to you, Darling.","مرگ سلامت بهت، عزیزم."
+"BATTLE_F-TRICK_BLESS_000","A healthy death to you, Darling.","مرگ سلامت بهت، عشقم."
 "BATTLE_F-TRICK_BLESS_010","A goddess's prayer, just for you.","یه دعای الهه، مخصوص تو."
 "BATTLE_F-TRICK_NG_000","No, no, no. I won't allow that.","نه، نه، نه. اجازه نمیدم."
-"BATTLE_F-TRICK_NG_010","No misbehaving, okay?","بدرفتاری نکن، باشه؟"
+"BATTLE_F-TRICK_NG_010","No misbehaving, okay?","شیطونی نکن، باشه؟"
 "BATTLE_F-TRICK_TAX_000","Betrayal has its price.","خیانت قیمت داره."
 "BATTLE_F-TRICK_TAX_010","Even in Hell, money talks.","حتی توی جهنم هم پول حرف اول رو میزنه."
 "BATTLE_F-TRICK_COMBO_000","I'll show you what a demon can really do!","نشونت میدم یه دیو واقعا چیکار میتونه بکنه!"
@@ -1353,7 +1352,7 @@ so you don't get bored?","هه هه. چرا بازی رو یه کم بامزه �
 "BATTLE_F-TRICK_COMBO_050","The fun's just getting started!","تازه داره خوش میگذره!"
 "BATTLE_F-TRICK_COMBO_060","Don't you dare finish yet!","هنوز حق نداری تموم کنی!"
 "BATTLE_F-TRICK_COMBO_070","I'll make it even rougher!","سخت ترش هم میکنم!"
-"BATTLE_F-TRICK_COMBO_080","Let's make it a night we'll never forget!","بیا یه شبی بسازیم که هیچوقت یادمون نره!"
+"BATTLE_F-TRICK_COMBO_080","Let's make it a night we'll never forget!","بیا یه شب بسازیم که هیچوقت یادمون نره!"
 "BATTLE_F-TRICK_COMBO_090","Let's melt away together!","بیا با هم آب شیم!"
 "BATTLE_WIN_PHASE000_000","Bleeeurgh...","بغغغ..."
 "BATTLE_WIN_PHASE000_010","Uuurgh...","اوووغ..."
@@ -1369,12 +1368,12 @@ so you don't get bored?","هه هه. چرا بازی رو یه کم بامزه �
 "BATTLE_TRICK_CHECK_010","Burns nicely, doesn't it?","قشنگ میسوزه، نه؟"
 "BATTLE_TRICK_CHECK_020","FIRE.","آتش."
 "BATTLE_TRICK_CHECK_030","BOMB!","بمب!"
-"BATTLE_TRICK_TWOHAND_000","Someone's greedy.","یکی طمع کرده."
+"BATTLE_TRICK_TWOHAND_000","Someone's greedy.","یکی طمعش گل کرد."
 "BATTLE_TRICK_TWOHAND_010","Love me with both hands.","با دو دست عاشقم باش."
 "BATTLE_TRICK_TWOHAND_020","Don't hold back...","رودربایستی نکن..."
 "BATTLE_TRICK_TWOHAND_030","Crave more. Lots more.","بیشتر بخواه. خیلی بیشتر."
 "BATTLE_TRICK_COOLDOWN_000","Feeling better now?","حالا بهتر شدی؟"
-"BATTLE_TRICK_COOLDOWN_010","Look how much came out.","ببین چقدرش رو بالا آوردی."
+"BATTLE_TRICK_COOLDOWN_010","Look how much came out.","ببین چقدر بالا آوردی."
 "BATTLE_TRICK_COOLDOWN_020","You've perked right back up.","سرحال شدی."
 "BATTLE_TRICK_COOLDOWN_030","You can go again, can't you?","میتونی دوباره بری، نه؟"
 "BATTLE_TRICK_BREAKTHROUGH_000","I like it rough.","خشنش رو دوست دارم."
@@ -1482,7 +1481,7 @@ it ends here, do you?","ولی واقعا فکر نمیکنی
 "EVE_010_050","This will go on and on, Darling...
 Forever... until you die...","این باز و باز ادامه پیدا میکنه، جیگرم...
 تا ابد... تا وقتی بمیری..."
-"EVE_010_060","So next time, let's make it a thrilling round, okay?","پس دفعه بعد، بیا یه راند هیجان انگیز بسازیم، باشه؟"
+"EVE_010_060","So next time, let's make it a thrilling round, okay?","پس دفعه بعد، یه راند هیجانی تر بریم، باشه؟"
 "EVE_010_070","When you want more, come talk to me.","وقتی بیشتر خواستی، بیا با من حرف بزن."
 "EVE_END01_000","Heehee... Hahaha!
 Let go! Go on, let go!","هیهی... ههههه!
@@ -1568,7 +1567,7 @@ Anything to leave you completely satisfied.","میتونم یه کم خودم ر
 هر کاری که کامل راضیت کنه."
 "EVE_040_030","After all, you only get one last night.
 So we'd better make it a thrilling one.","مگه نه، آدم فقط یه شب آخر داره.
-پس بهتره هیجان انگیزش کنیم."
+پس بهتره باحالش کنیم."
 "EVE_050_000","So you found the Golden Key too...","پس کلید طلایی رو هم پیدا کردی..."
 "EVE_050_010","Darling, is a key something that unlocks your fate?
 Or perhaps something that seals it away?","جیگرم، کلید چیزی که سرنوشتت رو باز میکنه؟
@@ -1644,8 +1643,8 @@ I think you'd be happier with me, y'know?","فقط این که واقعیت از
 فکر کنم با من خوشحال تر باشی، میدونی؟"
 "EVE_120_CHOICE_CONTINUE","I want to keep going.","میخوام ادامه بدم."
 "EVE_120_030","Hee hee. You really are my wonderful Darling.
-You won't regret it. This time, Hell's liquor will finish you off for sure.","هی هی. واقعا عزیز فوق العاده منی.
-پشیمون نمیشی. این بار مشروب جهنم حتما کارت رو تموم میکنه."
+You won't regret it. This time, Hell's liquor will finish you off for sure.","هی هی. واقعا عشق فوق العاده منی.
+پشیمون نمیشی. این بار مشروب جهنم حتما کارت رو تموم میکنه..."
 "EVE_120_CHOICE_DOOR","I want to open the door.","میخوام در رو باز کنم."
 "EVE_120_040","Hmm? I see...
 Then go ahead and use this key...","هوم؟ متوجه شدم...
@@ -2267,49 +2266,49 @@ You will be able to bring forth a special key.","حداکثر تعداد کار�
 "SYS_01RUL_PV_01","Adds Spiritum (ABV Level 9) to the menu","اسپیریتوم (درجه الکل ۹) رو به منو اضافه میکنه"
 "SYS_01RUL_01_00","Double","دو برابر"
 "SYS_01RUL_01_01","Coins earned and spent are doubled. The ABV of every drink is doubled.
-Progress toward triggering Femme's Deception is also doubled.","سکه هایی که به دست میاری و خرج میکنی دو برابر میشن. درجه الکل همه مشروب ها هم دو برابر میشه.
-پیشرفت برای فعال شدن فریب فم هم دو برابر میشه."
+Progress toward triggering Femme's Deception is also doubled.","سکه هایی که میگیری و خرج میکنی دو برابر. درجه الکل همه مشروب ها هم دو برابر.
+پیشرفت فریب فم هم دو برابر."
 "SYS_01RUL_02_00","Triple","سه برابر"
 "SYS_01RUL_02_01","Coins earned and spent are tripled. The ABV of every drink is tripled.
-Femme's Deception will trigger next turn.","سکه هایی که به دست میاری و خرج میکنی سه برابر میشن. درجه الکل همه مشروب ها هم سه برابر میشه.
-فریب فم نوبت بعد فعال میشه."
+Femme's Deception will trigger next turn.","سکه هایی که میگیری و خرج میکنی سه برابر. درجه الکل همه مشروب ها هم سه برابر.
+فریب فم همین نوبت بعد فعال میشه."
 "SYS_01RUL_03_00","Water Chaser","آب بعد از مشروب"
 "SYS_01RUL_03_01","""Water"" will be added to the bottle options.
-Its default ABV is -3.","«آب» به گزینه های بطری اضافه میشه.
+Its default ABV is -3.","«آب» هم میره توی گزینه های بطری.
 درجه الکل پیش فرضش منفی ۳ هست."
 "SYS_01RUL_04_00","Hellspirytus","هلاسپیریتوس"
 "SYS_01RUL_04_01","""Hellspirytus"" will be added to the bottle options.
-Its default ABV is 9.","«هلاسپیریتوس» به گزینه های بطری اضافه میشه.
+Its default ABV is 9.","«هلاسپیریتوس» هم میره توی گزینه های بطری.
 درجه الکل پیش فرضش ۹ هست."
 "SYS_01RUL_05_00","Inferno Seven","اینفرنو هفت"
-"SYS_01RUL_05_01","House Special drinks are twice as likely to show up.","احتمال ظاهر شدن مشروب های ویژه بار دو برابر میشه."
+"SYS_01RUL_05_01","House Special drinks are twice as likely to show up.","مشروب های ویژه بار دو برابر بیشتر سر و کله شون پیدا میشه."
 "SYS_01RUL_06_00","Astaquila","آستاتکیلا"
 "SYS_01RUL_06_01","Femme's intoxication is halved, and ""Astaquila"" will be added to the bottle options.
-Its default ABV equals Femme's (now halved) intoxication.","مستی فم نصف میشه، و «آستاتکیلا» به گزینه های بطری اضافه میشه.
-درجه الکل پیش فرضش برابر با مستی فمه (که الان نصف شده)."
+Its default ABV equals Femme's (now halved) intoxication.","مستی فم نصف میشه و «آستاتکیلا» هم میره توی گزینه های بطری.
+درجه الکل پیش فرضش همون مستی فمه (که الان نصف شده)."
 "SYS_01RUL_07_00","Chaos Trick","فریب آشوب"
 "SYS_01RUL_07_01","Every Drunken Deception card in your hand turns into a random one.
-(""Demon's Liver"" and ""Bad Buzz"" are excluded.)","همه کارت های فریب مستی توی دستت تبدیل به یه کارت تصادفی میشن.
-(«جگر دیو» و «حال بد» مستثنی هستن.)"
+(""Demon's Liver"" and ""Bad Buzz"" are excluded.)","همه کارت های فریب مستی توی دستت قاطی میشن و هر کدوم یه کارت تصادفی میشن.
+(«جگر دیو» و «حال بد» حساب نمیشن.)"
 "SYS_01RUL_08_00","Sudden Death","مرگ ناگهانی"
-"SYS_01RUL_08_01","Bottle options will be limited to those with ABV 5 or higher.","گزینه های بطری فقط محدود میشه به مشروب هایی که درجه الکلشون ۵ به بالاست."
+"SYS_01RUL_08_01","Bottle options will be limited to those with ABV 5 or higher.","از گزینه های بطری فقط مشروب های ۵ به بالا میمونن."
 "SYS_01RUL_09_00","Brain Fog","مه مغزی"
-"SYS_01RUL_09_01","The intoxication requirement for Drunken Deception cards increases by 20.","مستی لازم برای کارت های فریب مستی ۲۰ تا زیاد میشه."
+"SYS_01RUL_09_01","The intoxication requirement for Drunken Deception cards increases by 20.","مستی لازم برای کارت های فریب مستی ۲۰ تا میره بالا."
 "SYS_01RUL_11_00","Armageddon","آخرالزمان"
 "SYS_01RUL_11_01","Bottle options will be limited to just ""Water"" and ""Hellspirytus.""
-Their default ABVs are -3 and 9.","گزینه های بطری فقط به «آب» و «هلاسپیریتوس» محدود میشه.
+Their default ABVs are -3 and 9.","گزینه های بطری فقط میشه «آب» و «هلاسپیریتوس».
 درجه الکل پیش فرضشون منفی ۳ و ۹ هست."
 "SYS_01RUL_12_00","Limit","محدودیت"
-"SYS_01RUL_12_01","You will only be able to use one random type of Drunken Deception card this turn.","این نوبت فقط میتونی از یه نوع تصادفی کارت فریب مستی استفاده کنی."
+"SYS_01RUL_12_01","You will only be able to use one random type of Drunken Deception card this turn.","این نوبت فقط یه نوع کارت فریب مستی میتونی استفاده کنی، اونم تصادفی."
 "SYS_01RUL_13_00","Demon's Decree","فرمان دیو"
 "SYS_01RUL_13_01","Femme's Intoxication decreases by the ABV number of the drink she consumes.","مستی فم به اندازه درجه الکل مشروبی که سر میکشه کم میشه."
 "SYS_01RUL_14_00","Last Call","آخرین دور"
 "SYS_01RUL_14_01","Femme can only be defeated by an Overkill (exceeding Max Intoxication by +10).
-If it's not an Overkill, exceeding Max Intoxication will instead reset her Intoxication to Max Intoxication -6.","فم رو فقط با یه زیاده روی حساب (۱۰ واحد بیشتر از حداکثر مستی) میشه شکست داد.
-اگه زیاده روی نباشه، وقتی از حداکثر مستی پرید، مستیش برمیگرده به حداکثر مستی منهای ۶."
+If it's not an Overkill, exceeding Max Intoxication will instead reset her Intoxication to Max Intoxication -6.","فم رو فقط با یه زیاده روی حساب (۱۰ واحد بالاتر از حداکثر مستی) میشه شکست داد.
+اگه زیاده روی نباشه، وقتی از حداکثر میزنه بالا، مستیش برمیگرده رو حداکثر مستی منهای ۶."
 "SYS_01RUL_15_00","Hangover","مستی"
 "SYS_01RUL_15_01","A random card in your hand will turn into a ""Bad Buzz.""
-""Bad Buzz"" increases intoxication gain.","یه کارت تصادفی توی دستت تبدیل به «حال بد» میشه.
+""Bad Buzz"" increases intoxication gain.","یه کارت تصادفی توی دستت میشه «حال بد».
 «حال بد» مستی ای که میگیری رو بیشتر میکنه."
 "SYS_01RUL_16_00","Blind Shuffle","بُر با چشم بسته"
 "SYS_01RUL_16_01","Your usable Drunken Deception cards are turned face down and shuffled.","کارت های قابل استفاده فریب مستی برمیگردن پشت و قاطی میشن."
@@ -2320,7 +2319,7 @@ If it's not an Overkill, exceeding Max Intoxication will instead reset her Intox
 "SYS_01RUL_19_00","Trick Tax","مالیات فریب"
 "SYS_01RUL_19_01","Drunken Deception cards will require coins to use.","استفاده از کارت های فریب مستی سکه میخواد."
 "BAR_F_START000_PHASE000_000","Darling, what a thrilling round that was.
-Let's have lots of fun next time too...","عشقم، چه راند هیجان انگیزی بود.
+Let's have lots of fun next time too...","عشقم، چه راند باحالی بود.
 دفعه بعد هم خیلی خوش بگذرونیم..."
 "BAR_F_START000_PHASE000_010","I lost... But with you, Darling,
 I could probably go again and again... as many times as you want?","باختم... ولی با تو، عسلم،
@@ -2341,8 +2340,8 @@ Let's make it one hell of a night you'll never forget...","باختم. ولی ش
 Hee hee. Another toast begins, that's all...","وقتی مشروب وادارت میکنه بالا بیاری چی میشه؟
 هی هی. فقط یه به سلامتی دیگه شروع میشه، همین..."
 "BAR_F_START000_PHASE000_070","Next time, I promise,
-I'll satisfy you, Darling...","دفعه بعد، قول میدم،
-رضایتت رو جلب کنم، عسلم..."
+I'll satisfy you, Darling...","دفعه بعد قول میدم،
+تا ته راضیت کنم، عسلم..."
 "BAR_F_START000_PHASE000_080","Darling, aren't you about ready to let it all out too?
 It'll be such a relief... everything, soul and all...","جیگرم، تو هم کم کم آماده ای همه شو بالا بیاری؟
 خیلی حالت سبک میشه... همه چی، با روح و همه..."
@@ -2370,8 +2369,8 @@ So hurry up and die too, Darling. Let's fall together.","جهنم از واقع�
 So let's toast again and again in Hell.","لازم نیست زندگی کنی. همین که وجود داری یه ستاره طلایی میگیری.
 پس بیا توی جهنم باز و باز به سلامتی بگیم."
 "BAR_F_NEXTBATTLE_PHASE000_000","Hee hee. So, shall we pick up where we left off?","هی هی. خب، از همون جا که ول کردیم ادامه بدیم؟"
-"BAR_F_NEXTBATTLE_PHASE000_010","Want Hell's liquor to make you feel good enough to die?","میخوای مشروب جهنم حالت رو اونقدر خوب کنه که بمیری؟"
-"BAR_F_NEXTBATTLE_PHASE000_020","Ready to say cheers, Darling?","آماده به سلامتی گفتنی، عسلم؟"
+"BAR_F_NEXTBATTLE_PHASE000_010","Want Hell's liquor to make you feel good enough to die?","دوست داری مشروب جهنم حالت رو اونقدر خوب کنه که بمیری؟"
+"BAR_F_NEXTBATTLE_PHASE000_020","Ready to say cheers, Darling?","آماده ای به سلامتی بگیم، عسلم؟"
 "BAR_F_NEXTBATTLE_PHASE000_030","Bottoms up.","تا تهش!"
 "BAR_F_NEXTBATTLE_PHASE000_040","Drink! Drink! Driiink!","بزن! بزن! بزززن!"
 "BAR_F_NEXTBATTLE_PHASE000_050","To be, or not to be? Oh, to drink, obviously.","بودن یا نبودن؟ اوه، معلومه که باید بزنیم."
@@ -2392,7 +2391,7 @@ All set to puke your guts out on Hell's liquor?","دستشویی رفتی؟ دع
 lots of sinful things together...","باشه. بیا
 کلی کار گناه آلود با هم بکنیم..."
 "BAR_F_NEXTBATTLE_PHASE000_125","Not yet","هنوز نه"
-"BAR_F_NEXTBATTLE_PHASE000_130","Aww... Making me wait? You're so mean...","اوه... منتظرم میذاری؟ چقدر بدجنسی..."
+"BAR_F_NEXTBATTLE_PHASE000_130","Aww... Making me wait? You're so mean...","آخ... منتظرم میذاری؟ چقدر بدجنسی..."
 "BAR_F_NEXTBATTLE_PHASE000_135","Enter the room","برو توی اتاق"
 "BAR_F_NEXTBATTLE_PHASE020_000","Darling... The key to the door is right here...","جیگرم... کلید درست همینجاست..."
 "SYS_02BOT_10_00","Hellmouth","هلماوث"
