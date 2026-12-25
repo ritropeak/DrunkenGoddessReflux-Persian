@@ -1,6 +1,6 @@
 # فونت فارسی و نام بازی — Drunken Goddess Reflux (AppID 4150720)
 
-آپدیت: ۲۵ دسامبر ۲۰۲۶ (نسخهٔ ۱.۰، zzzFA_P)
+آپدیت: ۲۵ دسامبر ۲۰۲۶ (نسخهٔ ۱.۱، zzzFA_P)
 
 ## فونت‌ها
 
@@ -21,9 +21,9 @@
 | فایل | حجم (بایت) | sha256 |
 |---|---:|---|
 | `PersianMod/zzzFA_P.pak` | 919,375 | `5849668287ab37117ace34c727fb5260e761b5542ceaaff0576b075bf7624e16` |
-| `PersianMod/zzzFA_P.utoc` | 2,519 | `a86f525ff20343b68ace2e08f74f606ecbc14850f5148f7bdbfa44e9ec1c3d81` |
-| `PersianMod/zzzFA_P.ucas` | 1,853,170 | `57293071e393f1a9ee13ea64a2442300a385b1a1cd3634f3b0e29902ca3b1499` |
-| `DrunkenGoddessReflux-Persian.zip` | 1,047,870 | `fc82622ea45920b2d6eb5616487aa3f92bd12432759b48c3c4f5c5f6c6243661` |
+| `PersianMod/zzzFA_P.utoc` | 2,519 | `20886b6cca1158d1569314993ff73506e1e2af4049c147470de67906934dfd89` |
+| `PersianMod/zzzFA_P.ucas` | 1,852,968 | `0f647cefc48e917451e7e90ff3eb0b49c8ec084cfb4ed3cac09205b13905f4ad` |
+| `DrunkenGoddessReflux-Persian.zip` | 1,056,154 | `b268760242aa5675dc3006655f47ee64d4d9dd9428862058ebf68104feae7d8b` |
 | `fonts/Vazirmatn-DGR.ttf` | 123,468 | `f726d628f84cc8a58f569290b762f4e18e7038444ecc7b86383b5685410d134c` |
 
 pak: ۸ ورودی (ini + ۷ فونت)، hasy=1، mount ../../../، Path-Hash Index مود عربی دوباره استفاده شد. هر ۷ فونت 123472 بایت و بایت خام‌شان برابر Vazirmatn-DGR.ttf است.
