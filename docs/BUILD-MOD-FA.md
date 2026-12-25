@@ -28,7 +28,7 @@
 python tools/build_fa_package.py --ar-dir ar --ua-dir ua/files --csv translations/fa.csv --out-dir out --font fonts/Vazirmatn-DGR.ttf
 ```
 
-بدون --font همان ۷ فونت مود عربی کپی می‌شوند. اسکریپت خودش assert می‌کند: کد زبان fa، پوشش ۱۴۴۵/۱۴۴۵، دست‌نخورده‌گی ۱۵ ستون دیگر، سالم بودن pak/کانتینر، و ۷/۷ بودن طول و بایت‌های .ufont.
+بدون --font همان ۷ فونت مود عربی کپی می‌شوند. اسکریپت خودش assert می‌کند: کد زبان fa، پوشش ۱۴۴۵/۱۴۴۵، دست‌نخوردگی ۱۵ ستون دیگر، سالم بودن pak/کانتینر، و ۷/۷ بودن طول و بایت‌های .ufont.
 
 ## خروجی‌ها
 
