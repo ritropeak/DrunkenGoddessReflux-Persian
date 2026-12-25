@@ -12,7 +12,7 @@
   - `NotoSerif/NotoSerif-Black.ufont`
   - `Oswald-Medium/Oswald-Medium.ufont`
   - `ShipporiAntiqueB1/ShipporiAntiqueB1-Regular.ufont`
-- **نام بازی:** در `translations/fa.csv` دو کلیاد `SYS_WINDOW_TITLE_010` والهه مست در ستون `fa` شدند «الهه مست». ستون `en` و ستون‌های ۰..۱۴ جداول دست‌نخورده‌اند (در جدول‌ها ستون ۰ برابر `PUKEY GODDESS SHOT TRICK` و ستون‌های دیگر `Drunken Goddess Reflux` است) و تصویر/لوگوی بازی هم دست نخورده. جای دیگری از `fa.csv` نام انگلیسی بازی نمانده است (بررسی شد: ۰ مورد).
+- **نام بازی:** در `translations/fa.csv` دو کلیاد `SYS_WINDOW_TITLE_010` و مشهه مستون در ستون `fa` و ستون‌های ۰..۱۴ جداول دست‌نخورده‌اند (در جدول‌ها ستون ۰ برابر `PUKEY GODDESS SHOT TRICK` و ستون‌های دیگر `Drunken Goddess Reflux` است) و تصویر/لوگوی بازی هم دست نخورده. جای دیگری از `fa.csv` نام انگلیسی بازی نمانده است (بررسی شد: ۰ مورد).
 - **جداول:** ۱۷ جدول نسخهٔ ۱.۰.۰، ۱۴۴۵/۱۴۴۵ کلید ستون ۱۵ فارسی، کد زبان ستون ۱۵ = `fa`، `SYS_05BTN_LNG_150` در هر ۱۶ ستون «فارسی». سه کلید اضافهٔ ۱.۰.۱ در CSV می‌مانند ولی در جدول‌های ۱.۰.۰ نیستند.
 
 ## چرا Vazirmatn-DGR
@@ -51,7 +51,7 @@
 | `DrunkenGoddessReflux-Persian.zip` | 1,047,661 | `036ab0ea282bcbb74ee4cc02a6311211218be29e2d7d50e466c9c4ac65afe481` |
 | `fonts/Vazirmatn-DGR.ttf` | 123,468 | `f726d628f84cc8a58f569290b762f4e18e7038444ecc7b86383b5685410d134c` |
 
-pak حالا ۸ ورودی دارد (ini + ۷ فونت)، `hasy=1`، mount `../../../`، و Path-Hash Index مود عربی (بر اساس همان ۸ ۸ مسیر/ترتیب) دوباره استفاده شد.
+pak حالا ۸ ورودی دارد (ini + ۷ فونت)، `hasy=1`، mount `../../../`، و Path-Hash Index مود عربی (بر اساس همان ۸ مسیر/ترتیب) دوباره استفاده شد.
 
 ### فونت‌های ۷ جایگاه (همه یکسان)
 
