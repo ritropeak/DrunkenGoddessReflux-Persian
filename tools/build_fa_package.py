@@ -10,6 +10,9 @@ Inputs:
   --csv      translations/fa.csv (key,en,fa)
   --out-dir  output folder
   --name     output base name (default zzzFA_P)
+  --font     optional TTF/OTF (e.g. fonts/Vazirmatn-DGR.ttf). When given, all
+             7 font slots are rebuilt as .ufont = uint32le(len) + raw font
+             bytes instead of copying the Arabic mod's fonts.
 
 What it produces (same shape as the Arabic mod, so it loads the same way):
   zzzFA_P.utoc / zzzFA_P.ucas   17 DA_LocalizeTextData_*.uasset, 16 columns,
@@ -53,6 +56,8 @@ def main():
     ap.add_argument('--csv', required=True)
     ap.add_argument('--out-dir', required=True)
     ap.add_argument('--name', default='zzzFA_P')
+    ap.add_argument('--font', default=None,
+                    help='TTF/OTF to wrap into all 7 .ufont slots')
     args = ap.parse_args()
 
     tr = {}
@@ -65,8 +70,20 @@ def main():
     ar = pathlib.Path(args.ar_dir)
     ua = pathlib.Path(args.ua_dir)
     ar_files = pakbuild.read_pak_files((ar / 'zzzAR_P.pak').read_bytes())
-    fonts = sorted((p, d) for p, d in ar_files.items() if p.endswith('.ufont'))
-    assert len(fonts) == 7, len(fonts)
+    ar_fonts = sorted((p, d) for p, d in ar_files.items() if p.endswith('.ufont'))
+    assert len(ar_fonts) == 7, len(ar_fonts)
+    if args.font:
+        font_bytes = pathlib.Path(args.font).read_bytes()
+        magic = font_bytes[:4]
+        assert magic in (b'\x00\x01\x00\x00', b'OTTO', b'true'), magic
+        ufont = struct.pack('<I', len(font_bytes)) + font_bytes
+        fonts = [(p, ufont) for p, _ in ar_fonts]
+        print('font: %s (%d bytes) wrapped as .ufont (%d bytes) x7, sha256 %s' % (
+            args.font, len(font_bytes), len(ufont),
+            hashlib.sha256(font_bytes).hexdigest()))
+    else:
+        fonts = ar_fonts
+        print('fonts: keeping the 7 Arabic-mod .ufont entries')
     ar_ini = ar_files['PUKEY_GODDESS_SHOT_TRICK/Config/DefaultGame.ini']
     ar_pak = (ar / 'zzzAR_P.pak').read_bytes()
     ar_pak_info = pakbuild.parse_pak(ar_pak)
@@ -176,6 +193,13 @@ def main():
     assert len(b2) == 8 and b2['PUKEY_GODDESS_SHOT_TRICK/Config/DefaultGame.ini'] == new_ini_bytes
     for p, d in fonts:
         assert b2[p] == d, p
+        assert struct.unpack_from('<I', d, 0)[0] == len(d) - 4, p
+        assert d[4:8] == b'\x00\x01\x00\x00' or d[4:8] == b'OTTO', p
+    if args.font:
+        for p, d in fonts:
+            assert d[4:] == font_bytes, p
+        print('verified 7/7 ufont headers: uint32le len == %d, raw TTF bytes == %s' % (
+            len(font_bytes), args.font))
     pk = pakbuild.parse_pak((out / (args.name + '.pak')).read_bytes())
     assert pk['hasy'] == 1 and pk['mount'] == '../../../'
     assert (out / (args.name + '.pak')).read_bytes().count(b'CultureName="fa"') >= 1
