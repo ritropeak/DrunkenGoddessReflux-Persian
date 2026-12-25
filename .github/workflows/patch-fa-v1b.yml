@@ -1,8 +1,8 @@
-name: patch-fa-v1
+name: patch-fa-v1b
 on:
   push:
     paths:
-      - .github/workflows/patch-fa-v1.yml
+      - .github/workflows/patch-fa-v1b.yml
 permissions:
   contents: write
 jobs:
@@ -18,8 +18,8 @@ jobs:
           p = Path('translations/fa.csv')
           d = p.read_text(encoding='utf-8')
           pairs = [
-              ('Ø¯Ù„Ø¨Ø±Ù…', 'Ø¹Ø´Ù‚Ù…'),
-              ('Ø¯Ù„ Ù‡Ø§Ù…ÙˆÙ†', 'Ù‚Ù„Ø¨Ø§Ù…ÙˆÙ†'),
+              ('دلبرم', 'عشقم'),
+              ('دل هامون', 'قلبامون'),
           ]
           for a, b in pairs:
               assert d.count(a) == 1, a
@@ -30,6 +30,6 @@ jobs:
           git config user.name 'ritropeak'
           git config user.email 'ritropeak@users.noreply.github.com'
           git add translations/fa.csv
-          git rm .github/workflows/patch-fa-v1.yml
+          git rm .github/workflows/patch-fa-v1b.yml
           git commit -m 'translations: v1.0 wording (عشقم, قلبامون)'
           git push
