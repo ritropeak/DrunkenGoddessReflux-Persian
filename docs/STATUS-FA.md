@@ -1,6 +1,18 @@
 # وضعیت کار — فارسی‌ساز Drunken Goddess Reflux (الهه مست)
 
-آپدیت: ۲۵ دسامبر ۲۰۲۶ (نسخهٔ ۱.۱)
+آپدیت: ۲۶ دسامبر ۲۰۲۶ (نسخهٔ ۱.۴)
+
+## نسخهٔ ۱.۴ (۲۶ دسامبر ۲۰۲۶)
+
+- متن‌های فارسی از فایل `DGR-fa-v1.4-FULL-PACK.json` مالک (۱۴۴۸ کلید) پذیرفته شد؛ ستون `fa` کامل با متن خودش جایگزین شد و ستون `en` دست‌نخورده ماند (۱۴۴۸/۱۴۴۸ کلید منطبق).
+- ۴۸۸ کلید نسبت به ۱.۲ عوض شده؛ ۴۱۱ کلید حالا نیم‌فاصله (ZWNJ) دارد (متن مالک، دست‌نخورده).
+- ۴ کلید تعداد خط متفاوت با `en` دارد: `SYS_ATTENTION_020` (۸ ← ۷ خط)، `SYS_CONTINUE_EVE_SKIP`، `BAR_F_START000_PHASE000_010`، `BAR_F_START010_PHASE000_040` (۲ ← ۱ خط). placeholderها (`{0}` و…) در همهٔ کلیدها برابر `en` است.
+- بازسازی با `tools/patch_fa_text.py`: ۱۴۴۵/۱۴۴۵ کلید در ۱۷ جدول اعمال شد، ستون ۱۵ = fa، ۱۵ ستون دیگر بایت‌به‌بایت دست‌نخورده. سه کلید `SYS_05BTN_SET_ADD_*` در جداول بازی نیست.
+- `zzzFA_P.utoc` ۲٬۵۱۹ بایت `4656397be2daf20705e046b6a0efb4d64d1c7d2e5a68425a55be66bd18f3e1ad`؛ `zzzFA_P.ucas` ۱٬۸۵۵٬۵۳۸ بایت `8ade0c4b6a219339a7deb76071ba38aaf5bd3031b73d1ec0742283ab202edd12`؛ `zzzFA_P.pak` بدون تغییر.
+- `README-FA.txt` به نسخهٔ ۱.۴ به‌روز شد (متن‌ها از مالک).
+- زیپ: `DrunkenGoddessReflux-Persian.zip` — ۱٬۰۵۷٬۳۳۱ بایت (۷ فایل flat)، sha256 `6bda8ce3e573d74e4c77bf402f8361418695ed29cc0cbaacb20175740cd2a731`.
+- ریلیز گیت‌هاب: v1.4 — https://github.com/ritropeak/DrunkenGoddessReflux-Persian/releases/tag/v1.4
+- `translations/fa.csv` ۲۱۶٬۱۹۵ بایت، sha256 `4de106cd4f520cefb98733fb54ef795fb7a70372fafbff1001b089f5224ac356`.
 
 ## انجام شده
 
