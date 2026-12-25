@@ -1,19 +1,19 @@
 # ساخت مود فارسی Drunken Goddess Reflux — الهه مست (AppID 4150720)
 
-آپدیت: ۲۵ دسامبر ۲۰۲۶ (نسخهٔ ۱.۰ — zzzFA_P)
+آپدیت: ۲۵ دسامبر ۲۰۲۶ (نسخهٔ ۱.۱ — zzzFA_P)
 
 ## خروجی نهایی
 
 در `drunken-goddess-reflux/PersianMod/` و `DrunkenGoddessReflux-Persian.zip`:
 
 - `zzzFA_P.pak` (۹۱۹٬۳۷۵ بایت) — DefaultGame.ini + ۷ فونت .ufont از Vazirmatn-DGR.ttf، mount ../../../، pak v11 با Path-Hash Index
-- `zzzFA_P.utoc` (۲٬۵۱۹) و `zzzFA_P.ucas` (۱٬۸۵۳٬۱۷۰) — ۱۷ جدول متن، ستون ۱۵ فارسی، کد زبان fa
+- `zzzFA_P.utoc` (۲٬۵۱۹) و `zzzFA_P.ucas` (۱٬۸۵۲٬۹۶۸) — ۱۷ جدول متن، ستون ۱۵ فارسی، کد زبان fa
 - Install.bat / Uninstall.bat / installer.ps1 / README-FA.txt
-- زیپ: ۱٬۰۴۷٬۸۷۰ بایت، sha256 `fc82622ea45920b2d6eb5616487aa3f92bd12432759b48c3c4f5c5f6c6243661`
+- زیپ: ۱٬۰۵۶٬۱۵۴ بایت، sha256 `b268760242aa5675dc3006655f47ee64d4d9dd9428862058ebf68104feae7d8b`
 
 همه در `PUKEY_GODDESS_SHOT_TRICK\Content\Paks` کپی می‌شوند؛ نام‌ها با zzz شروع می‌شوند تا بعد از فایل اصلی بازی بارگذاری شوند.
 
-## روش ساخت (نسخهٔ ۱.۰)
+## روش ساخت (نسخهٔ ۱.۰، پایه)
 
 1. جداول مبنا همان ۱۷ جدول نسخهٔ ۱.۰.۰ مود عربی (zzzAR_P.*) هستند. ستون ۱۵ از translations/fa.csv؛ کد زبان ستون ۱۵ = fa؛ SYS_05BTN_LNG_150 در هر ۱۶ ستون «فارسی»؛ ستون‌های ۰..۱۴ دست‌نخورده.
 2. کانتینر با قالب IoStore مود اوکراینی (۱۷ چانک + هدر) بازسازی شد.
@@ -30,13 +30,23 @@ python tools/build_fa_package.py --ar-dir ar --ua-dir ua/files --csv translation
 
 بدون --font همان ۷ فونت مود عربی کپی می‌شوند. اسکریپت خودش assert می‌کند: کد زبان fa، پوشش ۱۴۴۵/۱۴۴۵، دست‌نخوردگی ۱۵ ستون دیگر، سالم بودن pak/کانتینر، و ۷/۷ بودن طول و بایت‌های .ufont.
 
+### پچ متن روی بیلد موجود (نسخهٔ ۱.۱ به بعد)
+
+برای پاس‌های ترجمه (مثل پاس «باحال‌تر» ۱.۱) لازم نیست مود عربی/اوکراینی دوباره دانلود شود؛ فقط ستون ۱۵ همان ۱۷ جدول از CSV نو می‌شود:
+
+```
+python tools/patch_fa_text.py --src-dir PersianMod --csv translations/fa.csv --out-dir out
+```
+
+خروجی: `out/zzzFA_P.utoc` و `out/zzzFA_P.ucas`؛ `zzzFA_P.pak` (ini + فونت‌ها) دست نمی‌خورد و همان قبلی کپی می‌شود. اسکریپت assert می‌کند: ۱۴۴۵/۱۴۴۵ کلید، ستون fa برابر CSV، ۱۵ ستون دیگر برابر بیلد مبنا، کد زبان fa، و بازسازی بایت‌به‌بایت یک uasset بدون تغییر. با CSV ۱.۰، همین اسکریپت بایت‌به‌بایت همان utoc/ucas ۱.۰ را می‌دهد.
+
 ## خروجی‌ها
 
 | فایل | حجم (بایت) | sha256 |
 |---|---:|---|
 | zzzFA_P.pak | 919,375 | `5849668287ab37117ace34c727fb5260e761b5542ceaaff0576b075bf7624e16` |
-| zzzFA_P.utoc | 2,519 | `a86f525ff20343b68ace2e08f74f606ecbc14850f5148f7bdbfa44e9ec1c3d81` |
-| zzzFA_P.ucas | 1,853,170 | `57293071e393f1a9ee13ea64a2442300a385b1a1cd3634f3b0e29902ca3b1499` |
+| zzzFA_P.utoc | 2,519 | `20886b6cca1158d1569314993ff73506e1e2af4049c147470de67906934dfd89` |
+| zzzFA_P.ucas | 1,852,968 | `0f647cefc48e917451e7e90ff3eb0b49c8ec084cfb4ed3cac09205b13905f4ad` |
 
 ## تأیید شده / تأیید نشده
 
@@ -51,6 +61,7 @@ python tools/build_fa_package.py --ar-dir ar --ua-dir ua/files --csv translation
 - بستهٔ ۳: zzzFA_P با فونت‌های مود عربی؛ متن‌ها فارسی شدند ولی فونت گلیف فارسی نداشت/خالی بود.
 - بستهٔ ۴: همین ساختار با Vazirmatn-DGR در هر ۷ جایگاه و نام «الهه مست».
 - نسخهٔ ۱.۰: همان ساختار، با دو اصلاح ترجمه (`SOULS_UNIQUE_LUST04_010` «دلبرم» → «عشقم»؛ `BAR_F_NEXTBATTLE_PHASE000_080` «دل هامون» → «قلبامون»)، مستندات تمیز و ریلیز گیت‌هاب.
+- نسخهٔ ۱.۱: پاس «باحال‌تر» (۹۶ کلید در ۱۰ جدول) با `tools/patch_fa_text.py` روی همان کانتینر؛ pak دست‌نخورده؛ ریلیز v1.1.
 
 ## ریسک‌ها
 
