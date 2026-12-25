@@ -77,7 +77,7 @@ def _footer(pi_off, pi, pi_hash):
     return footer
 
 def build_pak(dir_rel, filename, data, mount='../../../'):
-    """dir_rel ends with '/', relative to mount (e.g. 'PUKEY_GODDESS_SHOT_TRICK/Config/')."""
+    """dir_rel ends with '/', relative to mount (e.g. 'PUKEY_GODDESS_SHOT_TRICK/Config/'."""
     if not dir_rel.endswith('/'):
         raise ValueError(dir_rel)
     fsize = len(data)
@@ -102,12 +102,17 @@ def _all_dirs(rel_paths):
             dirs.add('/'.join(parts[:j]) + '/')
     return dirs
 
-def build_pak_multi(files, mount='../../../'):
-    """Build a multi-entry pak (no path hash index, full directory index only).
+def build_pak_multi(files, mount='../../../', path_hash_index=None):
+    """Build a multi-entry pak (full directory index; optional path hash index).
 
     files: list of (rel_path under mount, data bytes); rel_path uses '/' and
     starts at the mount (e.g. 'PUKEY_GODDESS_SHOT_TRICK/Content/.../x.ufont').
     Entries are ordered by path, like UnrealPak output.
+
+    path_hash_index: raw bytes of a path-hash-index blob copied from a pak
+    whose entries are the same paths in the same order (e.g. the Arabic mod
+    pak, reused for our drop-in zzzFA_P.pak). When given, it is written and
+    referenced from the primary index (bHasPathHashIndex=1).
     """
     files = sorted(files, key=lambda kv: kv[0])
     if len({p for p, _ in files}) != len(files):
@@ -141,11 +146,30 @@ def build_pak_multi(files, mount='../../../'):
     di_off = len(body)
     body += di
     di_hash = hashlib.sha1(bytes(di)).digest()
+    ph_off = ph_size = ph_hash = None
+    if path_hash_index is not None:
+        ph = bytes(path_hash_index)
+        cnt = struct.unpack_from('<I', ph, 0)[0]
+        assert cnt == len(entries), (cnt, len(entries))
+        # locations in the template must follow the same entry order
+        for i in range(cnt):
+            h, loc = struct.unpack_from('<QI', ph, 4 + i * 12)
+            assert loc == i * 12, (i, loc)
+        ph_off = len(body)
+        ph_size = len(ph)
+        ph_hash = hashlib.sha1(ph).digest()
+        body += ph
     pi = bytearray()
     pi += fstr(mount)
     pi += struct.pack('<I', len(entries))
     pi += struct.pack('<Q', 0)           # PathHashSeed
-    pi += struct.pack('<I', 0)           # bHasPathHashIndex
+    if ph_off is not None:               # bHasPathHashIndex
+        pi += struct.pack('<I', 1)
+        pi += struct.pack('<q', ph_off)
+        pi += struct.pack('<q', ph_size)
+        pi += ph_hash
+    else:
+        pi += struct.pack('<I', 0)       # bHasPathHashIndex
     pi += struct.pack('<I', 1)           # bHasFullDirectoryIndex
     pi += struct.pack('<q', di_off)
     pi += struct.pack('<q', len(di))
