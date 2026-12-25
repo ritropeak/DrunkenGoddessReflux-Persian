@@ -21,15 +21,16 @@ ja, en, zh-hans, zh-hant, ko, fr, de, pl, ru, pt-br, es, es-419, it, tr, th, uk
 
 `Bar_Souls`، `Trick`، `Past`، `System`، `BarTalk`، `DEMO`، `EndingCall`، `SoulsSkill`، `UI`، `Help`، `FamRule`، `Item`، `Bar_Femme`، `Battle`، `Drink`، `Trophy`، `Event`
 
-تعداد کلید: **۱۴۴۸** (یکتا). طولانی‌ترین کلید ۳۴۳ کاراکتر (`SYS_ATTENTION_020`). تنها placeholderها: `{0}` (۳ بار)، `[Straight]`، `[Strong]`.
+تعداد کلید: **۱۴۴۸** در `translations/fa.csv`؛ ۱۴۴۵ کلید در خود جداول نسخهٔ ۱.۰.۰ بازی. طولانی‌ترین کلید `SYS_ATTENTION_020`. تنها placeholderها: `{0}` (۳ بار)، `[Straight]`، `[Strong]`.
 
 ## فایل کامل CSV منبع
 
-`src/dgr_texts_en_uk_ja.csv` (۱۴۴۸ سطر، ستون‌های `table,key,en,uk,ja`، حجم ۳۱۶KB) هنوز توی ریپو نیست؛ در کامیت بعدی همراه با دسته دوم اضافه می‌شه. الان ستون `en` همان ۳۲۸ کلید داخل `translations/fa.csv` هست.
+`src/dgr_texts_en_uk_ja.csv` (۱۴۴۸ سطر، ستون‌های `table,key,en,uk,ja`، حجم ۳۱۶KB) هنوز توی ریپو نیست. `translations/fa.csv` هر ۱۴۴۸ کلید را دارد (`key,en,fa`).
 
-## قدم بعدی (ساخت مود)
+## ساخت مود
 
-1. اضافه کردن زبان `fa` به هر ۱۷ دیتا‌اسست (هم به آرایه زبان‌ها، هم یک رشته اضافه در هر ورودی) + کلید `SYS_05BTN_LNG_160` = «فارسی».
-2. در `DefaultGame.ini` داخل pak: `+SupportedLanguages` برای `fa` با `SteamLanguage="persian"`.
-3. بسته‌بندی مجدد با UnrealPak/zen/retoc مثل خود مود اوکراینی.
-4. تست فونت و RTL روی خود بازی — ریسک اصلی همین‌جاست.
+- جداول مبنا: ۱۷ جدول نسخهٔ ۱.۰.۰ مود عربی (`zzzAR_P`)، ستون ۱۵ با ترجمهٔ فارسی پر شد و کد زبانش `fa` شد.
+- کانتینر: قالب IoStore مود اوکراینی (۱۷ چانک + هدر).
+- `DefaultGame.ini`: خط `ar-MA` به `fa` با `SteamLanguage="persian,english"` تغییر کرد.
+- فونت‌ها: هر ۷ جایگاه `.ufont` از `fonts/Vazirmatn-DGR.ttf` ساخته شد.
+- جزئیات و دستور ساخت در `docs/BUILD-MOD-FA.md` و `docs/FONT-FA.md`.
